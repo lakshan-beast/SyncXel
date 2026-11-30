@@ -48,6 +48,35 @@
 //   );
 // }
 
+// import React from "react";
+// import { motion } from "framer-motion";
+// import { HiOutlineSun, HiOutlineMoon } from "react-icons/hi2";
+// import { useTheme } from "../../../context/ThemeContext";
+
+// export default function ThemeToggle() {
+//   const { theme, toggleTheme } = useTheme();
+
+//   const isDark = theme === "dark";
+
+//   return (
+//     <motion.button
+//       type="button"
+//       onClick={toggleTheme}
+//       whileTap={{ scale: 0.9 }}
+//       aria-label={`Switch to ${isDark ? "light" : "dark"} theme`}
+//       title={`Switch to ${isDark ? "light" : "dark"} theme`}
+//       className="relative flex h-10 w-10 items-center justify-center rounded-full border border-white/[0.08] bg-[#101a2c] text-slate-300 transition-colors hover:border-emerald-400/20 hover:bg-emerald-400/10 hover:text-emerald-400">
+//       {isDark ? (
+//         <HiOutlineSun className="h-5 w-5" />
+//       ) : (
+//         <HiOutlineMoon className="h-5 w-5" />
+//       )}
+//     </motion.button>
+//   );
+// }
+
+
+
 import React from "react";
 import { motion } from "framer-motion";
 import { HiOutlineSun, HiOutlineMoon } from "react-icons/hi2";
@@ -55,21 +84,21 @@ import { useTheme } from "../../../context/ThemeContext";
 
 export default function ThemeToggle() {
   const { theme, toggleTheme } = useTheme();
-
   const isDark = theme === "dark";
 
   return (
     <motion.button
       type="button"
       onClick={toggleTheme}
-      whileTap={{ scale: 0.9 }}
+      whileTap={{ scale: 0.92 }}
       aria-label={`Switch to ${isDark ? "light" : "dark"} theme`}
       title={`Switch to ${isDark ? "light" : "dark"} theme`}
-      className="relative flex h-10 w-10 items-center justify-center rounded-full border border-white/[0.08] bg-[#101a2c] text-slate-300 transition-colors hover:border-emerald-400/20 hover:bg-emerald-400/10 hover:text-emerald-400">
+      className="relative flex h-9 w-9 items-center justify-center rounded-xl border border-white/10 bg-[#121215] text-zinc-400 transition-colors hover:border-emerald-500/40 hover:bg-emerald-500/10 hover:text-emerald-400"
+    >
       {isDark ? (
-        <HiOutlineSun className="h-5 w-5" />
+        <HiOutlineSun className="h-4 w-4" />
       ) : (
-        <HiOutlineMoon className="h-5 w-5" />
+        <HiOutlineMoon className="h-4 w-4" />
       )}
     </motion.button>
   );

@@ -15,6 +15,24 @@
 //   );
 // }
 
+// import React from "react";
+// import { Link } from "react-router-dom";
+
+// export default function NavLinks({ item, active }) {
+//   return (
+//     <Link
+//       to={item.path}
+//       className={`rounded-lg px-3 py-2 text-sm font-semibold transition-all ${
+//         active
+//           ? "bg-emerald-400/10 text-emerald-400"
+//           : "text-slate-400 hover:bg-[#142238] hover:text-white"
+//       }`}>
+//       {item.label}
+//     </Link>
+//   );
+// }
+
+
 import React from "react";
 import { Link } from "react-router-dom";
 
@@ -22,11 +40,12 @@ export default function NavLinks({ item, active }) {
   return (
     <Link
       to={item.path}
-      className={`rounded-lg px-3 py-2 text-sm font-semibold transition-all ${
+      className={`rounded-lg px-3 py-1.5 text-[13px] font-medium transition-colors ${
         active
-          ? "bg-emerald-400/10 text-emerald-400"
-          : "text-slate-400 hover:bg-[#142238] hover:text-white"
-      }`}>
+          ? "bg-emerald-500/10 text-emerald-400"
+          : "text-[#A1A1AA] hover:bg-white/[0.04] hover:text-[#FAFAFA]"
+      }`}
+    >
       {item.label}
     </Link>
   );

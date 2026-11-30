@@ -408,7 +408,166 @@
 //   );
 // }
 
+// import React, { useState, useEffect } from "react";
+// import { Link, useLocation, useNavigate } from "react-router-dom";
+// import { motion, AnimatePresence } from "framer-motion";
+// import {
+//   HiOutlineBars3,
+//   HiOutlineXMark,
+//   HiOutlineArrowUpRight,
+// } from "react-icons/hi2";
 
+// import NavLinks from "./NavLinks";
+// import SolutionsDropdown from "./SolutionsDropdown";
+// import MobileMenu from "./MobileMenu";
+// import ThemeToggle from "./ThemeToggle";
+
+// export default function Navbar() {
+//   const [mobileOpen, setMobileOpen] = useState(false);
+//   const [solutionsOpen, setSolutionsOpen] = useState(false);
+
+//   const location = useLocation();
+//   const navigate = useNavigate();
+
+//   useEffect(() => {
+//     setMobileOpen(false);
+//     setSolutionsOpen(false);
+//   }, [location.pathname]);
+
+//   useEffect(() => {
+//     document.body.style.overflow = mobileOpen ? "hidden" : "";
+
+//     return () => {
+//       document.body.style.overflow = "";
+//     };
+//   }, [mobileOpen]);
+
+//   const handleNavigation = (target) => {
+//     setMobileOpen(false);
+//     setSolutionsOpen(false);
+
+//     if (target.startsWith("/")) {
+//       navigate(target);
+//       window.scrollTo({ top: 0, behavior: "smooth" });
+//       return;
+//     }
+
+//     const sectionId = target.replace("#", "");
+
+//     const scrollToSection = () => {
+//       document.getElementById(sectionId)?.scrollIntoView({
+//         behavior: "smooth",
+//         block: "start",
+//       });
+//     };
+
+//     if (location.pathname !== "/") {
+//       navigate("/");
+//       setTimeout(scrollToSection, 150);
+//     } else {
+//       scrollToSection();
+//     }
+//   };
+
+//   const navigationItems = [
+//     { label: "Projects", path: "/projects" },
+//     { label: "Services", path: "/services" },
+//   ];
+
+//   return (
+//     <motion.header
+//       initial={{ opacity: 0, y: -20 }}
+//       animate={{ opacity: 1, y: 0 }}
+//       transition={{ duration: 0.5 }}
+//       className="fixed left-0 right-0 top-0 z-50 px-3 pt-3 sm:px-5 lg:px-8"
+//     >
+//       <nav className="mx-auto max-w-full rounded-2xl border border-white/[0.08] bg-[#080f1e]/90 shadow-2xl shadow-black/20 backdrop-blur-3xl lg:mx-40">
+//         <div className="flex items-center justify-between px-4 py-4 sm:px-6">
+//           {/* Brand */}
+//           <Link
+//             to="/"
+//             onClick={() => setMobileOpen(false)}
+//             className="flex shrink-0 items-center gap-2.5"
+//             aria-label="SyncXel Home"
+//           >
+//             <img
+//               src="/logo-s.jpg"
+//               alt="SyncXel Logo"
+//               className="h-11 w-11 rounded-full border border-emerald-400/20 object-cover p-0.5"
+//             />
+
+//             <div className="leading-tight">
+//               <span className="block text-lg font-extrabold tracking-tight text-white">
+//                 SyncXel
+//               </span>
+
+//               <span className="block font-mono text-[9px] tracking-[0.18em] text-slate-500">
+//                 UI MATRIX V2.0
+//               </span>
+//             </div>
+//           </Link>
+
+//           {/* Desktop Navigation */}
+//           <div className="hidden items-center gap-1 xl:flex">
+//             {navigationItems.map((item) => (
+//               <NavLinks
+//                 key={item.path}
+//                 item={item}
+//                 active={location.pathname === item.path}
+//               />
+//             ))}
+
+//             <SolutionsDropdown
+//               open={solutionsOpen}
+//               setOpen={setSolutionsOpen}
+//             />
+//           </div>
+
+//           {/* Actions */}
+//           <div className="flex items-center gap-2">
+//             <ThemeToggle />
+
+//             <button
+//               type="button"
+//               onClick={() => handleNavigation("#contact-section")}
+//               className="hidden items-center gap-2 rounded-xl bg-emerald-400 px-4 py-2.5 text-xs font-bold text-[#080f1e] transition-all duration-300 hover:bg-emerald-300 md:inline-flex"
+//             >
+//               Let's Talk
+//               <HiOutlineArrowUpRight className="h-4 w-4" />
+//             </button>
+
+//             {/* Mobile Menu Button */}
+//             <button
+//               type="button"
+//               onClick={() => setMobileOpen((prev) => !prev)}
+//               aria-label={mobileOpen ? "Close menu" : "Open menu"}
+//               aria-expanded={mobileOpen}
+//               className="flex h-10 w-10 items-center justify-center rounded-xl border border-white/[0.08] text-slate-300 transition-colors hover:border-emerald-400/20 hover:bg-emerald-400/10 hover:text-emerald-400 xl:hidden"
+//             >
+//               {mobileOpen ? (
+//                 <HiOutlineXMark className="h-5 w-5" />
+//               ) : (
+//                 <HiOutlineBars3 className="h-5 w-5" />
+//               )}
+//             </button>
+//           </div>
+//         </div>
+
+//         {/* Mobile Navigation */}
+//         <AnimatePresence>
+//           {mobileOpen && (
+//             <MobileMenu
+//               items={navigationItems}
+//               onNavigate={handleNavigation}
+//               onClose={() => setMobileOpen(false)}
+//               currentPath={location.pathname}
+//             />
+//           )}
+//         </AnimatePresence>
+//       </nav>
+//     </motion.header>
+//   );
+// }
 
 import React, { useState, useEffect } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
@@ -420,33 +579,39 @@ import {
 } from "react-icons/hi2";
 
 import NavLinks from "./NavLinks";
-import SolutionsDropdown from "./SolutionsDropdown";
+import ComponentsDropdown from "./ComponentsDropdown";
 import MobileMenu from "./MobileMenu";
 import ThemeToggle from "./ThemeToggle";
 
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [solutionsOpen, setSolutionsOpen] = useState(false);
+  const [componentsOpen, setComponentsOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
 
   const location = useLocation();
   const navigate = useNavigate();
 
   useEffect(() => {
     setMobileOpen(false);
-    setSolutionsOpen(false);
+    setComponentsOpen(false);
   }, [location.pathname]);
 
   useEffect(() => {
     document.body.style.overflow = mobileOpen ? "hidden" : "";
-
     return () => {
       document.body.style.overflow = "";
     };
   }, [mobileOpen]);
 
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 18);
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
   const handleNavigation = (target) => {
     setMobileOpen(false);
-    setSolutionsOpen(false);
+    setComponentsOpen(false);
 
     if (target.startsWith("/")) {
       navigate(target);
@@ -455,7 +620,6 @@ export default function Navbar() {
     }
 
     const sectionId = target.replace("#", "");
-
     const scrollToSection = () => {
       document.getElementById(sectionId)?.scrollIntoView({
         behavior: "smooth",
@@ -472,45 +636,60 @@ export default function Navbar() {
   };
 
   const navigationItems = [
-    { label: "Projects", path: "/projects" },
+    { label: "Templates", path: "/templates" },
     { label: "Services", path: "/services" },
+    { label: "Work", path: "/projects" },
+    { label: "Docs", path: "/docs" },
   ];
 
   return (
     <motion.header
-      initial={{ opacity: 0, y: -20 }}
+      initial={{ opacity: 0, y: -16 }}
       animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.5 }}
-      className="fixed left-0 right-0 top-0 z-50 px-3 pt-3 sm:px-5 lg:px-8"
-    >
-      <nav className="mx-auto max-w-full rounded-2xl border border-white/[0.08] bg-[#080f1e]/90 shadow-2xl shadow-black/20 backdrop-blur-3xl lg:mx-40">
-        <div className="flex items-center justify-between px-4 py-4 sm:px-6">
-          {/* Brand */}
+      transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
+      className="fixed inset-x-0 top-0 z-50 px-6 pt-4 sm:px-6 lg:px-10 py-5">
+      <nav
+        className={`relative mx-auto max-w-7xl rounded-2xl border transition-all duration-300 backdrop-blur-2xl ${
+          scrolled
+            ? "border-white/[0.1] bg-[#09090B]/90 shadow-[0_20px_60px_-15px_rgba(0,0,0,0.85)]"
+            : "border-white/[0.07] bg-[#09090B]/70 shadow-[0_12px_40px_-15px_rgba(0,0,0,0.6)]"
+        }`}>
+        {/* Subtle 1px Top Specular Emerald Highlight */}
+        <div className="pointer-events-none absolute inset-x-10 -top-px h-px bg-gradient-to-r from-transparent via-emerald-400/40 to-transparent" />
+
+        <div className="flex items-center justify-between px-4 py-3 sm:px-5">
+          {/* Brand Identity */}
           <Link
             to="/"
             onClick={() => setMobileOpen(false)}
-            className="flex shrink-0 items-center gap-2.5"
-            aria-label="SyncXel Home"
-          >
-            <img
-              src="/logo-s.jpg"
-              alt="SyncXel Logo"
-              className="h-11 w-11 rounded-full border border-emerald-400/20 object-cover p-0.5"
-            />
+            className="group flex shrink-0 items-center gap-2.5"
+            aria-label="Syncxel Studio Home">
+            <div className="relative flex h-9 w-9 items-center justify-center overflow-hidden rounded-xl border border-emerald-500/25 bg-[#121215] p-0.5 transition-colors group-hover:border-emerald-400/50">
+              <img
+                src="/logo-s.jpg"
+                alt="Syncxel Studio Logo"
+                className="h-full w-full rounded-[9px] object-cover"
+              />
+            </div>
 
-            <div className="leading-tight">
-              <span className="block text-lg font-extrabold tracking-tight text-white">
-                SyncXel
+            <div className="flex items-baseline gap-1.5">
+              <span className="font-heading text-base font-bold tracking-tight text-[#FAFAFA]">
+                Syncxel
               </span>
-
-              <span className="block font-mono text-[9px] tracking-[0.18em] text-slate-500">
-                UI MATRIX V2.0
+              <span className="font-mono text-[10px] font-medium uppercase tracking-[0.16em] text-emerald-400">
+                Studio
               </span>
             </div>
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden items-center gap-1 xl:flex">
+          <div className="hidden items-center gap-1 lg:flex">
+            <ComponentsDropdown
+              open={componentsOpen}
+              setOpen={setComponentsOpen}
+              currentPath={location.pathname}
+            />
+
             {navigationItems.map((item) => (
               <NavLinks
                 key={item.path}
@@ -518,34 +697,27 @@ export default function Navbar() {
                 active={location.pathname === item.path}
               />
             ))}
-
-            <SolutionsDropdown
-              open={solutionsOpen}
-              setOpen={setSolutionsOpen}
-            />
           </div>
 
-          {/* Actions */}
-          <div className="flex items-center gap-2">
+          {/* Right Actions */}
+          <div className="flex items-center gap-2.5">
             <ThemeToggle />
 
             <button
               type="button"
               onClick={() => handleNavigation("#contact-section")}
-              className="hidden items-center gap-2 rounded-xl bg-emerald-400 px-4 py-2.5 text-xs font-bold text-[#080f1e] transition-all duration-300 hover:bg-emerald-300 md:inline-flex"
-            >
-              Let's Talk
-              <HiOutlineArrowUpRight className="h-4 w-4" />
+              className="group hidden items-center gap-1.5 rounded-xl bg-emerald-400 px-4 py-2 text-xs font-bold text-[#050507] shadow-[0_0_25px_-5px_rgba(52,211,153,0.5)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-emerald-300 md:inline-flex">
+              Hire Studio
+              <HiOutlineArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
             </button>
 
-            {/* Mobile Menu Button */}
+            {/* Mobile Menu Trigger */}
             <button
               type="button"
               onClick={() => setMobileOpen((prev) => !prev)}
               aria-label={mobileOpen ? "Close menu" : "Open menu"}
               aria-expanded={mobileOpen}
-              className="flex h-10 w-10 items-center justify-center rounded-xl border border-white/[0.08] text-slate-300 transition-colors hover:border-emerald-400/20 hover:bg-emerald-400/10 hover:text-emerald-400 xl:hidden"
-            >
+              className="flex h-9 w-9 items-center justify-center rounded-xl border border-white/10 bg-[#121215] text-zinc-300 transition-colors hover:border-emerald-500/40 hover:text-emerald-400 lg:hidden">
               {mobileOpen ? (
                 <HiOutlineXMark className="h-5 w-5" />
               ) : (
@@ -555,7 +727,7 @@ export default function Navbar() {
           </div>
         </div>
 
-        {/* Mobile Navigation */}
+        {/* Mobile Drawer */}
         <AnimatePresence>
           {mobileOpen && (
             <MobileMenu

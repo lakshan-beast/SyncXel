@@ -1336,7 +1336,7 @@ import {
 } from "react-icons/hi2";
 import { LuLayers } from "react-icons/lu";
 
-import Hero_Animation from "/src/components/common/Hero-Animation"
+import Hero_Animation from "/src/components/common/Hero-Animation";
 
 const codeSnippet = `import { motion } from "framer-motion";
 
@@ -1739,7 +1739,6 @@ export default function HeroSection() {
     <section
       id="home"
       className="relative isolate overflow-hidden bg-[#050507] text-[#FAFAFA]">
-
       <Hero_Animation />
 
       {/* Architectural Hairline Grid */}
