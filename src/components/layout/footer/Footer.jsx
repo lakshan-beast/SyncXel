@@ -750,7 +750,7 @@ export default function Footer() {
           <div>
             <Link to="/" className="inline-flex items-center gap-3">
               <img
-                src="/logo.webp"
+                src="/logo-s.webp"
                 alt="SyncXel"
                 className="h-11 w-12 rounded-full border border-white/10 object-cover p-0.5"
               />

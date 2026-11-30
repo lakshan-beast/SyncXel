@@ -493,7 +493,7 @@ export default function Navbar() {
             aria-label="SyncXel Home"
           >
             <img
-              src="/logo.webp"
+              src="/logo-s.jpg"
               alt="SyncXel Logo"
               className="h-11 w-11 rounded-full border border-emerald-400/20 object-cover p-0.5"
             />
