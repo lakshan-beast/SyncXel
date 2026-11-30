@@ -162,7 +162,7 @@ import ScrollToTop from "./components/common/ScrollTop";
 const Home = lazy(() => import("./pages/HomePage"));
 const AllComponents = lazy(() => import("./pages/ComponentsPage"));
 const Contact = lazy(() => import("./pages/ContactPage"));
-const AllDocumentation = lazy(() => import("./pages/DocsPage"));
+// const AllDocumentation = lazy(() => import("./pages/DocsPage"));
 const AllTemplates = lazy(() => import("./pages/AllTemplatesPage"));
 const AllUI = lazy(() => import("./pages/AllUIPage"));
 const Legal = lazy(() => import("./pages/LegalPage"));
@@ -208,7 +208,7 @@ function AppLayout() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/components" element={<AllComponents />} />
-            <Route path="/docs" element={<AllDocumentation />} />
+            {/* <Route path="/docs" element={<AllDocumentation />} /> */}
             <Route path="/templates" element={<AllTemplates />} />
             <Route path="/ui-packs" element={<AllUI />} />
             <Route path="/legal" element={<Legal />} />
