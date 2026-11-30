@@ -1081,7 +1081,7 @@ export default function Footer() {
                   </span>
                 </h2>
 
-                <p className="mt-4 max-w-lg text-sm leading-relaxed text-[#A1A1AA]">
+                <p className="mt-4 max-w-lg text-sm leading-tight sm:leading-relaxed text-[#A1A1AA]">
                   From production-grade React UI kits to custom brand flagships,
                   partner with Syncxel Studio to launch faster.
                 </p>
@@ -1131,7 +1131,7 @@ export default function Footer() {
               </div>
             </Link>
 
-            <p className="mt-5 max-w-xs text-sm leading-relaxed text-[#A1A1AA]">
+            <p className="mt-5 max-w-xs text-sm leading-tight sm:leading-relaxed text-[#A1A1AA]">
               Premium React UI components, production templates, and bespoke web
               engineering for ambitious brands.
             </p>
@@ -1189,7 +1189,7 @@ export default function Footer() {
               return (
                 <div
                   key={tech.name}
-                  className="group flex items-center gap-1.5 text-zinc-500 transition-colors hover:text-zinc-200">
+                  className="group flex items-center gap-2.5 text-zinc-500 transition-colors hover:text-zinc-200">
                   <Icon
                     className="h-3.5 w-3.5 transition-colors group-hover:text-emerald-400"
                     aria-hidden="true"
@@ -1238,7 +1238,7 @@ export default function Footer() {
 
         {/* Subtle Architectural Brand Watermark */}
         <div className="relative overflow-hidden pb-6 pt-2">
-          <p className="pointer-events-none select-none bg-gradient-to-b from-white/[0.14] via-white/[0.05] to-transparent bg-clip-text text-center font-heading text-[clamp(3.2rem,11.5vw,10.5rem)] font-extrabold leading-[0.88] tracking-[-0.05em] text-transparent">
+          <p className="pointer-events-none select-none bg-gradient-to-b from-white/[0.2] via-white/[0.15] to-transparent bg-clip-text text-center font-heading text-[clamp(3.2rem,11.5vw,10.5rem)] font-extrabold leading-[0.88] tracking-[-0.05em] text-transparent">
             SYNCXEL STUDIO
           </p>
         </div>
