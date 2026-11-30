@@ -94,60 +94,117 @@
 //   );
 // }
 
+// import React from "react";
+// import { motion, useReducedMotion } from "framer-motion";
+// import { HiOutlineArrowUpRight } from "react-icons/hi2";
+
+// export default function ContactHeader() {
+//   const reduceMotion = useReducedMotion();
+
+//   return (
+//     <div className="mb-8 grid grid-cols-1 gap-7 lg:grid-cols-2 lg:items-end lg:gap-16">
+//       <div>
+//         <motion.div
+//           initial={reduceMotion ? false : { opacity: 0, y: 15 }}
+//           whileInView={{ opacity: 1, y: 0 }}
+//           viewport={{ once: true }}
+//           transition={{ duration: 0.5 }}
+//           className="mb-5 flex items-center gap-3">
+//           <span className="h-px w-8 bg-emerald-400" />
+
+//           <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-emerald-400">
+//             Let's work together
+//           </span>
+//         </motion.div>
+
+//         <motion.h2
+//           initial={reduceMotion ? false : { opacity: 0, y: 20 }}
+//           whileInView={{ opacity: 1, y: 0 }}
+//           viewport={{ once: true }}
+//           transition={{ duration: 0.55, delay: 0.1 }}
+//           className="max-w-xl text-4xl font-bold leading-[1.12] tracking-tight text-white sm:text-5xl lg:text-[3.5rem]">
+//           Have a project in mind?
+//           <span className="mt-1 block text-emerald-400">
+//             Let's make it happen.
+//           </span>
+//         </motion.h2>
+//       </div>
+
+//       <motion.div
+//         initial={reduceMotion ? false : { opacity: 0, y: 20 }}
+//         whileInView={{ opacity: 1, y: 0 }}
+//         viewport={{ once: true }}
+//         transition={{ duration: 0.55, delay: 0.2 }}
+//         className="flex flex-col items-start gap-5 lg:items-end">
+//         <p className="max-w-md text-sm leading-7 text-slate-400 sm:text-base lg:text-right">
+//           Whether you're building a business website, exploring our UI
+//           resources, or bringing a new idea to life, we'd love to hear about it.
+//         </p>
+
+//         <a
+//           href="mailto:syncxelofficial@gmail.com"
+//           className="group inline-flex items-center gap-3 rounded-full border border-emerald-400/20 bg-emerald-400/[0.08] px-6 py-3.5 text-sm font-semibold text-emerald-400 transition-all duration-300 hover:-translate-y-0.5 hover:border-emerald-400/40 hover:bg-emerald-400 hover:text-[#080f1e]">
+//           Get in Touch
+//           <HiOutlineArrowUpRight className="text-lg transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+//         </a>
+//       </motion.div>
+//     </div>
+//   );
+// }
+
 import React from "react";
 import { motion, useReducedMotion } from "framer-motion";
-import { HiOutlineArrowUpRight } from "react-icons/hi2";
 
 export default function ContactHeader() {
   const reduceMotion = useReducedMotion();
 
+  const fadeUp = {
+    hidden: { opacity: 0, y: reduceMotion ? 0 : 18 },
+    visible: {
+      opacity: 1,
+      y: 0,
+      transition: {
+        duration: reduceMotion ? 0 : 0.55,
+        ease: [0.22, 1, 0.36, 1],
+      },
+    },
+  };
+
   return (
-    <div className="mb-8 grid grid-cols-1 gap-7 lg:grid-cols-2 lg:items-end lg:gap-16">
-      <div>
-        <motion.div
-          initial={reduceMotion ? false : { opacity: 0, y: 15 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
-          className="mb-5 flex items-center gap-3">
-          <span className="h-px w-8 bg-emerald-400" />
-
-          <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-emerald-400">
-            Let's work together
-          </span>
-        </motion.div>
-
-        <motion.h2
-          initial={reduceMotion ? false : { opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.55, delay: 0.1 }}
-          className="max-w-xl text-4xl font-bold leading-[1.12] tracking-tight text-white sm:text-5xl lg:text-[3.5rem]">
-          Have a project in mind?
-          <span className="mt-1 block text-emerald-400">
-            Let's make it happen.
-          </span>
-        </motion.h2>
-      </div>
-
-      <motion.div
-        initial={reduceMotion ? false : { opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.55, delay: 0.2 }}
-        className="flex flex-col items-start gap-5 lg:items-end">
-        <p className="max-w-md text-sm leading-7 text-slate-400 sm:text-base lg:text-right">
-          Whether you're building a business website, exploring our UI
-          resources, or bringing a new idea to life, we'd love to hear about it.
-        </p>
-
-        <a
-          href="mailto:syncxelofficial@gmail.com"
-          className="group inline-flex items-center gap-3 rounded-full border border-emerald-400/20 bg-emerald-400/[0.08] px-6 py-3.5 text-sm font-semibold text-emerald-400 transition-all duration-300 hover:-translate-y-0.5 hover:border-emerald-400/40 hover:bg-emerald-400 hover:text-[#080f1e]">
+    <motion.div
+      initial="hidden"
+      animate="visible"
+      variants={{
+        visible: {
+          transition: { staggerChildren: reduceMotion ? 0 : 0.08 },
+        },
+      }}
+      className="mx-auto flex max-w-3xl flex-col items-center text-center">
+      <motion.div variants={fadeUp}>
+        <span className="inline-flex items-center gap-2 rounded-full border border-emerald-500/25 bg-emerald-500/[0.08] px-3.5 py-1.5 font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-emerald-300">
+          <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
           Get in Touch
-          <HiOutlineArrowUpRight className="text-lg transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-        </a>
+        </span>
       </motion.div>
-    </div>
+
+      <motion.h1
+        variants={fadeUp}
+        className="mt-7 font-heading text-[clamp(2.5rem,6vw,4.75rem)] font-bold leading-[1.03] tracking-[-0.05em]">
+        <span className="bg-gradient-to-b from-white via-white to-zinc-300 bg-clip-text text-transparent">
+          Start a Project
+        </span>{" "}
+        <span className="bg-gradient-to-r from-emerald-300 via-emerald-400 to-teal-300 bg-clip-text text-transparent">
+          With Us.
+        </span>
+      </motion.h1>
+
+      <motion.p
+        variants={fadeUp}
+        className="mt-5 max-w-xl text-sm leading-relaxed text-[#A1A1AA] sm:text-base">
+        Let&apos;s build something ambitious together. Tell us about your
+        project, timeline, or UI requirements and we&apos;ll get back within 24
+        hours.
+      </motion.p>
+    </motion.div>
   );
 }

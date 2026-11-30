@@ -1,38 +1,121 @@
-import { useMemo, useState } from "react";
+// import { useMemo, useState } from "react";
+// import SEO from "../components/common/SEO";
+// import { projects } from "../data/projectsData";
+
+// import ProjectsHeader from "../components/pages/projects/ProjectsHeader";
+// import ProjectsFilters from "../components/pages/projects/ProjectsFilters";
+// import ProjectsGrid from "../components/pages/projects/ProjectsGrid";
+// import ProjectsCTA from "../components/pages/projects/ProjectsCTA";
+
+// export default function ProjectsPage() {
+//   const [activeCategory, setActiveCategory] = useState("All Projects");
+
+//   const filteredProjects = useMemo(() => {
+//     if (activeCategory === "All Projects") return projects;
+
+//     return projects.filter((project) => project.category === activeCategory);
+//   }, [activeCategory]);
+
+//   return (
+//     <>
+//       <SEO
+//         title="Our Projects & Portfolio | SyncXel"
+//         description="Explore projects built by SyncXel, featuring modern web interfaces, creative frontend development, responsive designs and interactive experiences."
+//         path="/projects"
+//       />
+
+//       <main className="min-h-screen overflow-hidden bg-white text-slate-900 transition-colors duration-300 dark:bg-slate-900 dark:text-white">
+//         <ProjectsHeader />
+
+//         <section className="mx-auto max-w-7xl">
+//           <ProjectsFilters
+//             activeCategory={activeCategory}
+//             setActiveCategory={setActiveCategory}
+//             totalProjects={filteredProjects.length}
+//           />
+
+//           <ProjectsGrid projects={filteredProjects} />
+//         </section>
+
+//         <ProjectsCTA />
+//       </main>
+//     </>
+//   );
+// }
+
+import React, { useMemo, useState } from "react";
 import SEO from "../components/common/SEO";
 import { projects } from "../data/projectsData";
 
 import ProjectsHeader from "../components/pages/projects/ProjectsHeader";
 import ProjectsFilters from "../components/pages/projects/ProjectsFilters";
+import FeaturedProject from "../components/pages/projects/FeaturedProjects";
 import ProjectsGrid from "../components/pages/projects/ProjectsGrid";
 import ProjectsCTA from "../components/pages/projects/ProjectsCTA";
+
+
 
 export default function ProjectsPage() {
   const [activeCategory, setActiveCategory] = useState("All Projects");
 
-  const filteredProjects = useMemo(() => {
-    if (activeCategory === "All Projects") return projects;
+  const allProjects = Array.isArray(projects) ? projects : [];
 
-    return projects.filter((project) => project.category === activeCategory);
-  }, [activeCategory]);
+  const featuredProject = useMemo(
+    () => allProjects.find((project) => project.featured),
+    [allProjects],
+  );
+
+  const filteredProjects = useMemo(() => {
+    if (activeCategory === "All Projects") {
+      // Avoid duplicating the featured project in the grid when viewing All Projects
+      return featuredProject
+        ? allProjects.filter((project) => project.id !== featuredProject.id)
+        : allProjects;
+    }
+
+    return allProjects.filter((project) => project.category === activeCategory);
+  }, [activeCategory, allProjects, featuredProject]);
+
+  const totalCount =
+    activeCategory === "All Projects"
+      ? allProjects.length
+      : filteredProjects.length;
 
   return (
     <>
       <SEO
-        title="Our Projects & Portfolio | SyncXel"
-        description="Explore projects built by SyncXel, featuring modern web interfaces, creative frontend development, responsive designs and interactive experiences."
+        title="Client Projects & Case Studies | Syncxel Studio"
+        description="Explore projects built by Syncxel Studio, featuring modern React web interfaces, e-commerce platforms, SaaS dashboards, and interactive web applications."
         path="/projects"
       />
-      
-      <main className="min-h-screen overflow-hidden bg-white text-slate-900 transition-colors duration-300 dark:bg-slate-900 dark:text-white">
+
+      <main className="relative isolate min-h-screen overflow-hidden bg-[#050507] text-[#FAFAFA]">
+        {/* Architectural 64px Hairline Grid */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 -z-20 bg-[linear-gradient(to_right,rgba(255,255,255,0.035)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.035)_1px,transparent_1px)] bg-[size:64px_64px] [mask-image:radial-gradient(ellipse_75%_55%_at_50%_0%,#000_50%,transparent_100%)]"
+        />
+
+        {/* Top Emerald Studio Aurora Beam */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute left-1/2 top-[-140px] -z-10 h-[380px] w-[760px] -translate-x-1/2 rounded-full bg-emerald-500/[0.15] blur-[130px]"
+        />
+
         <ProjectsHeader />
 
-        <section className="mx-auto max-w-7xl">
+        <section className="mx-auto max-w-6xl px-5 sm:px-8 lg:px-10">
           <ProjectsFilters
             activeCategory={activeCategory}
             setActiveCategory={setActiveCategory}
-            totalProjects={filteredProjects.length}
+            totalProjects={totalCount}
           />
+
+          {activeCategory === "All Projects" && featuredProject && (
+            <div className="mb-8">
+              <FeaturedProject project={featuredProject} />
+            </div>
+          )}
 
           <ProjectsGrid projects={filteredProjects} />
         </section>
