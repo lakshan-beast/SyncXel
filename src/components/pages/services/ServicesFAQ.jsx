@@ -1,42 +1,188 @@
+// import React, { useState } from "react";
+// import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
+// import { HiPlus, HiMinus, HiOutlineEnvelope } from "react-icons/hi2";
+// import { FaTelegramPlane } from "react-icons/fa";
+
+// const faqItems = [
+//   {
+//     question: "What types of websites can you develop?",
+//     answer:
+//       "We build custom business websites, high-converting landing pages, personal and studio portfolios, admin dashboards, booking interfaces, and tailored React web applications.",
+//   },
+//   {
+//     question: "Can I request a custom design for my project?",
+//     answer:
+//       "Yes. We align on your brand identity, preferred visual direction, required sections, and user flow before starting the design and development phase.",
+//   },
+//   {
+//     question: "Will my website work smoothly on mobile devices?",
+//     answer:
+//       "Responsive engineering is built into every project from day one. Every layout and interaction is tested across mobile, tablet, and desktop screen sizes.",
+//   },
+//   {
+//     question: "Can you build my website using React and Tailwind CSS?",
+//     answer:
+//       "Yes. React, TypeScript, Tailwind CSS, and Framer Motion are our core stack for building fast, maintainable components and smooth modern web experiences.",
+//   },
+//   {
+//     question: "Can you add backend functionality?",
+//     answer:
+//       "Backend requirements depend on the project scope. We integrate Firebase, Supabase, APIs, and custom backend workflows wherever needed.",
+//   },
+//   {
+//     question: "How do I get started with a project?",
+//     answer:
+//       "Send us a short overview of your idea, goals, and timeline via our contact page, email, or Telegram. We will review it and reply with clear next steps.",
+//   },
+// ];
+
+// export default function ServicesFAQ() {
+//   const [activeIndex, setActiveIndex] = useState(0);
+//   const shouldReduceMotion = useReducedMotion();
+
+//   return (
+//     <section className="relative border-t border-white/[0.06] px-5 py-16 sm:px-8 sm:py-24 lg:px-10">
+//       <div className="mx-auto grid max-w-6xl grid-cols-1 gap-12 lg:grid-cols-[0.82fr_1.18fr] lg:gap-16">
+//         {/* Left Info Column */}
+//         <div>
+//           <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.2em] text-emerald-400">
+//             // FAQ
+//           </span>
+
+//           <h2 className="mt-3 font-heading text-3xl font-bold tracking-[-0.04em] text-[#FAFAFA] sm:text-4xl">
+//             Got questions?
+//             <span className="mt-1 block bg-gradient-to-r from-emerald-300 to-teal-300 bg-clip-text text-transparent">
+//               We&apos;ve got answers.
+//             </span>
+//           </h2>
+
+//           <p className="mt-4 text-sm leading-relaxed text-[#A1A1AA]">
+//             Common questions about our web design process, tech stack, and how
+//             we collaborate with founders and teams.
+//           </p>
+
+//           {/* Direct Channels */}
+//           <div className="mt-7 flex flex-wrap gap-2.5">
+//             <a
+//               href="mailto:syncxelofficial@gmail.com?subject=New%20Project%20Inquiry"
+//               className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-[#0B0B0E] px-4 py-2.5 text-xs font-semibold text-zinc-200 transition-colors hover:border-emerald-500/40 hover:text-emerald-400"
+//             >
+//               <HiOutlineEnvelope className="h-4 w-4 text-emerald-400" />
+//               Email Us
+//             </a>
+
+//             <a
+//               href="https://t.me/lakshan_dev"
+//               target="_blank"
+//               rel="noopener noreferrer"
+//               className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-[#0B0B0E] px-4 py-2.5 text-xs font-semibold text-zinc-200 transition-colors hover:border-emerald-500/40 hover:text-emerald-400"
+//             >
+//               <FaTelegramPlane className="h-3.5 w-3.5 text-emerald-400" />
+//               Chat on Telegram
+//             </a>
+//           </div>
+//         </div>
+
+//         {/* Right Accordion Column */}
+//         <div className="space-y-3">
+//           {faqItems.map((item, index) => {
+//             const isOpen = activeIndex === index;
+
+//             return (
+//               <div
+//                 key={item.question}
+//                 className={`overflow-hidden rounded-2xl border transition-colors duration-300 ${
+//                   isOpen
+//                     ? "border-emerald-500/35 bg-[#0D1110]"
+//                     : "border-white/[0.08] bg-[#0B0B0E] hover:border-white/15"
+//                 }`}
+//               >
+//                 <button
+//                   type="button"
+//                   onClick={() => setActiveIndex(isOpen ? -1 : index)}
+//                   aria-expanded={isOpen}
+//                   className="flex w-full items-center justify-between gap-4 p-5 text-left sm:p-6"
+//                 >
+//                   <span className="text-sm font-semibold leading-snug text-[#FAFAFA] sm:text-[15px]">
+//                     {item.question}
+//                   </span>
+
+//                   <span
+//                     className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border transition-colors ${
+//                       isOpen
+//                         ? "border-emerald-500/30 bg-emerald-500/15 text-emerald-400"
+//                         : "border-white/10 bg-white/[0.03] text-zinc-400"
+//                     }`}
+//                   >
+//                     {isOpen ? (
+//                       <HiMinus className="h-3.5 w-3.5" />
+//                     ) : (
+//                       <HiPlus className="h-3.5 w-3.5" />
+//                     )}
+//                   </span>
+//                 </button>
+
+//                 <AnimatePresence initial={false}>
+//                   {isOpen && (
+//                     <motion.div
+//                       initial={
+//                         shouldReduceMotion ? false : { height: 0, opacity: 0 }
+//                       }
+//                       animate={{ height: "auto", opacity: 1 }}
+//                       exit={{ height: 0, opacity: 0 }}
+//                       transition={{ duration: 0.24, ease: "easeOut" }}
+//                       className="overflow-hidden"
+//                     >
+//                       <p className="px-5 pb-6 text-xs leading-relaxed text-[#A1A1AA] sm:px-6 sm:text-sm">
+//                         {item.answer}
+//                       </p>
+//                     </motion.div>
+//                   )}
+//                 </AnimatePresence>
+//               </div>
+//             );
+//           })}
+//         </div>
+//       </div>
+//     </section>
+//   );
+// }
 
 import React, { useState } from "react";
 import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
-import {
-  HiPlus,
-  HiMinus,
-  HiOutlineQuestionMarkCircle,
-} from "react-icons/hi";
+import { HiPlus, HiMinus, HiOutlineEnvelope } from "react-icons/hi2";
+import { FaTelegramPlane } from "react-icons/fa";
 
 const faqItems = [
   {
     question: "What types of websites can you develop?",
     answer:
-      "We can work on business websites, landing pages, personal portfolios, admin dashboard interfaces, booking interfaces and other custom frontend projects.",
+      "We build custom business websites, high-converting landing pages, personal and studio portfolios, admin dashboards, booking interfaces, and tailored React web applications.",
   },
   {
     question: "Can I request a custom design for my project?",
     answer:
-      "Yes. We can discuss your brand, preferred visual direction, required sections and functionality before deciding on the right design approach.",
+      "Yes. We align on your brand identity, preferred visual direction, required sections, and user flow before starting the design and development phase.",
   },
   {
-    question: "Will my website work on mobile devices?",
+    question: "Will my website work smoothly on mobile devices?",
     answer:
-      "Responsive implementation is considered throughout development. We aim to make the interface usable across mobile, tablet and desktop screen sizes.",
+      "Responsive engineering is built into every project from day one. Every layout and interaction is tested across mobile, tablet, and desktop screen sizes.",
   },
   {
-    question: "Can you build a website using React?",
+    question: "Can you build my website using React and Tailwind CSS?",
     answer:
-      "Yes. React is one of the frontend technologies used for building reusable components and interactive website experiences.",
+      "Yes. React, TypeScript, Tailwind CSS, and Framer Motion are our core stack for building fast, maintainable components and smooth modern web experiences.",
   },
   {
     question: "Can you add backend functionality?",
     answer:
-      "Backend requirements depend on the project. We can discuss the required functionality and arrange backend development support where needed.",
+      "Backend requirements depend on the project scope. We integrate Firebase, Supabase, APIs, and custom backend workflows wherever needed.",
   },
   {
     question: "How do I get started with a project?",
     answer:
-      "Contact us with a short description of your idea, goals and requirements. We can discuss the scope and suitable next steps.",
+      "Send us a short overview of your idea, goals, and timeline via our contact page, email, or Telegram. We will review it and reply with clear next steps.",
   },
 ];
 
@@ -45,64 +191,78 @@ export default function ServicesFAQ() {
   const shouldReduceMotion = useReducedMotion();
 
   return (
-    <section className="px-5 sm:px-8 lg:px-12 py-16 sm:py-24 bg-white dark:bg-slate-950">
-      <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-[0.8fr_1.2fr] gap-12 lg:gap-20">
+    <section className="relative border-t border-white/[0.06] px-5 py-16 sm:px-8 sm:py-24 lg:px-10">
+      <div className="mx-auto grid max-w-6xl grid-cols-1 gap-12 lg:grid-cols-[0.82fr_1.18fr] lg:gap-16">
+        {/* Left Info Column */}
         <div>
-          <span className="text-[11px] font-bold tracking-[0.18em] text-emerald-300 uppercase">
-            {/* <HiOutlineQuestionMarkCircle className="w-4 h-4" /> */}
-            Frequently Asked Questions
+          <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.2em] text-emerald-400">
+            // FAQ
           </span>
 
-          <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-slate-900 dark:text-slate-300 mt-4">
+          <h2 className="mt-3 font-heading text-3xl font-bold tracking-[-0.04em] text-[#FAFAFA] sm:text-4xl">
             Got questions?
-            <span className="text-emerald-700 dark:text-emerald-800 block">
-              We've got answers.
+            <span className="mt-1 block bg-gradient-to-r from-emerald-300 to-teal-300 bg-clip-text text-transparent">
+              We&apos;ve got answers.
             </span>
           </h2>
 
-          <p className="text-sm sm:text-base text-slate-500 dark:text-slate-400 leading-tight mt-4">
-            Here are some common questions about our services and
-            the project development process.
+          <p className="mt-4 text-sm leading-relaxed text-[#A1A1AA]">
+            Common questions about our web design process, tech stack, and how
+            we collaborate with founders and teams.
           </p>
 
-          <a
-            href="mailto:syncxelofficial@gmail.com"
-            className="inline-flex items-center gap-2 text-sm font-semibold text-emerald-600 hover:text-emerald-700 mt-7"
-          >
-            Ask us something else
-          </a>
+          {/* Direct Channels */}
+          <div className="mt-7 flex flex-wrap gap-2.5">
+            <a
+              href="mailto:syncxelofficial@gmail.com?subject=New%20Project%20Inquiry"
+              className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-[#0B0B0E] px-4 py-2.5 text-xs font-semibold text-zinc-200 transition-colors hover:border-emerald-500/40 hover:text-emerald-400">
+              <HiOutlineEnvelope className="h-4 w-4 text-emerald-400" />
+              Email Us
+            </a>
+
+            <a
+              href="https://t.me/lakshan_dev"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-[#0B0B0E] px-4 py-2.5 text-xs font-semibold text-zinc-200 transition-colors hover:border-emerald-500/40 hover:text-emerald-400">
+              <FaTelegramPlane className="h-3.5 w-3.5 text-emerald-400" />
+              Chat on Telegram
+            </a>
+          </div>
         </div>
 
-        <div className="space-y-2">
+        {/* Right Accordion Column */}
+        <div className="space-y-3">
           {faqItems.map((item, index) => {
             const isOpen = activeIndex === index;
 
             return (
               <div
                 key={item.question}
-                className={`border rounded-xl overflow-hidden transition-colors ${
+                className={`overflow-hidden rounded-2xl border transition-colors duration-300 ${
                   isOpen
-                    ? "border-emerald-200 dark:border-slate-800 bg-emerald-50/30 dark:bg-slate-900"
-                    : "border-slate-200/50 bg-white/30 dark:bg-slate-800/20 dark:border-slate-800"
-                }`}
-              >
+                    ? "border-emerald-500/35 bg-[#0D1110]"
+                    : "border-white/[0.08] bg-[#0B0B0E] hover:border-white/15"
+                }`}>
                 <button
                   type="button"
-                  onClick={() =>
-                    setActiveIndex(isOpen ? -1 : index)
-                  }
+                  onClick={() => setActiveIndex(isOpen ? -1 : index)}
                   aria-expanded={isOpen}
-                  className="w-full flex items-center justify-between gap-4 text-left p-5 sm:p-6"
-                >
-                  <span className="text-sm sm:text-base leading-tight font-semibold text-slate-800 dark:text-slate-300">
+                  className="flex w-full items-center justify-between gap-4 p-5 text-left sm:p-6">
+                  <span className="text-sm font-semibold leading-snug text-[#FAFAFA] sm:text-[15px]">
                     {item.question}
                   </span>
 
-                  <span className="w-8 h-8 shrink-0 rounded-full bg-slate-100 text-slate-600 flex items-center justify-center">
+                  <span
+                    className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border transition-colors ${
+                      isOpen
+                        ? "border-emerald-500/30 bg-emerald-500/15 text-emerald-400"
+                        : "border-white/10 bg-white/[0.03] text-zinc-400"
+                    }`}>
                     {isOpen ? (
-                      <HiMinus className="w-4 h-4" />
+                      <HiMinus className="h-3.5 w-3.5" />
                     ) : (
-                      <HiPlus className="w-4 h-4" />
+                      <HiPlus className="h-3.5 w-3.5" />
                     )}
                   </span>
                 </button>
@@ -111,16 +271,13 @@ export default function ServicesFAQ() {
                   {isOpen && (
                     <motion.div
                       initial={
-                        shouldReduceMotion
-                          ? false
-                          : { height: 0, opacity: 0 }
+                        shouldReduceMotion ? false : { height: 0, opacity: 0 }
                       }
                       animate={{ height: "auto", opacity: 1 }}
                       exit={{ height: 0, opacity: 0 }}
-                      transition={{ duration: 0.25 }}
-                      className="overflow-hidden"
-                    >
-                      <p className="px-5 sm:px-7 pb-6 text-sm text-slate-500 dark:text-slate-300/70 leading-tight">
+                      transition={{ duration: 0.24, ease: "easeOut" }}
+                      className="overflow-hidden">
+                      <p className="px-5 pb-6 text-xs leading-relaxed text-[#A1A1AA] sm:px-6 sm:text-sm">
                         {item.answer}
                       </p>
                     </motion.div>

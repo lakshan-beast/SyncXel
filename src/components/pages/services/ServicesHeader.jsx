@@ -1,74 +1,179 @@
+// import React from "react";
+// import { motion, useReducedMotion } from "framer-motion";
+// import { Link } from "react-router-dom";
+// import { HiArrowRight, HiOutlineSparkles } from "react-icons/hi";
+
+// export default function ServicesHeader() {
+//   const shouldReduceMotion = useReducedMotion();
+
+//   return (
+//     <section className="relative px-5 sm:px-8 lg:px-12 pt-32 sm:pt-36 pb-8 sm:pb-10 bg-white dark:bg-slate-950 rounded-b-3xl">
+//       <div className="max-w-7xl mx-auto">
+//         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 items-end">
+//           <motion.div
+//             initial={shouldReduceMotion ? false : { opacity: 0, y: 20 }}
+//             animate={{ opacity: 1, y: 0 }}
+//             transition={{ duration: 0.6 }}>
+//             <span className="inline-flex items-center gap-2 text-[11px] font-bold tracking-[0.18em] text-emerald-600 uppercase">
+//               <span className="h-px w-8 bg-emerald-300" />
+//               <span className="text-xs font-bold uppercase tracking-[0.18em] text-emerald-300">
+//                 What We Offer
+//               </span>
+//             </span>
+
+//             <motion.h1
+//               initial={shouldReduceMotion ? false : { opacity: 0, y: 15 }}
+//               whileInView={{ opacity: 1, y: 0 }}
+//               viewport={{ once: true }}
+//               transition={{ duration: 0.6 }}
+//               className="mt-3 text-4xl font-bold leading-tight tracking-tight text-slate-900 dark:text-white sm:text-6xl">
+//               Digital solutions.
+//               <span className="block text-emerald-800 dark:text-emerald-700">
+//                 Built with purpose.
+//               </span>
+//             </motion.h1>
+//           </motion.div>
+
+//           <motion.div
+//             initial={shouldReduceMotion ? false : { opacity: 0, y: 20 }}
+//             animate={{ opacity: 1, y: 0 }}
+//             transition={{ duration: 0.6, delay: 0.15 }}
+//             className="lg:pb-2 text-left sm:text-right">
+//             <p className="max-w-2xl text-sm leading-tight text-slate-500 dark:text-slate-400 sm:text-base ">
+//               From thoughtful interface design to responsive website
+//               development, we help turn ideas into meaningful digital
+//               experiences built around your goals.
+//             </p>
+
+//             <div className="flex flex-wrap items-center gap-4 sm:gap-6 mt-7 sm:justify-end">
+//               <a
+//                 href="#core-services"
+//                 className="inline-flex items-center gap-2 px-6 py-3 bg-slate-900 hover:bg-emerald-700 text-white text-sm font-semibold rounded-xl transition-all">
+//                 Explore Services
+//                 <HiArrowRight className="w-4 h-4" />
+//               </a>
+
+//               <Link
+//                 to="/projects"
+//                 className="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 hover:text-emerald-600 transition-colors">
+//                 View Our Work
+//                 <HiArrowRight className="w-4 h-4" />
+//               </Link>
+//             </div>
+//           </motion.div>
+//         </div>
+
+//         <div className="mt-8 sm:mt-10 border-t border-slate-200 pt-5 flex flex-wrap  gap-x-8 gap-y-3 text-[11px] font-semibold tracking-wider uppercase text-slate-400/70 ">
+//           <span>Interface Design</span>
+//           <span>Website Development</span>
+//           <span>Custom Solutions</span>
+//         </div>
+//       </div>
+//     </section>
+//   );
+// }
+
 import React from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { Link } from "react-router-dom";
-import { HiArrowRight, HiOutlineSparkles } from "react-icons/hi";
+import { HiArrowRight, HiArrowUpRight } from "react-icons/hi2";
 
 export default function ServicesHeader() {
   const shouldReduceMotion = useReducedMotion();
 
+  const fadeUp = {
+    hidden: { opacity: 0, y: shouldReduceMotion ? 0 : 18 },
+    visible: {
+      opacity: 1,
+      y: 0,
+      transition: {
+        duration: shouldReduceMotion ? 0 : 0.55,
+        ease: [0.22, 1, 0.36, 1],
+      },
+    },
+  };
+
   return (
-    <section className="relative px-5 sm:px-8 lg:px-12 pt-32 sm:pt-36 pb-8 sm:pb-10 bg-white dark:bg-slate-950 rounded-b-3xl">
-      <div className="max-w-7xl mx-auto">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 items-end">
-          <motion.div
-            initial={shouldReduceMotion ? false : { opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}>
-            <span className="inline-flex items-center gap-2 text-[11px] font-bold tracking-[0.18em] text-emerald-600 uppercase">
-              <span className="h-px w-8 bg-emerald-300" />
-              <span className="text-xs font-bold uppercase tracking-[0.18em] text-emerald-300">
-                What We Offer
-              </span>
-            </span>
+    <section className="relative isolate overflow-hidden bg-[#050507] px-5 pb-16 pt-36 sm:px-8 sm:pb-20 sm:pt-44 lg:px-10">
+      {/* Architectural 64px Hairline Grid */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 -z-20 bg-[linear-gradient(to_right,rgba(255,255,255,0.035)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.035)_1px,transparent_1px)] bg-[size:64px_64px] [mask-image:radial-gradient(ellipse_75%_65%_at_50%_0%,#000_55%,transparent_100%)]"
+      />
 
-            <motion.h1
-              initial={shouldReduceMotion ? false : { opacity: 0, y: 15 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6 }}
-              className="mt-3 text-4xl font-bold leading-tight tracking-tight text-slate-900 dark:text-white sm:text-6xl">
-              Digital solutions.
-              <span className="block text-emerald-800 dark:text-emerald-700">
-                Built with purpose.
-              </span>
-            </motion.h1>
-          </motion.div>
+      {/* Top Emerald Studio Aurora Beam */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute left-1/2 top-[-140px] -z-10 h-[380px] w-[760px] -translate-x-1/2 rounded-full bg-emerald-500/[0.15] blur-[130px]"
+      />
 
-          <motion.div
-            initial={shouldReduceMotion ? false : { opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.15 }}
-            className="lg:pb-2 text-left sm:text-right">
-            <p className="max-w-2xl text-sm leading-tight text-slate-500 dark:text-slate-400 sm:text-base ">
-              From thoughtful interface design to responsive website
-              development, we help turn ideas into meaningful digital
-              experiences built around your goals.
-            </p>
+      <motion.div
+        initial="hidden"
+        animate="visible"
+        variants={{
+          visible: {
+            transition: { staggerChildren: shouldReduceMotion ? 0 : 0.08 },
+          },
+        }}
+        className="mx-auto flex max-w-4xl flex-col items-center text-center">
+        {/* Top Badge */}
+        <motion.div variants={fadeUp}>
+          <span className="inline-flex items-center gap-2 rounded-full border border-emerald-500/25 bg-emerald-500/[0.08] px-3.5 py-1.5 font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-emerald-300">
+            <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+            Studio Services
+          </span>
+        </motion.div>
 
-            <div className="flex flex-wrap items-center gap-4 sm:gap-6 mt-7 sm:justify-end">
-              <a
-                href="#core-services"
-                className="inline-flex items-center gap-2 px-6 py-3 bg-slate-900 hover:bg-emerald-700 text-white text-sm font-semibold rounded-xl transition-all">
-                Explore Services
-                <HiArrowRight className="w-4 h-4" />
-              </a>
+        {/* Main Headline */}
+        <motion.h1
+          variants={fadeUp}
+          className="mt-7 font-heading text-[clamp(2.6rem,6.4vw,4.9rem)] font-bold leading-[1.02] tracking-[-0.05em]">
+          <span className="bg-gradient-to-b from-white via-white to-zinc-300 bg-clip-text text-transparent">
+            Custom Web Design
+          </span>
+          <span className="mt-1 block bg-gradient-to-r from-emerald-300 via-emerald-400 to-teal-300 bg-clip-text text-transparent">
+            &amp; Engineering.
+          </span>
+        </motion.h1>
 
-              <Link
-                to="/projects"
-                className="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 hover:text-emerald-600 transition-colors">
-                View Our Work
-                <HiArrowRight className="w-4 h-4" />
-              </Link>
-            </div>
-          </motion.div>
-        </div>
+        {/* Subtitle */}
+        <motion.p
+          variants={fadeUp}
+          className="mt-6 max-w-2xl text-sm leading-relaxed text-[#A1A1AA] sm:text-base">
+          We build high-performance web experiences, custom React applications,
+          and bespoke digital products designed around your business goals.
+        </motion.p>
 
-        <div className="mt-8 sm:mt-10 border-t border-slate-200 pt-5 flex flex-wrap  gap-x-8 gap-y-3 text-[11px] font-semibold tracking-wider uppercase text-slate-400/70 ">
+        {/* CTAs */}
+        <motion.div
+          variants={fadeUp}
+          className="mt-9 flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row">
+          <Link
+            to="/contact"
+            className="group inline-flex h-12 w-full items-center justify-center gap-2.5 rounded-xl bg-emerald-400 px-7 text-sm font-bold text-[#050507] shadow-[0_0_32px_-5px_rgba(52,211,153,0.5)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-emerald-300 sm:w-auto">
+            Start a Project
+            <HiArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+          </Link>
+
+          <Link
+            to="/projects"
+            className="group inline-flex h-12 w-full items-center justify-center gap-2 rounded-xl border border-white/10 bg-[#0B0B0E] px-6 text-sm font-semibold text-[#FAFAFA] transition-all duration-300 hover:-translate-y-0.5 hover:border-emerald-500/40 hover:bg-[#111116] sm:w-auto">
+            View Our Work
+            <HiArrowRight className="h-4 w-4 text-emerald-400 transition-transform group-hover:translate-x-0.5" />
+          </Link>
+        </motion.div>
+
+        {/* Minimal Capability Strip */}
+        <motion.div
+          variants={fadeUp}
+          className="mt-14 flex flex-wrap items-center justify-center gap-x-7 gap-y-2.5 border-t border-white/[0.07] pt-6 font-mono text-[10px] uppercase tracking-[0.2em] text-zinc-500">
           <span>Interface Design</span>
-          <span>Website Development</span>
-          <span>Custom Solutions</span>
-        </div>
-      </div>
+          <span className="hidden h-1 w-1 rounded-full bg-emerald-500/50 sm:inline-block" />
+          <span>React &amp; Tailwind Engineering</span>
+          <span className="hidden h-1 w-1 rounded-full bg-emerald-500/50 sm:inline-block" />
+          <span>Custom Web Solutions</span>
+        </motion.div>
+      </motion.div>
     </section>
   );
 }
