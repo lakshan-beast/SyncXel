@@ -1,4 +1,4 @@
-/* @import url("https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Exo:ital,wght@0,100..900;1,100..900&display=swap"); */
+/* @import url("https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Exo:ital,wght@0,100..900;1,100..900&display=swap");
 
 @import "tailwindcss";
 
@@ -9,7 +9,7 @@
   --font-baloo: "Baloo 2", sans-serif;
 }
 
-/* Global Smooth Behavior & Font Smoothing */
+/* Global Smooth Behavior & Font Smoothing 
 html {
   scroll-behavior: smooth;
 }
@@ -21,7 +21,7 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Headings Custom Font */
+/* Headings Custom Font 
 h1,
 h2,
 h3,
@@ -30,7 +30,7 @@ h4,
   font-family: var(--font-exo, sans-serif);
 }
 
-/* Modern Minimal Custom Scrollbar */
+/* Modern Minimal Custom Scrollbar 
 ::-webkit-scrollbar {
   width: 6px;
 }
@@ -47,4 +47,56 @@ h4,
 
 ::-webkit-scrollbar-thumb:hover {
   background: #334155;
+}
+
+ */
+
+
+ @import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-heading: "Bricolage Grotesque", sans-serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #050507;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #050507;
+  color: #fafafa;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+/* Clean Obsidian Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050507;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #10b981;
 }

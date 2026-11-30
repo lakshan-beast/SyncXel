@@ -1336,6 +1336,8 @@ import {
 } from "react-icons/hi2";
 import { LuLayers } from "react-icons/lu";
 
+import Hero_Animation from "/src/components/common/Hero-Animation"
+
 const codeSnippet = `import { motion } from "framer-motion";
 
 export function SpotlightCard({ title, metric }) {
@@ -1737,6 +1739,9 @@ export default function HeroSection() {
     <section
       id="home"
       className="relative isolate overflow-hidden bg-[#050507] text-[#FAFAFA]">
+
+      <Hero_Animation />
+
       {/* Architectural Hairline Grid */}
       <div className="pointer-events-none absolute inset-0 -z-20 bg-[linear-gradient(to_right,rgba(255,255,255,0.035)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.035)_1px,transparent_1px)] bg-[size:64px_64px] [mask-image:radial-gradient(ellipse_75%_60%_at_50%_0%,#000_55%,transparent_100%)]" />
 
