@@ -706,129 +706,1014 @@
 //   );
 // }
 
-import React from "react";
-import { motion, useReducedMotion } from "framer-motion";
+// import React from "react";
+// import { motion, useReducedMotion } from "framer-motion";
+// import {
+//   HiArrowRight,
+//   HiArrowUpRight,
+//   HiCodeBracket,
+//   HiCube,
+//   HiSparkles,
+//   HiWindow,
+//   HiCheckCircle,
+// } from "react-icons/hi2";
+// import { FaLaptopCode } from "react-icons/fa6";
+// import { LuBriefcaseBusiness } from "react-icons/lu";
+// import BackgroundAtmosphere from "../../common/BackgroundAtmoshere";
+
+// const resources = [
+//   {
+//     number: "01",
+//     title: "React Components",
+//     description: "Ready-to-use UI elements",
+//     icon: HiCodeBracket,
+//     tag: "FREE RESOURCES",
+//   },
+//   {
+//     number: "02",
+//     title: "Premium UI Packs",
+//     description: "Complete website sections",
+//     icon: HiCube,
+//     tag: "DESIGN COLLECTIONS",
+//   },
+//   {
+//     number: "03",
+//     title: "Website Templates",
+//     description: "A faster way to get started",
+//     icon: HiWindow,
+//     tag: "COMING COLLECTIONS",
+//   },
+// ];
+
+// function HeroVisual() {
+//   return (
+//     <div className="relative mx-auto w-full max-w-[540px]">
+//       {/* <BackgroundAtmosphere /> */}
+//       <div className="overflow-hidden rounded-2xl border border-white/10 bg-[#101a2c] shadow-2xl shadow-black/30">
+//         {/* Preview header */}
+//         <div className="flex items-center justify-between border-b border-white/10 px-4 py-4 sm:px-5">
+//           <div className="flex items-center gap-2.5">
+//             <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-emerald-400/10 text-emerald-400">
+//               <HiSparkles className="h-4 w-4" />
+//             </div>
+
+//             <div>
+//               <p className="text-xs font-semibold text-white">
+//                 SyncXel Resources
+//               </p>
+//               <p className="mt-0.5 text-[10px] text-slate-500">
+//                 Your creative starting point
+//               </p>
+//             </div>
+//           </div>
+
+//           <span className="rounded-full border border-emerald-400/20 bg-emerald-400/10 px-2.5 py-1 text-[9px] font-semibold tracking-wide text-emerald-400">
+//             EXPLORE
+//           </span>
+//         </div>
+
+//         {/* Resource list */}
+//         <div className="space-y-3 p-4 sm:p-5">
+//           {resources.map((item, index) => {
+//             const Icon = item.icon;
+
+//             return (
+//               <motion.div
+//                 key={item.number}
+//                 initial={{ opacity: 0, y: 12 }}
+//                 animate={{ opacity: 1, y: 0 }}
+//                 transition={{
+//                   duration: 0.4,
+//                   delay: 0.15 + index * 0.1,
+//                 }}
+//                 className="group flex items-center gap-3 rounded-xl border border-white/[0.07] bg-[#172338] p-3.5 transition-colors duration-300 hover:border-emerald-400/30 sm:gap-4 sm:p-4">
+//                 <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-400/10 text-emerald-400 transition-colors group-hover:bg-emerald-400 group-hover:text-[#07111f]">
+//                   <Icon className="h-5 w-5" />
+//                 </div>
+
+//                 <div className="min-w-0 flex-1">
+//                   <p className="text-[9px] font-semibold tracking-[0.13em] text-emerald-400/80">
+//                     {item.tag}
+//                   </p>
+//                   <h3 className="mt-1 text-sm font-semibold text-white">
+//                     {item.title}
+//                   </h3>
+//                   <p className="mt-0 text-[11px] text-slate-400">
+//                     {item.description}
+//                   </p>
+//                 </div>
+
+//                 <span className="font-mono text-[10px] text-slate-600">
+//                   {item.number}
+//                 </span>
+//               </motion.div>
+//             );
+//           })}
+//         </div>
+
+//         {/* Bottom information */}
+//         <div className="border-t border-white/10 px-4 py-4 sm:px-5">
+//           <div className="flex flex-wrap items-center justify-between gap-3">
+//             <div className="flex items-center gap-2">
+//               <HiCheckCircle className="h-4 w-4 text-emerald-400" />
+//               <span className="text-[11px] text-slate-400">
+//                 Built for modern digital projects
+//               </span>
+//             </div>
+
+//             <span className="font-mono text-[10px] text-slate-600">
+//               SYNCXEL / 001
+//             </span>
+//           </div>
+//         </div>
+//       </div>
+
+//       <div className="pointer-events-none absolute -bottom-5 -right-3 -z-10 h-32 w-32 rounded-full bg-emerald-500/10 blur-3xl" />
+//     </div>
+//   );
+// }
+
+// export default function HeroSection() {
+//   const shouldReduceMotion = useReducedMotion();
+
+//   const reveal = {
+//     hidden: {
+//       opacity: 0,
+//       y: shouldReduceMotion ? 0 : 18,
+//     },
+//     visible: {
+//       opacity: 1,
+//       y: 0,
+//       transition: {
+//         duration: shouldReduceMotion ? 0 : 0.45,
+//         ease: "easeOut",
+//       },
+//     },
+//   };
+
+//   return (
+//     <section
+//       id="home"
+//       className="relative isolate overflow-hidden bg-[#080f1e] text-white">
+//       <BackgroundAtmosphere />
+
+//       <div className="relative z-10 mx-auto max-w-7xl px-5 pb-16 pt-32 sm:px-8 sm:pb-20 sm:pt-36 lg:px-10 lg:pb-24 lg:pt-40">
+//         {/* Hero content */}
+//         <div className="grid items-center gap-14 lg:grid-cols-[1fr_0.95fr] lg:gap-12">
+//           {/* Hero content */}
+//           <motion.div
+//             initial="hidden"
+//             animate="visible"
+//             variants={{
+//               visible: {
+//                 transition: {
+//                   staggerChildren: shouldReduceMotion ? 0 : 0.09,
+//                 },
+//               },
+//             }}
+//             className="relative z-10 max-w-2xl">
+//             <motion.div variants={reveal}>
+//               <div className="inline-flex items-center gap-2 rounded-full border border-emerald-400/20 bg-emerald-400/[0.07] px-3.5 py-2">
+//                 <span className="h-2 w-2 rounded-full bg-emerald-400" />
+//                 <span className="text-[10px] font-semibold tracking-[0.16em] text-emerald-300">
+//                   DIGITAL STUDIO & UI RESOURCES
+//                 </span>
+//               </div>
+//             </motion.div>
+
+//             <motion.p
+//               variants={reveal}
+//               className="mt-8 font-mono text-[11px] uppercase tracking-[0.2em] text-slate-500">
+//               Build beyond the ordinary.
+//             </motion.p>
+
+//             <motion.h1
+//               variants={reveal}
+//               className="mt-4 text-[clamp(2.8rem,6vw,5.3rem)] font-bold leading-[1.04] tracking-[-0.055em]">
+//               Build Better
+//               <span className="mt-1 block text-emerald-400">
+//                 Digital Experiences.
+//               </span>
+//             </motion.h1>
+
+//             <motion.p
+//               variants={reveal}
+//               className="mt-6 max-w-xl text-sm leading-tight text-slate-400 sm:text-base">
+//               Everything you need to build better websites. Explore ready-made
+//               React components, premium UI collections and practical resources —
+//               or work with SyncXel to bring your business ideas to life.
+//             </motion.p>
+
+//             {/* Main actions */}
+//             <motion.div
+//               variants={reveal}
+//               className="mt-8 flex flex-col gap-3 sm:flex-row">
+//               <a
+//                 href="#components-prev"
+//                 className="group inline-flex min-h-12 items-center justify-center gap-3 rounded-xl bg-emerald-400 px-6 py-3 text-sm font-bold text-[#07111f] transition-all duration-300 hover:-translate-y-1 hover:bg-emerald-300">
+//                 Explore Resources
+//                 <HiArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+//               </a>
+
+//               <a
+//                 href="#services"
+//                 className="group inline-flex min-h-12 items-center justify-center gap-3 rounded-xl border border-white/15 bg-white/[0.04] px-6 py-3 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:border-emerald-400/40 hover:bg-white/[0.08]">
+//                 Discuss a Project
+//                 <HiArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+//               </a>
+//             </motion.div>
+
+//             {/* Audience information */}
+//             <motion.div
+//               variants={reveal}
+//               className="mt-10 grid gap-5 border-t border-white/10 pt-6 sm:grid-cols-2 sm:gap-8">
+//               <div>
+//                 <div className="flex items-center gap-2">
+//                   <FaLaptopCode className="h-4 w-4 text-emerald-400" />
+//                   <h2 className="text-xs font-bold text-white">
+//                     For Developers
+//                   </h2>
+//                 </div>
+//                 <p className="mt-2 text-[11px] leading-tight text-slate-500">
+//                   Components, UI Packs and Development Guides.
+//                 </p>
+//               </div>
+
+//               <div>
+//                 <div className="flex items-center gap-2">
+//                   <LuBriefcaseBusiness className="h-4 w-4 text-emerald-400" />
+//                   <h2 className="text-xs font-bold text-white">
+//                     For Businesses
+//                   </h2>
+//                 </div>
+//                 <p className="mt-2 text-[11px] leading-tight text-slate-500">
+//                   Website Design, Interfaces and Custom Development.
+//                 </p>
+//               </div>
+//             </motion.div>
+//           </motion.div>
+
+//           {/* Visual preview */}
+//           <motion.div
+//             initial={{
+//               opacity: 0,
+//               y: shouldReduceMotion ? 0 : 24,
+//             }}
+//             animate={{
+//               opacity: 1,
+//               y: 0,
+//             }}
+//             transition={{
+//               duration: shouldReduceMotion ? 0 : 0.65,
+//               delay: 0.2,
+//             }}
+//             className="relative z-10 px-1 sm:px-3 lg:px-0">
+//             <HeroVisual />
+//           </motion.div>
+//         </div>
+
+//         {/* Bottom scroll indicator */}
+//         <div className="mt-16 hidden items-center justify-center gap-3 border-t border-white/[0.07] pt-6 text-[10px] font-medium uppercase tracking-[0.2em] text-slate-600 md:flex">
+//           <span className="h-px w-8 bg-slate-700" />
+//           Explore what you can build
+//           <span className="h-px w-8 bg-slate-700" />
+//         </div>
+//       </div>
+//     </section>
+//   );
+// }
+
+// import React from "react";
+// import { motion, useReducedMotion } from "framer-motion";
+// import {
+//   HiArrowRight,
+//   HiArrowUpRight,
+//   HiArrowDownRight,
+//   HiCodeBracket,
+//   HiCube,
+//   HiSparkles,
+//   HiWindow,
+//   HiCheckCircle,
+//   HiCommandLine,
+// } from "react-icons/hi2";
+// import { LuLayers } from "react-icons/lu";
+// import BackgroundAtmosphere from "../../common/BackgroundAtmoshere";
+
+// const bentoResources = [
+//   {
+//     number: "01",
+//     title: "Bento UI & Components",
+//     description: "Copy-paste React + Tailwind blocks",
+//     icon: HiCodeBracket,
+//     tag: "FREE & PRO",
+//     href: "#dev-hub",
+//   },
+//   {
+//     number: "02",
+//     title: "Production Templates",
+//     description: "Full SaaS & agency starter kits",
+//     icon: HiWindow,
+//     tag: "TEMPLATES",
+//     href: "#dev-hub",
+//   },
+// ];
+
+// function HeroVisual() {
+//   return (
+//     <div className="relative mx-auto w-full max-w-[540px]">
+//       {/* Main Glassmorphic Studio Window */}
+//       <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-[#121215] shadow-2xl shadow-black/70">
+//         {/* Subtle top radial highlight */}
+//         <div className="pointer-events-none absolute inset-x-0 top-0 h-32 bg-[radial-gradient(ellipse_at_top,rgba(16,185,129,0.12),transparent_70%)]" />
+
+//         {/* Window Header */}
+//         <div className="relative flex items-center justify-between border-b border-white/10 px-4 py-3.5 sm:px-5">
+//           <div className="flex items-center gap-2.5">
+//             <div className="flex h-8 w-8 items-center justify-center rounded-lg border border-emerald-500/20 bg-emerald-500/10 text-emerald-400">
+//               <HiSparkles className="h-4 w-4" />
+//             </div>
+//             <div>
+//               <p className="text-xs font-semibold tracking-tight text-[#FAFAFA]">
+//                 Syncxel Studio
+//               </p>
+//               <p className="text-[10px] text-[#A1A1AA]">
+//                 UI Systems & Web Engineering
+//               </p>
+//             </div>
+//           </div>
+
+//           <div className="flex items-center gap-2">
+//             <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/25 bg-emerald-500/10 px-2.5 py-1 text-[9px] font-semibold tracking-wider text-emerald-400">
+//               <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-400" />
+//               LIVE PREVIEW
+//             </span>
+//           </div>
+//         </div>
+
+//         {/* Bento Grid Preview Inside Window */}
+//         <div className="relative space-y-3 p-4 sm:p-5">
+//           <div className="grid gap-3 sm:grid-cols-2">
+//             {bentoResources.map((item, index) => {
+//               const Icon = item.icon;
+//               return (
+//                 <motion.a
+//                   key={item.number}
+//                   href={item.href}
+//                   initial={{ opacity: 0, y: 12 }}
+//                   animate={{ opacity: 1, y: 0 }}
+//                   transition={{ duration: 0.4, delay: 0.15 + index * 0.1 }}
+//                   className="group relative flex flex-col justify-between overflow-hidden rounded-xl border border-white/10 bg-[#18181B]/90 p-4 transition-all duration-300 hover:border-emerald-500/40 hover:bg-[#1C1C20]">
+//                   <div className="flex items-center justify-between">
+//                     <div className="flex h-9 w-9 items-center justify-center rounded-lg border border-emerald-500/20 bg-emerald-500/10 text-emerald-400 transition-colors group-hover:bg-emerald-500 group-hover:text-[#09090B]">
+//                       <Icon className="h-4 w-4" />
+//                     </div>
+//                     <span className="font-mono text-[10px] text-zinc-600">
+//                       {item.number}
+//                     </span>
+//                   </div>
+
+//                   <div className="mt-4">
+//                     <p className="text-[9px] font-semibold tracking-[0.14em] text-emerald-400/90">
+//                       {item.tag}
+//                     </p>
+//                     <h3 className="mt-1 text-sm font-semibold text-[#FAFAFA]">
+//                       {item.title}
+//                     </h3>
+//                     <p className="mt-0.5 text-[11px] text-[#A1A1AA]">
+//                       {item.description}
+//                     </p>
+//                   </div>
+//                 </motion.a>
+//               );
+//             })}
+//           </div>
+
+//           {/* Live Code + Agency Mockup Split Strip */}
+//           <motion.div
+//             initial={{ opacity: 0, y: 12 }}
+//             animate={{ opacity: 1, y: 0 }}
+//             transition={{ duration: 0.4, delay: 0.35 }}
+//             className="rounded-xl border border-white/10 bg-[#0D0D10] p-3.5">
+//             <div className="mb-2.5 flex items-center justify-between border-b border-white/[0.06] pb-2">
+//               <div className="flex items-center gap-1.5">
+//                 <span className="h-2 w-2 rounded-full bg-zinc-700" />
+//                 <span className="h-2 w-2 rounded-full bg-zinc-700" />
+//                 <span className="h-2 w-2 rounded-full bg-emerald-500/60" />
+//                 <span className="ml-1.5 font-mono text-[10px] text-zinc-500">
+//                   StudioCard.tsx
+//                 </span>
+//               </div>
+//               <span className="rounded bg-white/[0.04] px-2 py-0.5 font-mono text-[9px] text-emerald-400">
+//                 Tailwind + Motion
+//               </span>
+//             </div>
+
+//             <pre className="overflow-x-auto font-mono text-[11px] leading-relaxed text-zinc-400">
+//               <code>
+//                 <span className="text-emerald-400">export const</span>{" "}
+//                 <span className="text-[#FAFAFA]">SyncxelStudio</span> = () =&gt;
+//                 ({"\n"}
+//                 {"  "}&lt;<span className="text-emerald-300">motion.div</span>{" "}
+//                 className=
+//                 <span className="text-zinc-300">
+//                   "bg-[#121215] border-white/10"
+//                 </span>{" "}
+//                 /&gt;
+//                 {"\n"});
+//               </code>
+//             </pre>
+//           </motion.div>
+//         </div>
+
+//         {/* Bottom Status Bar */}
+//         <div className="border-t border-white/10 bg-[#0E0E11] px-4 py-3.5 sm:px-5">
+//           <div className="flex flex-wrap items-center justify-between gap-3">
+//             <div className="flex items-center gap-2">
+//               <HiCheckCircle className="h-4 w-4 text-emerald-400" />
+//               <span className="text-[11px] text-[#A1A1AA]">
+//                 Crafted in Sri Lanka for global brands & devs
+//               </span>
+//             </div>
+
+//             <span className="font-mono text-[10px] text-zinc-500">
+//               SYNCXELSTUDIO.COM
+//             </span>
+//           </div>
+//         </div>
+//       </div>
+
+//       {/* Ambient Emerald Glow */}
+//       <div className="pointer-events-none absolute -bottom-6 -right-4 -z-10 h-40 w-40 rounded-full bg-emerald-500/15 blur-3xl" />
+//     </div>
+//   );
+// }
+
+// export default function HeroSection() {
+//   const shouldReduceMotion = useReducedMotion();
+
+//   const reveal = {
+//     hidden: {
+//       opacity: 0,
+//       y: shouldReduceMotion ? 0 : 18,
+//     },
+//     visible: {
+//       opacity: 1,
+//       y: 0,
+//       transition: {
+//         duration: shouldReduceMotion ? 0 : 0.45,
+//         ease: "easeOut",
+//       },
+//     },
+//   };
+
+//   return (
+//     <section
+//       id="home"
+//       className="relative isolate overflow-hidden bg-[#09090B] text-[#FAFAFA]">
+//       {/* <BackgroundAtmosphere /> */}
+
+//       {/* Subtle Top Spotlight */}
+//       <div className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[520px] bg-[radial-gradient(ellipse_80%_50%_at_50%_-10%,rgba(16,185,129,0.13),transparent)]" />
+
+//       <div className="relative z-10 mx-auto max-w-7xl px-5 pb-16 pt-32 sm:px-8 sm:pb-20 sm:pt-36 lg:px-10 lg:pb-24 lg:pt-40">
+//         <div className="grid items-center gap-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12">
+//           {/* Left Column: Copy, CTAs & Dual-Path Cards */}
+//           <motion.div
+//             initial="hidden"
+//             animate="visible"
+//             variants={{
+//               visible: {
+//                 transition: {
+//                   staggerChildren: shouldReduceMotion ? 0 : 0.09,
+//                 },
+//               },
+//             }}
+//             className="relative z-10 max-w-2xl">
+//             <motion.div variants={reveal}>
+//               <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/25 bg-emerald-500/[0.08] px-3.5 py-1.5">
+//                 <span className="h-2 w-2 rounded-full bg-emerald-400" />
+//                 <span className="text-[10px] font-semibold tracking-[0.16em] text-emerald-300">
+//                   SYNCXEL STUDIO • UI & WEB AGENCY
+//                 </span>
+//               </div>
+//             </motion.div>
+
+//             <motion.h1
+//               variants={reveal}
+//               className="mt-6 text-[clamp(2.75rem,5.8vw,5.1rem)] font-bold leading-[1.04] tracking-[-0.045em] text-[#FAFAFA]">
+//               Build Faster.
+//               <span className="mt-1 block bg-gradient-to-r from-emerald-400 via-emerald-300 to-teal-300 bg-clip-text text-transparent">
+//                 Launch Better.
+//               </span>
+//             </motion.h1>
+
+//             <motion.p
+//               variants={reveal}
+//               className="mt-6 max-w-xl text-sm leading-relaxed text-[#A1A1AA] sm:text-base">
+//               Premium React UI components, production-ready templates & custom
+//               web design for ambitious brands and developers.
+//             </motion.p>
+
+//             {/* Primary Actions */}
+//             <motion.div
+//               variants={reveal}
+//               className="mt-8 flex flex-col gap-3 sm:flex-row">
+//               <a
+//                 href="#dev-hub"
+//                 className="group inline-flex min-h-12 items-center justify-center gap-2.5 rounded-xl bg-emerald-500 px-6 py-3 text-sm font-bold text-[#09090B] shadow-lg shadow-emerald-500/15 transition-all duration-300 hover:-translate-y-0.5 hover:bg-emerald-400">
+//                 Explore Components
+//                 <HiArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+//               </a>
+
+//               <a
+//                 href="#agency-hub"
+//                 className="group inline-flex min-h-12 items-center justify-center gap-2.5 rounded-xl border border-white/10 bg-[#121215] px-6 py-3 text-sm font-semibold text-[#FAFAFA] transition-all duration-300 hover:-translate-y-0.5 hover:border-emerald-500/40 hover:bg-[#18181B]">
+//                 Start a Project
+//                 <HiArrowUpRight className="h-4 w-4 text-emerald-400 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+//               </a>
+//             </motion.div>
+
+//             {/* Dual-Path Glassmorphic Navigation Cards */}
+//             <motion.div
+//               variants={reveal}
+//               className="mt-10 grid gap-4 border-t border-white/10 pt-7 sm:grid-cols-2">
+//               {/* Left Card -> Scrolls to #dev-hub */}
+//               <motion.a
+//                 href="#dev-hub"
+//                 whileHover={shouldReduceMotion ? {} : { y: -2 }}
+//                 className="group relative overflow-hidden rounded-xl border border-white/10 bg-[#121215]/90 p-4 transition-colors duration-300 hover:border-emerald-500/40 hover:bg-[#16161A]">
+//                 <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(16,185,129,0.08),transparent_65%)] opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+
+//                 <div className="relative flex items-start justify-between">
+//                   <div className="flex items-center gap-2.5">
+//                     <div className="flex h-8 w-8 items-center justify-center rounded-lg border border-emerald-500/20 bg-emerald-500/10 text-emerald-400">
+//                       <HiCommandLine className="h-4 w-4" />
+//                     </div>
+//                     <h2 className="text-xs font-bold tracking-wide text-[#FAFAFA]">
+//                       For Developers
+//                     </h2>
+//                   </div>
+
+//                   <HiArrowDownRight className="h-4 w-4 text-zinc-500 transition-all duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5 group-hover:text-emerald-400" />
+//                 </div>
+
+//                 <p className="relative mt-2.5 text-xs leading-relaxed text-[#A1A1AA]">
+//                   Components, UI Packs and Development Guides.
+//                 </p>
+//               </motion.a>
+
+//               {/* Right Card -> Scrolls to #agency-hub */}
+//               <motion.a
+//                 href="#agency-hub"
+//                 whileHover={shouldReduceMotion ? {} : { y: -2 }}
+//                 className="group relative overflow-hidden rounded-xl border border-white/10 bg-[#121215]/90 p-4 transition-colors duration-300 hover:border-emerald-500/40 hover:bg-[#16161A]">
+//                 <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(16,185,129,0.08),transparent_65%)] opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+
+//                 <div className="relative flex items-start justify-between">
+//                   <div className="flex items-center gap-2.5">
+//                     <div className="flex h-8 w-8 items-center justify-center rounded-lg border border-emerald-500/20 bg-emerald-500/10 text-emerald-400">
+//                       <LuLayers className="h-4 w-4" />
+//                     </div>
+//                     <h2 className="text-xs font-bold tracking-wide text-[#FAFAFA]">
+//                       For Businesses
+//                     </h2>
+//                   </div>
+
+//                   <HiArrowDownRight className="h-4 w-4 text-zinc-500 transition-all duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5 group-hover:text-emerald-400" />
+//                 </div>
+
+//                 <p className="relative mt-2.5 text-xs leading-relaxed text-[#A1A1AA]">
+//                   Website Design, Interfaces and Custom Development.
+//                 </p>
+//               </motion.a>
+//             </motion.div>
+//           </motion.div>
+
+//           {/* Right Column: Studio Visual Preview */}
+//           <motion.div
+//             initial={{
+//               opacity: 0,
+//               y: shouldReduceMotion ? 0 : 24,
+//             }}
+//             animate={{
+//               opacity: 1,
+//               y: 0,
+//             }}
+//             transition={{
+//               duration: shouldReduceMotion ? 0 : 0.65,
+//               delay: 0.2,
+//             }}
+//             className="relative z-10 px-1 sm:px-3 lg:px-0">
+//             <HeroVisual />
+//           </motion.div>
+//         </div>
+
+//         {/* Bottom Scroll Indicator */}
+//         <div className="mt-16 hidden items-center justify-center gap-3 border-t border-white/[0.08] pt-6 text-[10px] font-medium uppercase tracking-[0.22em] text-zinc-500 md:flex">
+//           <span className="h-px w-8 bg-zinc-800" />
+//           Choose your path below
+//           <span className="h-px w-8 bg-zinc-800" />
+//         </div>
+//       </div>
+//     </section>
+//   );
+// }
+
+import React, { useState } from "react";
+import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
 import {
   HiArrowRight,
   HiArrowUpRight,
-  HiCodeBracket,
-  HiCube,
+  HiArrowDownRight,
   HiSparkles,
-  HiWindow,
-  HiCheckCircle,
+  HiCommandLine,
+  HiCheck,
+  HiClipboardDocument,
+  HiCodeBracket,
+  HiBolt,
+  HiComputerDesktop,
+  HiCubeTransparent,
 } from "react-icons/hi2";
-import { FaLaptopCode } from "react-icons/fa6";
-import { LuBriefcaseBusiness } from "react-icons/lu";
-import BackgroundAtmosphere from "../../common/BackgroundAtmoshere";
+import { LuLayers } from "react-icons/lu";
 
-const resources = [
-  {
-    number: "01",
-    title: "React Components",
-    description: "Ready-to-use UI elements",
-    icon: HiCodeBracket,
-    tag: "FREE RESOURCES",
-  },
-  {
-    number: "02",
-    title: "Premium UI Packs",
-    description: "Complete website sections",
-    icon: HiCube,
-    tag: "DESIGN COLLECTIONS",
-  },
-  {
-    number: "03",
-    title: "Website Templates",
-    description: "A faster way to get started",
-    icon: HiWindow,
-    tag: "COMING COLLECTIONS",
-  },
-];
+const codeSnippet = `import { motion } from "framer-motion";
 
-function HeroVisual() {
+export function SpotlightCard({ title, metric }) {
   return (
-    <div className="relative mx-auto w-full max-w-[540px]">
-      {/* <BackgroundAtmosphere /> */}
-      <div className="overflow-hidden rounded-2xl border border-white/10 bg-[#101a2c] shadow-2xl shadow-black/30">
-        {/* Preview header */}
-        <div className="flex items-center justify-between border-b border-white/10 px-4 py-4 sm:px-5">
-          <div className="flex items-center gap-2.5">
-            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-emerald-400/10 text-emerald-400">
-              <HiSparkles className="h-4 w-4" />
-            </div>
+    <motion.div
+      whileHover={{ y: -4 }}
+      className="relative rounded-2xl border border-white/10 bg-[#0B0B0E] p-6"
+    >
+      <span className="text-xs font-mono text-emerald-400">SYNCXEL // UI</span>
+      <h3 className="mt-2 text-lg font-semibold text-white">{title}</h3>
+      <p className="mt-1 text-3xl font-bold tracking-tight">{metric}</p>
+    </motion.div>
+  );
+}`;
 
-            <div>
-              <p className="text-xs font-semibold text-white">
-                SyncXel Resources
-              </p>
-              <p className="mt-0.5 text-[10px] text-slate-500">
-                Your creative starting point
-              </p>
+function InteractiveStudioStage() {
+  const [activeTab, setActiveTab] = useState("ui");
+  const [glowEnabled, setGlowEnabled] = useState(true);
+  const [pulseCount, setPulseCount] = useState(128);
+  const [copied, setCopied] = useState(false);
+  const [mousePos, setMousePos] = useState({ x: 500, y: 120 });
+
+  const handleMouseMove = (e) => {
+    const rect = e.currentTarget.getBoundingClientRect();
+    setMousePos({
+      x: e.clientX - rect.left,
+      y: e.clientY - rect.top,
+    });
+  };
+
+  const handleCopy = () => {
+    navigator.clipboard?.writeText(codeSnippet);
+    setCopied(true);
+    setTimeout(() => setCopied(false), 1800);
+  };
+
+  const tabs = [
+    { id: "ui", label: "Interactive UI", icon: HiCubeTransparent },
+    { id: "agency", label: "Studio Work", icon: HiComputerDesktop },
+    { id: "code", label: "Clean Code", icon: HiCodeBracket },
+  ];
+
+  return (
+    <div
+      onMouseMove={handleMouseMove}
+      className="group relative mx-auto mt-14 w-full max-w-5xl rounded-[26px] border border-white/[0.09] bg-[#0B0B0E]/90 p-2 shadow-[0_30px_120px_-20px_rgba(0,0,0,0.95)] backdrop-blur-2xl sm:mt-16 sm:p-2.5">
+      {/* Top 1px Specular Highlight */}
+      <div className="pointer-events-none absolute inset-x-12 -top-px h-px bg-gradient-to-r from-transparent via-emerald-400/60 to-transparent" />
+
+      {/* Dynamic Cursor Spotlight */}
+      <div
+        className="pointer-events-none absolute inset-0 rounded-[26px] opacity-0 transition-opacity duration-500 group-hover:opacity-100"
+        style={{
+          background: `radial-gradient(520px circle at ${mousePos.x}px ${mousePos.y}px, rgba(16, 185, 129, 0.11), transparent 60%)`,
+        }}
+      />
+
+      {/* Inner Workspace Frame */}
+      <div className="relative overflow-hidden rounded-[20px] border border-white/[0.06] bg-[#070709]">
+        {/* Top Bar (macOS / Linear inspired) */}
+        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/[0.07] bg-[#0B0B0E]/95 px-4 py-3 sm:px-5">
+          {/* Window Dots + Domain */}
+          <div className="flex items-center gap-3">
+            <div className="flex items-center gap-1.5">
+              <span className="h-2.5 w-2.5 rounded-full bg-zinc-700/80" />
+              <span className="h-2.5 w-2.5 rounded-full bg-zinc-700/80" />
+              <span className="h-2.5 w-2.5 rounded-full bg-emerald-500/80 shadow-[0_0_8px_rgba(16,185,129,0.7)]" />
+            </div>
+            <div className="hidden items-center gap-1.5 rounded-md border border-white/[0.06] bg-white/[0.02] px-2.5 py-1 font-mono text-[11px] text-zinc-400 sm:flex">
+              <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+              syncxelstudio.com/playground
             </div>
           </div>
 
-          <span className="rounded-full border border-emerald-400/20 bg-emerald-400/10 px-2.5 py-1 text-[9px] font-semibold tracking-wide text-emerald-400">
-            EXPLORE
-          </span>
+          {/* Interactive Mode Switcher */}
+          <div className="flex items-center gap-1 rounded-xl border border-white/[0.07] bg-[#050507] p-1">
+            {tabs.map((tab) => {
+              const Icon = tab.icon;
+              const isActive = activeTab === tab.id;
+              return (
+                <button
+                  key={tab.id}
+                  type="button"
+                  onClick={() => setActiveTab(tab.id)}
+                  className={`relative flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-[11px] font-medium transition-colors ${
+                    isActive
+                      ? "text-[#050507]"
+                      : "text-zinc-400 hover:text-white"
+                  }`}>
+                  {isActive && (
+                    <motion.span
+                      layoutId="activeStudioTab"
+                      transition={{
+                        type: "spring",
+                        stiffness: 420,
+                        damping: 32,
+                      }}
+                      className="absolute inset-0 rounded-lg bg-emerald-400 shadow-[0_0_20px_rgba(52,211,153,0.4)]"
+                    />
+                  )}
+                  <Icon className="relative z-10 h-3.5 w-3.5" />
+                  <span className="relative z-10">{tab.label}</span>
+                </button>
+              );
+            })}
+          </div>
         </div>
 
-        {/* Resource list */}
-        <div className="space-y-3 p-4 sm:p-5">
-          {resources.map((item, index) => {
-            const Icon = item.icon;
+        {/* Dynamic Canvas Content */}
+        <div className="relative min-h-[340px] p-5 sm:min-h-[370px] sm:p-7">
+          {/* Subtle inner engineering grid */}
+          <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.025)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.025)_1px,transparent_1px)] bg-[size:36px_36px] [mask-image:radial-gradient(ellipse_at_center,black_45%,transparent_100%)]" />
 
-            return (
+          <AnimatePresence mode="wait">
+            {/* TAB 1: LIVE INTERACTIVE UI COMPONENTS */}
+            {activeTab === "ui" && (
               <motion.div
-                key={item.number}
-                initial={{ opacity: 0, y: 12 }}
+                key="ui"
+                initial={{ opacity: 0, y: 10 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{
-                  duration: 0.4,
-                  delay: 0.15 + index * 0.1,
-                }}
-                className="group flex items-center gap-3 rounded-xl border border-white/[0.07] bg-[#172338] p-3.5 transition-colors duration-300 hover:border-emerald-400/30 sm:gap-4 sm:p-4">
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-400/10 text-emerald-400 transition-colors group-hover:bg-emerald-400 group-hover:text-[#07111f]">
-                  <Icon className="h-5 w-5" />
+                exit={{ opacity: 0, y: -10 }}
+                transition={{ duration: 0.25 }}
+                className="relative z-10 grid gap-4 md:grid-cols-12">
+                {/* Left Big Interactive Card */}
+                <div
+                  className={`relative flex flex-col justify-between overflow-hidden rounded-2xl border p-5 transition-all duration-500 md:col-span-7 ${
+                    glowEnabled
+                      ? "border-emerald-500/30 bg-gradient-to-br from-[#101815] via-[#0B0C0E] to-[#0B0B0E] shadow-[0_0_40px_-15px_rgba(16,185,129,0.35)]"
+                      : "border-white/[0.08] bg-[#0D0D11]"
+                  }`}>
+                  <div className="flex items-start justify-between gap-4">
+                    <div>
+                      <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/20 bg-emerald-500/10 px-2.5 py-0.5 font-mono text-[10px] text-emerald-300">
+                        <HiBolt className="h-3 w-3" />
+                        LIVE COMPONENT
+                      </span>
+                      <h3 className="mt-3 text-lg font-semibold tracking-tight text-white">
+                        Adaptive Surface System
+                      </h3>
+                      <p className="mt-1 text-xs leading-relaxed text-zinc-400">
+                        Try toggling the ambient engine or triggering
+                        micro-interactions below.
+                      </p>
+                    </div>
+
+                    {/* Real Working Toggle */}
+                    <button
+                      type="button"
+                      onClick={() => setGlowEnabled(!glowEnabled)}
+                      aria-label="Toggle ambient glow"
+                      className={`relative h-7 w-12 shrink-0 rounded-full border transition-colors duration-300 ${
+                        glowEnabled
+                          ? "border-emerald-400/50 bg-emerald-500/20"
+                          : "border-white/10 bg-zinc-900"
+                      }`}>
+                      <motion.span
+                        animate={{ x: glowEnabled ? 22 : 3 }}
+                        transition={{
+                          type: "spring",
+                          stiffness: 500,
+                          damping: 30,
+                        }}
+                        className={`block h-5 w-5 rounded-full ${
+                          glowEnabled
+                            ? "bg-emerald-400 shadow-[0_0_12px_rgba(52,211,153,0.9)]"
+                            : "bg-zinc-500"
+                        }`}
+                      />
+                    </button>
+                  </div>
+
+                  {/* Interactive Metric Bar + Action */}
+                  <div className="mt-7 flex flex-wrap items-end justify-between gap-4 border-t border-white/[0.07] pt-5">
+                    <div>
+                      <p className="font-mono text-[10px] uppercase tracking-wider text-zinc-500">
+                        Interaction Events
+                      </p>
+                      <motion.p
+                        key={pulseCount}
+                        initial={{ scale: 0.92, opacity: 0.6 }}
+                        animate={{ scale: 1, opacity: 1 }}
+                        className="mt-1 text-3xl font-bold tracking-tight text-white">
+                        {pulseCount}
+                        <span className="ml-1.5 text-xs font-medium text-emerald-400">
+                          +60fps
+                        </span>
+                      </motion.p>
+                    </div>
+
+                    <motion.button
+                      type="button"
+                      whileTap={{ scale: 0.95 }}
+                      onClick={() => setPulseCount((c) => c + 1)}
+                      className="inline-flex items-center gap-2 rounded-xl border border-emerald-400/30 bg-emerald-500/15 px-4 py-2 text-xs font-semibold text-emerald-300 transition-colors hover:bg-emerald-400 hover:text-[#050507]">
+                      <HiSparkles className="h-3.5 w-3.5" />
+                      Test Motion
+                    </motion.button>
+                  </div>
                 </div>
 
-                <div className="min-w-0 flex-1">
-                  <p className="text-[9px] font-semibold tracking-[0.13em] text-emerald-400/80">
-                    {item.tag}
-                  </p>
-                  <h3 className="mt-1 text-sm font-semibold text-white">
-                    {item.title}
-                  </h3>
-                  <p className="mt-0 text-[11px] text-slate-400">
-                    {item.description}
-                  </p>
-                </div>
+                {/* Right Stacked Micro Cards */}
+                <div className="flex flex-col gap-4 md:col-span-5">
+                  {/* Performance Card */}
+                  <div className="rounded-2xl border border-white/[0.08] bg-[#0D0D11] p-5">
+                    <div className="flex items-center justify-between">
+                      <span className="font-mono text-[10px] uppercase tracking-widest text-zinc-500">
+                        Production Ready
+                      </span>
+                      <span className="font-mono text-xs font-bold text-emerald-400">
+                        99.8%
+                      </span>
+                    </div>
+                    <div className="mt-3 flex items-end gap-1.5">
+                      {[42, 68, 55, 84, 72, 95, 88, 100].map((height, i) => (
+                        <motion.div
+                          key={i}
+                          initial={{ height: 0 }}
+                          animate={{ height: `${height * 0.56}px` }}
+                          transition={{ delay: i * 0.05, duration: 0.45 }}
+                          className={`flex-1 rounded-t-sm ${
+                            i >= 6
+                              ? "bg-gradient-to-t from-emerald-500/40 to-emerald-400"
+                              : "bg-white/[0.08]"
+                          }`}
+                        />
+                      ))}
+                    </div>
+                    <p className="mt-3 text-[11px] text-zinc-400">
+                      Zero bloat. Accessible React + Tailwind v4 primitives.
+                    </p>
+                  </div>
 
-                <span className="font-mono text-[10px] text-slate-600">
-                  {item.number}
-                </span>
+                  {/* Stack Pills Card */}
+                  <div className="flex flex-1 flex-col justify-between rounded-2xl border border-white/[0.08] bg-[#0D0D11] p-5">
+                    <p className="text-xs font-semibold text-white">
+                      Drop-in Architecture
+                    </p>
+                    <div className="mt-3 flex flex-wrap gap-2">
+                      {[
+                        "React 19",
+                        "Tailwind CSS",
+                        "Framer Motion",
+                        "TypeScript",
+                      ].map((tech) => (
+                        <span
+                          key={tech}
+                          className="rounded-lg border border-white/[0.08] bg-white/[0.03] px-2.5 py-1 font-mono text-[10px] text-zinc-300">
+                          {tech}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                </div>
               </motion.div>
-            );
-          })}
-        </div>
+            )}
 
-        {/* Bottom information */}
-        <div className="border-t border-white/10 px-4 py-4 sm:px-5">
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <div className="flex items-center gap-2">
-              <HiCheckCircle className="h-4 w-4 text-emerald-400" />
-              <span className="text-[11px] text-slate-400">
-                Built for modern digital projects
-              </span>
-            </div>
+            {/* TAB 2: AGENCY WORK (DESKTOP + FLOATING MOBILE MOCKUP) */}
+            {activeTab === "agency" && (
+              <motion.div
+                key="agency"
+                initial={{ opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -10 }}
+                transition={{ duration: 0.25 }}
+                className="relative z-10 grid items-center gap-6 md:grid-cols-12">
+                {/* Desktop Client Preview */}
+                <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-b from-[#131518] to-[#090A0C] p-5 md:col-span-8">
+                  <div className="flex items-center justify-between border-b border-white/[0.07] pb-3">
+                    <div className="flex items-center gap-2">
+                      <span className="h-2 w-2 rounded-full bg-emerald-400" />
+                      <span className="text-xs font-semibold text-white">
+                        Custom Brand Storefront & Web App
+                      </span>
+                    </div>
+                    <span className="rounded-full border border-white/10 bg-white/[0.03] px-2.5 py-0.5 font-mono text-[10px] text-zinc-400">
+                      DESKTOP VIEW
+                    </span>
+                  </div>
 
-            <span className="font-mono text-[10px] text-slate-600">
-              SYNCXEL / 001
-            </span>
-          </div>
+                  <div className="mt-5 grid gap-3 sm:grid-cols-3">
+                    <div className="rounded-xl border border-emerald-500/25 bg-emerald-500/[0.07] p-4 sm:col-span-2">
+                      <p className="font-mono text-[9px] uppercase tracking-widest text-emerald-300">
+                        CONVERSION-FIRST UX
+                      </p>
+                      <h4 className="mt-1.5 text-base font-bold text-white">
+                        High-Ticket Digital Flagships
+                      </h4>
+                      <p className="mt-1 text-[11px] leading-relaxed text-zinc-400">
+                        Bespoke landing pages, SaaS dashboards & luxury
+                        e-commerce engineered for speed.
+                      </p>
+                    </div>
+                    <div className="flex flex-col justify-between rounded-xl border border-white/[0.08] bg-[#0B0B0E] p-4">
+                      <span className="font-mono text-[10px] text-zinc-500">
+                        DELIVERY
+                      </span>
+                      <div>
+                        <p className="text-2xl font-bold text-white">2x</p>
+                        <p className="text-[10px] text-emerald-400">
+                          Faster launch
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="mt-3 grid grid-cols-3 gap-3">
+                    {["Custom UI/UX", "Full-Stack React", "SEO & Motion"].map(
+                      (item) => (
+                        <div
+                          key={item}
+                          className="rounded-xl border border-white/[0.06] bg-white/[0.02] px-3 py-2.5 text-center text-[11px] font-medium text-zinc-300">
+                          {item}
+                        </div>
+                      ),
+                    )}
+                  </div>
+                </div>
+
+                {/* Floating Mobile Mockup Frame */}
+                <div className="mx-auto w-full max-w-[230px] rounded-[28px] border-[3px] border-zinc-800 bg-[#0B0B0E] p-3 shadow-2xl md:col-span-4">
+                  <div className="mx-auto mb-3 h-1.5 w-12 rounded-full bg-zinc-800" />
+                  <div className="rounded-2xl border border-emerald-500/20 bg-gradient-to-b from-emerald-500/15 to-transparent p-3.5">
+                    <span className="font-mono text-[9px] text-emerald-300">
+                      MOBILE FIRST
+                    </span>
+                    <p className="mt-1 text-xs font-bold text-white">
+                      Pixel-Perfect Responsive
+                    </p>
+                    <div className="mt-3 grid grid-cols-2 gap-2">
+                      <div className="h-12 rounded-lg border border-white/10 bg-[#121216]" />
+                      <div className="h-12 rounded-lg border border-emerald-400/30 bg-emerald-500/10" />
+                    </div>
+                    <div className="mt-2 h-8 rounded-lg bg-emerald-400/90 text-center text-[10px] font-bold leading-8 text-[#050507]">
+                      Book Discovery Call
+                    </div>
+                  </div>
+                </div>
+              </motion.div>
+            )}
+
+            {/* TAB 3: CLEAN CODE PREVIEW WITH WORKING COPY */}
+            {activeTab === "code" && (
+              <motion.div
+                key="code"
+                initial={{ opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -10 }}
+                transition={{ duration: 0.25 }}
+                className="relative z-10 overflow-hidden rounded-2xl border border-white/[0.08] bg-[#0B0B0E]">
+                <div className="flex items-center justify-between border-b border-white/[0.07] px-4 py-2.5">
+                  <span className="font-mono text-[11px] text-zinc-400">
+                    SpotlightCard.jsx
+                  </span>
+                  <button
+                    type="button"
+                    onClick={handleCopy}
+                    className="inline-flex items-center gap-1.5 rounded-lg border border-white/10 bg-white/[0.04] px-2.5 py-1 text-[11px] font-medium text-zinc-300 transition-colors hover:border-emerald-500/40 hover:text-emerald-300">
+                    {copied ? (
+                      <>
+                        <HiCheck className="h-3.5 w-3.5 text-emerald-400" />
+                        Copied
+                      </>
+                    ) : (
+                      <>
+                        <HiClipboardDocument className="h-3.5 w-3.5" />
+                        Copy Snippet
+                      </>
+                    )}
+                  </button>
+                </div>
+                <pre className="overflow-x-auto p-5 font-mono text-xs leading-relaxed text-zinc-300">
+                  <code>{codeSnippet}</code>
+                </pre>
+              </motion.div>
+            )}
+          </AnimatePresence>
         </div>
       </div>
-
-      <div className="pointer-events-none absolute -bottom-5 -right-3 -z-10 h-32 w-32 rounded-full bg-emerald-500/10 blur-3xl" />
     </div>
   );
 }
@@ -836,17 +1721,14 @@ function HeroVisual() {
 export default function HeroSection() {
   const shouldReduceMotion = useReducedMotion();
 
-  const reveal = {
-    hidden: {
-      opacity: 0,
-      y: shouldReduceMotion ? 0 : 18,
-    },
+  const fadeUp = {
+    hidden: { opacity: 0, y: shouldReduceMotion ? 0 : 20 },
     visible: {
       opacity: 1,
       y: 0,
       transition: {
-        duration: shouldReduceMotion ? 0 : 0.45,
-        ease: "easeOut",
+        duration: shouldReduceMotion ? 0 : 0.55,
+        ease: [0.22, 1, 0.36, 1],
       },
     },
   };
@@ -854,129 +1736,141 @@ export default function HeroSection() {
   return (
     <section
       id="home"
-      className="relative isolate overflow-hidden bg-[#080f1e] text-white">
-      <BackgroundAtmosphere />
+      className="relative isolate overflow-hidden bg-[#050507] text-[#FAFAFA]">
+      {/* Architectural Hairline Grid */}
+      <div className="pointer-events-none absolute inset-0 -z-20 bg-[linear-gradient(to_right,rgba(255,255,255,0.035)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.035)_1px,transparent_1px)] bg-[size:64px_64px] [mask-image:radial-gradient(ellipse_75%_60%_at_50%_0%,#000_55%,transparent_100%)]" />
 
-      <div className="relative z-10 mx-auto max-w-7xl px-5 pb-16 pt-32 sm:px-8 sm:pb-20 sm:pt-36 lg:px-10 lg:pb-24 lg:pt-40">
-        {/* Hero content */}
-        <div className="grid items-center gap-14 lg:grid-cols-[1fr_0.95fr] lg:gap-12">
-          {/* Hero content */}
+      {/* Top Emerald Studio Aurora Beam */}
+      <div className="pointer-events-none absolute left-1/2 top-[-140px] -z-10 h-[420px] w-[780px] -translate-x-1/2 rounded-full bg-emerald-500/[0.14] blur-[130px]" />
+      <div className="pointer-events-none absolute left-1/2 top-0 -z-10 h-px w-[60%] -translate-x-1/2 bg-gradient-to-r from-transparent via-emerald-400/40 to-transparent" />
+
+      <div className="relative z-10 mx-auto max-w-6xl px-5 pb-24 pt-32 sm:px-8 sm:pt-40 lg:px-10">
+        {/* Centered Commanding Header */}
+        <motion.div
+          initial="hidden"
+          animate="visible"
+          variants={{
+            visible: {
+              transition: { staggerChildren: shouldReduceMotion ? 0 : 0.08 },
+            },
+          }}
+          className="mx-auto flex max-w-4xl flex-col items-center text-center">
+          {/* Announcement Pill */}
+          <motion.a
+            variants={fadeUp}
+            href="#dev-hub"
+            className="group inline-flex items-center gap-2.5 rounded-full border border-white/10 bg-white/[0.03] py-1.5 pl-2 pr-3.5 text-xs text-zinc-300 backdrop-blur-md transition-all hover:border-emerald-500/40 hover:bg-white/[0.06]">
+            <span className="rounded-full bg-emerald-400 px-2 py-0.5 font-mono text-[10px] font-bold uppercase tracking-wider text-[#050507]">
+              New
+            </span>
+            <span className="font-medium">
+              Syncxel Studio 2.0 — UI Systems & Custom Web Engineering
+            </span>
+            <HiArrowRight className="h-3.5 w-3.5 text-zinc-500 transition-transform group-hover:translate-x-0.5 group-hover:text-emerald-400" />
+          </motion.a>
+
+          {/* Giant Architectural Headline */}
+          <motion.h1
+            variants={fadeUp}
+            className="mt-8 text-[clamp(3rem,7.2vw,5.75rem)] font-bold leading-[0.98] tracking-[-0.055em]">
+            <span className="bg-gradient-to-b from-white via-white to-zinc-400 bg-clip-text text-transparent">
+              Build Faster.
+            </span>
+            <span className="mt-1.5 block bg-gradient-to-r from-emerald-300 via-emerald-400 to-teal-300 bg-clip-text text-transparent">
+              Launch Better.
+            </span>
+          </motion.h1>
+
+          {/* Subheadline */}
+          <motion.p
+            variants={fadeUp}
+            className="mt-6 max-w-2xl text-base leading-relaxed text-[#A1A1AA] sm:text-lg">
+            Production-grade React UI components, templates, and bespoke web
+            engineering for ambitious founders and developers worldwide.
+          </motion.p>
+
+          {/* Primary CTAs */}
           <motion.div
-            initial="hidden"
-            animate="visible"
-            variants={{
-              visible: {
-                transition: {
-                  staggerChildren: shouldReduceMotion ? 0 : 0.09,
-                },
-              },
-            }}
-            className="relative z-10 max-w-2xl">
-            <motion.div variants={reveal}>
-              <div className="inline-flex items-center gap-2 rounded-full border border-emerald-400/20 bg-emerald-400/[0.07] px-3.5 py-2">
-                <span className="h-2 w-2 rounded-full bg-emerald-400" />
-                <span className="text-[10px] font-semibold tracking-[0.16em] text-emerald-300">
-                  DIGITAL STUDIO & UI RESOURCES
-                </span>
-              </div>
-            </motion.div>
+            variants={fadeUp}
+            className="mt-9 flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row">
+            <a
+              href="#dev-hub"
+              className="group relative inline-flex h-12 w-full items-center justify-center gap-2.5 overflow-hidden rounded-xl bg-emerald-400 px-7 text-sm font-bold text-[#050507] shadow-[0_0_35px_-5px_rgba(52,211,153,0.55)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-emerald-300 sm:w-auto">
+              Explore Components
+              <HiArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+            </a>
 
-            <motion.p
-              variants={reveal}
-              className="mt-8 font-mono text-[11px] uppercase tracking-[0.2em] text-slate-500">
-              Build beyond the ordinary.
-            </motion.p>
+            <a
+              href="#agency-hub"
+              className="group inline-flex h-12 w-full items-center justify-center gap-2.5 rounded-xl border border-white/12 bg-white/[0.03] px-7 text-sm font-semibold text-white backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:border-emerald-500/40 hover:bg-white/[0.07] sm:w-auto">
+              Start a Project
+              <HiArrowUpRight className="h-4 w-4 text-emerald-400 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+            </a>
+          </motion.div>
 
-            <motion.h1
-              variants={reveal}
-              className="mt-4 text-[clamp(2.8rem,6vw,5.3rem)] font-bold leading-[1.04] tracking-[-0.055em]">
-              Build Better
-              <span className="mt-1 block text-emerald-400">
-                Digital Experiences.
-              </span>
-            </motion.h1>
-
-            <motion.p
-              variants={reveal}
-              className="mt-6 max-w-xl text-sm leading-tight text-slate-400 sm:text-base">
-              Everything you need to build better websites. Explore ready-made
-              React components, premium UI collections and practical resources —
-              or work with SyncXel to bring your business ideas to life.
-            </motion.p>
-
-            {/* Main actions */}
-            <motion.div
-              variants={reveal}
-              className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <a
-                href="#components-prev"
-                className="group inline-flex min-h-12 items-center justify-center gap-3 rounded-xl bg-emerald-400 px-6 py-3 text-sm font-bold text-[#07111f] transition-all duration-300 hover:-translate-y-1 hover:bg-emerald-300">
-                Explore Resources
-                <HiArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-              </a>
-
-              <a
-                href="#services"
-                className="group inline-flex min-h-12 items-center justify-center gap-3 rounded-xl border border-white/15 bg-white/[0.04] px-6 py-3 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:border-emerald-400/40 hover:bg-white/[0.08]">
-                Discuss a Project
-                <HiArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-              </a>
-            </motion.div>
-
-            {/* Audience information */}
-            <motion.div
-              variants={reveal}
-              className="mt-10 grid gap-5 border-t border-white/10 pt-6 sm:grid-cols-2 sm:gap-8">
-              <div>
-                <div className="flex items-center gap-2">
-                  <FaLaptopCode className="h-4 w-4 text-emerald-400" />
-                  <h2 className="text-xs font-bold text-white">
+          {/* Dual-Path Sleek Command Cards */}
+          <motion.div
+            variants={fadeUp}
+            className="mt-10 grid w-full max-w-2xl gap-3.5 text-left sm:grid-cols-2">
+            {/* Path 1: Developers */}
+            <a
+              href="#dev-hub"
+              className="group relative overflow-hidden rounded-2xl border border-white/[0.08] bg-[#0B0B0E]/85 p-4 backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:border-emerald-500/40 hover:bg-[#101015]">
+              <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-emerald-400/40 to-transparent opacity-0 transition-opacity group-hover:opacity-100" />
+              <div className="flex items-center justify-between">
+                <div className="flex items-center gap-2.5">
+                  <div className="flex h-8 w-8 items-center justify-center rounded-lg border border-emerald-500/20 bg-emerald-500/10 text-emerald-400">
+                    <HiCommandLine className="h-4 w-4" />
+                  </div>
+                  <span className="text-xs font-bold tracking-wide text-white">
                     For Developers
-                  </h2>
+                  </span>
                 </div>
-                <p className="mt-2 text-[11px] leading-tight text-slate-500">
-                  Components, UI Packs and Development Guides.
-                </p>
+                <HiArrowDownRight className="h-4 w-4 text-zinc-500 transition-all duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5 group-hover:text-emerald-400" />
               </div>
+              <p className="mt-2.5 text-xs leading-relaxed text-zinc-400">
+                Components, Pro UI Packs, Templates & Docs.
+              </p>
+            </a>
 
-              <div>
-                <div className="flex items-center gap-2">
-                  <LuBriefcaseBusiness className="h-4 w-4 text-emerald-400" />
-                  <h2 className="text-xs font-bold text-white">
+            {/* Path 2: Businesses */}
+            <a
+              href="#agency-hub"
+              className="group relative overflow-hidden rounded-2xl border border-white/[0.08] bg-[#0B0B0E]/85 p-4 backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:border-emerald-500/40 hover:bg-[#101015]">
+              <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-emerald-400/40 to-transparent opacity-0 transition-opacity group-hover:opacity-100" />
+              <div className="flex items-center justify-between">
+                <div className="flex items-center gap-2.5">
+                  <div className="flex h-8 w-8 items-center justify-center rounded-lg border border-emerald-500/20 bg-emerald-500/10 text-emerald-400">
+                    <LuLayers className="h-4 w-4" />
+                  </div>
+                  <span className="text-xs font-bold tracking-wide text-white">
                     For Businesses
-                  </h2>
+                  </span>
                 </div>
-                <p className="mt-2 text-[11px] leading-tight text-slate-500">
-                  Website Design, Interfaces and Custom Development.
-                </p>
+                <HiArrowDownRight className="h-4 w-4 text-zinc-500 transition-all duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5 group-hover:text-emerald-400" />
               </div>
-            </motion.div>
+              <p className="mt-2.5 text-xs leading-relaxed text-zinc-400">
+                Custom Websites, Design Systems & Full Builds.
+              </p>
+            </a>
           </motion.div>
+        </motion.div>
 
-          {/* Visual preview */}
-          <motion.div
-            initial={{
-              opacity: 0,
-              y: shouldReduceMotion ? 0 : 24,
-            }}
-            animate={{
-              opacity: 1,
-              y: 0,
-            }}
-            transition={{
-              duration: shouldReduceMotion ? 0 : 0.65,
-              delay: 0.2,
-            }}
-            className="relative z-10 px-1 sm:px-3 lg:px-0">
-            <HeroVisual />
-          </motion.div>
-        </div>
+        {/* Museum-Grade Interactive Studio Stage */}
+        <motion.div
+          initial={{ opacity: 0, y: shouldReduceMotion ? 0 : 32 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.7, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}>
+          <InteractiveStudioStage />
+        </motion.div>
 
-        {/* Bottom scroll indicator */}
-        <div className="mt-16 hidden items-center justify-center gap-3 border-t border-white/[0.07] pt-6 text-[10px] font-medium uppercase tracking-[0.2em] text-slate-600 md:flex">
-          <span className="h-px w-8 bg-slate-700" />
-          Explore what you can build
-          <span className="h-px w-8 bg-slate-700" />
+        {/* Minimal Trust Strip */}
+        <div className="mt-14 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 border-t border-white/[0.06] pt-8 font-mono text-[11px] uppercase tracking-[0.18em] text-zinc-500">
+          <span>React & Tailwind Specialists</span>
+          <span className="hidden h-1 w-1 rounded-full bg-emerald-500/60 sm:inline-block" />
+          <span>Based in Sri Lanka • Shipping Worldwide</span>
+          <span className="hidden h-1 w-1 rounded-full bg-emerald-500/60 sm:inline-block" />
+          <span>Fast Delivery</span>
         </div>
       </div>
     </section>
