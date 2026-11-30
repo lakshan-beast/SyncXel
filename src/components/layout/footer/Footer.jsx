@@ -435,6 +435,462 @@
 //   );
 // }
 
+// import React from "react";
+// import { motion, useReducedMotion } from "framer-motion";
+// import { Link } from "react-router-dom";
+// import {
+//   HiArrowRight,
+//   HiArrowUpRight,
+//   HiArrowUp,
+//   HiEnvelope,
+//   HiMapPin,
+// } from "react-icons/hi2";
+// import {
+//   FaGithub,
+//   FaWhatsapp,
+//   FaReact,
+//   FaHtml5,
+//   FaCss3Alt,
+//   FaJs,
+//   FaFigma,
+// } from "react-icons/fa";
+// import {
+//   SiTailwindcss,
+//   SiTypescript,
+//   SiNextdotjs,
+//   SiFramer,
+//   SiVite,
+//   SiVercel,
+// } from "react-icons/si";
+
+// const platformLinks = [
+//   { label: "Free Components", href: "/components" },
+//   { label: "UI Packs", href: "/#components-prev" },
+//   { label: "Full Templates", href: "/#components-prev" },
+//   { label: "Documentation", href: "/docs" },
+// ];
+
+// const serviceLinks = [
+//   { label: "Business Websites", href: "/#services" },
+//   { label: "Landing Pages", href: "/#services" },
+//   { label: "Portfolio Websites", href: "/#services" },
+//   { label: "Custom Development", href: "/#contact-section" },
+// ];
+
+// const exploreLinks = [
+//   { label: "About SyncXel", href: "/#team" },
+//   { label: "Our Projects", href: "/#team" },
+//   { label: "How We Work", href: "/#workflow" },
+//   { label: "Frequently Asked Questions", href: "/#faq" },
+// ];
+
+// const technologies = [
+//   {
+//     name: "React",
+//     category: "UI Library",
+//     icon: FaReact,
+//     url: "https://react.dev/",
+//   },
+//   {
+//     name: "Next.js",
+//     category: "Framework",
+//     icon: SiNextdotjs,
+//     url: "https://nextjs.org/",
+//   },
+//   {
+//     name: "JavaScript",
+//     category: "Programming",
+//     icon: FaJs,
+//     url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+//   },
+//   {
+//     name: "TypeScript",
+//     category: "Programming",
+//     icon: SiTypescript,
+//     url: "https://www.typescriptlang.org/",
+//   },
+//   {
+//     name: "Tailwind CSS",
+//     category: "Styling",
+//     icon: SiTailwindcss,
+//     url: "https://tailwindcss.com/",
+//   },
+//   {
+//     name: "HTML5",
+//     category: "Markup",
+//     icon: FaHtml5,
+//     url: "https://developer.mozilla.org/en-US/docs/Web/HTML",
+//   },
+//   {
+//     name: "CSS3",
+//     category: "Styling",
+//     icon: FaCss3Alt,
+//     url: "https://developer.mozilla.org/en-US/docs/Web/CSS",
+//   },
+//   {
+//     name: "Motion",
+//     category: "Animation",
+//     icon: SiFramer,
+//     url: "https://motion.dev/",
+//   },
+//   {
+//     name: "Vite",
+//     category: "Build Tool",
+//     icon: SiVite,
+//     url: "https://vite.dev/",
+//   },
+//   {
+//     name: "Figma",
+//     category: "Design",
+//     icon: FaFigma,
+//     url: "https://www.figma.com/",
+//   },
+//   {
+//     name: "GitHub",
+//     category: "Version Control",
+//     icon: FaGithub,
+//     url: "https://github.com/",
+//   },
+//   {
+//     name: "Vercel",
+//     category: "Deployment",
+//     icon: SiVercel,
+//     url: "https://vercel.com/",
+//   },
+// ];
+
+// const socialLinks = [
+//   {
+//     label: "GitHub",
+//     href: "https://github.com/lakshan-beast/SyncXel",
+//     icon: FaGithub,
+//   },
+//   {
+//     label: "WhatsApp",
+//     href: "https://wa.me/94707046840",
+//     icon: FaWhatsapp,
+//   },
+//   {
+//     label: "Email",
+//     href: "mailto:syncxelofficial@gmail.com",
+//     icon: HiEnvelope,
+//   },
+// ];
+
+// function FooterLink({ href, children }) {
+//   const className =
+//     "group inline-flex w-fit items-center gap-1.5 text-[13px] text-slate-400 transition-colors duration-200 hover:text-emerald-400";
+
+//   if (href.startsWith("http") || href.startsWith("mailto:")) {
+//     return (
+//       <a
+//         href={href}
+//         className={className}
+//         target={href.startsWith("http") ? "_blank" : undefined}
+//         rel={href.startsWith("http") ? "noopener noreferrer" : undefined}>
+//         {children}
+//         {href.startsWith("http") && (
+//           <HiArrowUpRight className="h-3 w-3 opacity-0 transition-opacity group-hover:opacity-100" />
+//         )}
+//       </a>
+//     );
+//   }
+
+//   if (href.startsWith("/#")) {
+//     return (
+//       <a href={href} className={className}>
+//         {children}
+//       </a>
+//     );
+//   }
+
+//   return (
+//     <Link to={href} className={className}>
+//       {children}
+//     </Link>
+//   );
+// }
+
+// function FooterColumn({ title, links }) {
+//   return (
+//     <div>
+//       <h3 className="mb-4 text-[11px] font-bold uppercase tracking-[0.16em] text-white">
+//         {title}
+//       </h3>
+
+//       <ul className="flex flex-col gap-2 pl-1">
+//         {links.map((link) => (
+//           <li key={link.label}>
+//             <FooterLink href={link.href}>{link.label}</FooterLink>
+//           </li>
+//         ))}
+//       </ul>
+//     </div>
+//   );
+// }
+
+// function TechnologyCard({ technology }) {
+//   const Icon = technology.icon;
+
+//   return (
+//     <a
+//       href={technology.url}
+//       target="_blank"
+//       rel="noopener noreferrer"
+//       className="group flex items-center gap-3 rounded-xl border border-white/[0.07] bg-[#101a2c] p-3 transition-all duration-300 hover:-translate-y-1 hover:border-emerald-400/25 hover:bg-[#142238]"
+//       aria-label={`Visit official ${technology.name} website`}>
+//       <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-white/[0.05] text-slate-300 transition-all duration-300 group-hover:bg-emerald-400 group-hover:text-[#080f1e]">
+//         <Icon aria-hidden="true" focusable="false" className="h-4.75 w-4.75" />
+//       </div>
+
+//       <div className="min-w-0 flex-1">
+//         <p className="truncate text-xs font-semibold text-slate-200">
+//           {technology.name}
+//         </p>
+
+//         <p className="text-[10px] text-slate-500">{technology.category}</p>
+//       </div>
+
+//       <HiArrowUpRight className="h-3.5 w-3.5 shrink-0 text-emerald-400 opacity-0 transition-all duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:opacity-100" />
+//     </a>
+//   );
+// }
+
+// export default function Footer() {
+//   const shouldReduceMotion = useReducedMotion();
+
+//   const reveal = shouldReduceMotion
+//     ? {}
+//     : {
+//         initial: { opacity: 0, y: 18 },
+//         whileInView: { opacity: 1, y: 0 },
+//         viewport: { once: true, amount: 0.15 },
+//         transition: { duration: 0.55, ease: "easeOut" },
+//       };
+
+//   return (
+//     <footer
+//       id="footer"
+//       className="relative overflow-hidden rounded-2xl border-t border-white/[0.08] bg-[#080f1e] text-white">
+//       {/* Background atmosphere */}
+//       <div
+//         aria-hidden="true"
+//         className="pointer-events-none absolute inset-0 overflow-hidden">
+//         <div className="absolute -right-60 top-0 h-[450px] w-[450px] rounded-full bg-emerald-400/[0.05] blur-[130px]" />
+
+//         <div className="absolute -left-40 bottom-0 h-[350px] w-[350px] rounded-full bg-slate-400/[0.04] blur-[120px]" />
+
+//         <div
+//           className="absolute inset-0 opacity-[0.025]"
+//           style={{
+//             backgroundImage:
+//               "linear-gradient(to right, rgba(148,163,184,0.2) 1px, transparent 1px), linear-gradient(to bottom, rgba(148,163,184,0.2) 1px, transparent 1px)",
+//             backgroundSize: "56px 56px",
+//           }}
+//         />
+//       </div>
+
+//       <div className="relative mx-auto max-w-full px-5 sm:px-8 lg:px-10">
+//         {/* CTA Section */}
+//         <motion.div
+//           {...reveal}
+//           className="relative mx-auto max-w-5xl overflow-hidden border-b border-white/[0.08] py-16 sm:py-18">
+//           <div
+//             aria-hidden="true"
+//             className="pointer-events-none absolute -right-20 -top-20 h-72 w-72 rounded-full border border-emerald-400/[0.08]"
+//           />
+
+//           <div
+//             aria-hidden="true"
+//             className="pointer-events-none absolute -right-8 -top-8 h-48 w-48 rounded-full border border-emerald-400/[0.08]"
+//           />
+
+//           <div className="relative flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
+//             <div className="max-w-3xl">
+//               <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-emerald-400/70">
+//                 // let's build something meaningful
+//               </p>
+
+//               <h2 className="mt-5 text-4xl font-semibold leading-[1.08] tracking-[-0.06em] text-white sm:text-5xl lg:text-6xl">
+//                 Have an idea?
+//                 <span className="mt-1 block bg-gradient-to-r from-slate-400 via-white to-slate-500 bg-clip-text text-transparent">
+//                   Let's make it real.
+//                 </span>
+//               </h2>
+
+//               <p className="mt-5 max-w-xl text-sm leading-relaxed text-slate-400">
+//                 From developer resources to custom digital experiences, let's
+//                 turn your next idea into something worth building.
+//               </p>
+//             </div>
+
+//             <div className="flex flex-col gap-2 sm:flex-row lg:shrink-0">
+//               <a
+//                 href="/#contact-section"
+//                 className="group inline-flex items-center justify-center gap-3 rounded-xl bg-emerald-400 px-6 py-4 text-sm font-semibold text-[#080f1e] transition-all duration-300 hover:-translate-y-1 hover:bg-emerald-300">
+//                 Start a Project
+//                 <HiArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+//               </a>
+
+//               <Link
+//                 to="/components"
+//                 className="inline-flex items-center justify-center gap-3 rounded-xl border border-white/10 bg-[#101a2c] px-6 py-4 text-sm font-semibold text-slate-200 transition-all duration-300 hover:-translate-y-1 hover:border-emerald-400/25 hover:bg-[#142238]">
+//                 Explore Resources
+//                 <HiArrowRight className="h-4 w-4 text-emerald-400" />
+//               </Link>
+//             </div>
+//           </div>
+//         </motion.div>
+
+//         {/* Main Footer Navigation */}
+//         <motion.div
+//           {...reveal}
+//           className="mx-auto grid max-w-7xl gap-14 py-16 lg:grid-cols-[1.25fr_2fr]">
+//           {/* Brand */}
+//           <div>
+//             <Link to="/" className="inline-flex items-center gap-3">
+//               <img
+//                 src="/logo-s.webp"
+//                 alt="SyncXel"
+//                 className="h-11 w-12 rounded-full border border-white/10 object-cover p-0.5"
+//               />
+
+//               <div>
+//                 <span className="block text-2xl font-bold tracking-tight text-white">
+//                   SyncXel
+//                 </span>
+
+//                 <span className="mt-0 block font-mono text-[9px] tracking-[0.2em] text-slate-500">
+//                   DIGITAL EXPERIENCES
+//                 </span>
+//               </div>
+//             </Link>
+
+//             <p className="mt-6 max-w-xs text-sm leading-relaxed text-slate-400">
+//               Building thoughtful digital experiences, useful developer
+//               resources, and modern web solutions.
+//             </p>
+
+//             <div className="mt-6 flex flex-wrap gap-2">
+//               {socialLinks.map((social) => {
+//                 const Icon = social.icon;
+
+//                 return (
+//                   <a
+//                     key={social.label}
+//                     href={social.href}
+//                     target={
+//                       social.href.startsWith("http") ? "_blank" : undefined
+//                     }
+//                     rel={
+//                       social.href.startsWith("http")
+//                         ? "noopener noreferrer"
+//                         : undefined
+//                     }
+//                     aria-label={social.label}
+//                     className="inline-flex items-center gap-2 rounded-lg border border-white/[0.08] bg-[#101a2c] px-3 py-2.5 text-[11px] font-medium text-slate-300 transition-all duration-300 hover:-translate-y-0.5 hover:border-emerald-400/30 hover:text-emerald-400">
+//                     <Icon
+//                       aria-hidden="true"
+//                       focusable="false"
+//                       className="h-3.5 w-3.5"
+//                     />
+//                     {social.label}
+//                   </a>
+//                 );
+//               })}
+//             </div>
+
+//             <div className="mt-8 flex items-center gap-2 text-xs text-slate-500">
+//               <HiMapPin className="h-4 w-4 text-emerald-400" />
+//               Sri Lanka
+//             </div>
+//           </div>
+
+//           {/* Navigation Columns */}
+//           <div className="grid grid-cols-2 gap-x-8 gap-y-12 sm:grid-cols-3">
+//             <FooterColumn title="Platform" links={platformLinks} />
+//             <FooterColumn title="Services" links={serviceLinks} />
+//             <FooterColumn title="Explore" links={exploreLinks} />
+//           </div>
+//         </motion.div>
+
+//         {/* Technology Resources */}
+//         <motion.div
+//           {...reveal}
+//           className="mx-auto max-w-7xl border-y border-white/[0.08] py-12">
+//           <div className="mb-7 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+//             <div>
+//               <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-emerald-400/60">
+//                 // technology_stack_and_resources
+//               </p>
+
+//               <h2 className="mt-3 text-xl font-semibold tracking-tight text-white sm:text-2xl">
+//                 Tech Stack & Resources
+//               </h2>
+
+//               <p className="mt-2 text-xs leading-6 text-slate-400">
+//                 Technologies and tools behind modern digital experiences.
+//               </p>
+//             </div>
+
+//             <span className="text-[10px] text-slate-500">
+//               External links · Official websites
+//             </span>
+//           </div>
+
+//           <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6">
+//             {technologies.map((technology) => (
+//               <TechnologyCard key={technology.name} technology={technology} />
+//             ))}
+//           </div>
+//         </motion.div>
+
+//         {/* Bottom Bar */}
+//         <div className="mx-auto flex max-w-7xl flex-col items-center gap-4 border-t border-white/[0.08] py-8 sm:flex-row sm:justify-between">
+//           <p className="text-center text-[11px] text-slate-500 sm:text-left">
+//             Copyright © {new Date().getFullYear()}{" "}
+//             <span className="text-slate-300">SyncXel Web Solutions</span>. All
+//             rights reserved.
+//           </p>
+
+//           <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+//             <Link
+//               to="/legal"
+//               className="text-[11px] text-slate-500 transition-colors hover:text-emerald-400">
+//               Privacy & Terms
+//             </Link>
+
+//             <a
+//               href="mailto:syncxelofficial@gmail.com"
+//               className="text-[11px] text-slate-500 transition-colors hover:text-emerald-400">
+//               Contact Us
+//             </a>
+//           </div>
+
+//           <button
+//             type="button"
+//             onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+//             className="group inline-flex items-center gap-2 text-[11px] font-medium text-slate-400 transition-colors hover:text-emerald-400">
+//             Back to top
+//             <HiArrowUp className="h-3.5 w-3.5 transition-transform group-hover:-translate-y-1" />
+//           </button>
+//         </div>
+
+//         {/* Brand Statement */}
+//         <div className="relative mb-12 overflow-hidden py-4 pt-6 sm:mb-0 sm:py-5">
+//           <p className="pointer-events-none select-none bg-gradient-to-b from-slate-700 via-white/20 to-slate-700 bg-clip-text text-center text-[clamp(4rem,13vw,24rem)] font-bold leading-none tracking-[-0.01em] text-transparent">
+//             SYNCXEL .
+//           </p>
+
+//           <p className="mt-1 text-center font-mono text-[9px] uppercase tracking-[0.28em] text-slate-500">
+//             Built with creativity. Powered by technology.
+//           </p>
+//         </div>
+//       </div>
+//     </footer>
+//   );
+// }
+
 import React from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { Link } from "react-router-dom";
@@ -445,15 +901,7 @@ import {
   HiEnvelope,
   HiMapPin,
 } from "react-icons/hi2";
-import {
-  FaGithub,
-  FaWhatsapp,
-  FaReact,
-  FaHtml5,
-  FaCss3Alt,
-  FaJs,
-  FaFigma,
-} from "react-icons/fa";
+import { FaGithub, FaWhatsapp, FaReact, FaFigma } from "react-icons/fa";
 import {
   SiTailwindcss,
   SiTypescript,
@@ -463,100 +911,36 @@ import {
   SiVercel,
 } from "react-icons/si";
 
-const platformLinks = [
+const resourceLinks = [
   { label: "Free Components", href: "/components" },
-  { label: "UI Packs", href: "/#components-prev" },
-  { label: "Full Templates", href: "/#components-prev" },
+  { label: "Pro UI Packs", href: "/ui-packs" },
+  { label: "Templates", href: "/templates" },
   { label: "Documentation", href: "/docs" },
 ];
 
-const serviceLinks = [
-  { label: "Business Websites", href: "/#services" },
-  { label: "Landing Pages", href: "/#services" },
-  { label: "Portfolio Websites", href: "/#services" },
-  { label: "Custom Development", href: "/#contact-section" },
+const studioLinks = [
+  { label: "Custom Websites", href: "/services" },
+  { label: "Selected Work", href: "/projects" },
+  { label: "Why Syncxel", href: "/#why-syncxel" },
+  { label: "Start a Project", href: "/contact" },
 ];
 
-const exploreLinks = [
-  { label: "About SyncXel", href: "/#team" },
-  { label: "Our Projects", href: "/#team" },
-  { label: "How We Work", href: "/#workflow" },
-  { label: "Frequently Asked Questions", href: "/#faq" },
+const companyLinks = [
+  { label: "Developer Hub", href: "/#dev-hub" },
+  { label: "Agency Hub", href: "/#agency-hub" },
+  { label: "FAQs", href: "/contact#faq" },
+  { label: "Contact Us", href: "/contact" },
 ];
 
-const technologies = [
-  {
-    name: "React",
-    category: "UI Library",
-    icon: FaReact,
-    url: "https://react.dev/",
-  },
-  {
-    name: "Next.js",
-    category: "Framework",
-    icon: SiNextdotjs,
-    url: "https://nextjs.org/",
-  },
-  {
-    name: "JavaScript",
-    category: "Programming",
-    icon: FaJs,
-    url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
-  },
-  {
-    name: "TypeScript",
-    category: "Programming",
-    icon: SiTypescript,
-    url: "https://www.typescriptlang.org/",
-  },
-  {
-    name: "Tailwind CSS",
-    category: "Styling",
-    icon: SiTailwindcss,
-    url: "https://tailwindcss.com/",
-  },
-  {
-    name: "HTML5",
-    category: "Markup",
-    icon: FaHtml5,
-    url: "https://developer.mozilla.org/en-US/docs/Web/HTML",
-  },
-  {
-    name: "CSS3",
-    category: "Styling",
-    icon: FaCss3Alt,
-    url: "https://developer.mozilla.org/en-US/docs/Web/CSS",
-  },
-  {
-    name: "Motion",
-    category: "Animation",
-    icon: SiFramer,
-    url: "https://motion.dev/",
-  },
-  {
-    name: "Vite",
-    category: "Build Tool",
-    icon: SiVite,
-    url: "https://vite.dev/",
-  },
-  {
-    name: "Figma",
-    category: "Design",
-    icon: FaFigma,
-    url: "https://www.figma.com/",
-  },
-  {
-    name: "GitHub",
-    category: "Version Control",
-    icon: FaGithub,
-    url: "https://github.com/",
-  },
-  {
-    name: "Vercel",
-    category: "Deployment",
-    icon: SiVercel,
-    url: "https://vercel.com/",
-  },
+const techStack = [
+  { name: "React", icon: FaReact },
+  { name: "Next.js", icon: SiNextdotjs },
+  { name: "TypeScript", icon: SiTypescript },
+  { name: "Tailwind CSS", icon: SiTailwindcss },
+  { name: "Motion", icon: SiFramer },
+  { name: "Vite", icon: SiVite },
+  { name: "Figma", icon: FaFigma },
+  { name: "Vercel", icon: SiVercel },
 ];
 
 const socialLinks = [
@@ -579,7 +963,7 @@ const socialLinks = [
 
 function FooterLink({ href, children }) {
   const className =
-    "group inline-flex w-fit items-center gap-1.5 text-[13px] text-slate-400 transition-colors duration-200 hover:text-emerald-400";
+    "group inline-flex w-fit items-center gap-1.5 text-[13px] text-[#A1A1AA] transition-colors duration-200 hover:text-emerald-400";
 
   if (href.startsWith("http") || href.startsWith("mailto:")) {
     return (
@@ -596,7 +980,7 @@ function FooterLink({ href, children }) {
     );
   }
 
-  if (href.startsWith("/#")) {
+  if (href.includes("#")) {
     return (
       <a href={href} className={className}>
         {children}
@@ -614,11 +998,10 @@ function FooterLink({ href, children }) {
 function FooterColumn({ title, links }) {
   return (
     <div>
-      <h3 className="mb-4 text-[11px] font-bold uppercase tracking-[0.16em] text-white">
+      <h3 className="mb-4 font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-[#FAFAFA]">
         {title}
       </h3>
-
-      <ul className="flex flex-col gap-2 pl-1">
+      <ul className="flex flex-col gap-2.5">
         {links.map((link) => (
           <li key={link.label}>
             <FooterLink href={link.href}>{link.label}</FooterLink>
@@ -626,33 +1009,6 @@ function FooterColumn({ title, links }) {
         ))}
       </ul>
     </div>
-  );
-}
-
-function TechnologyCard({ technology }) {
-  const Icon = technology.icon;
-
-  return (
-    <a
-      href={technology.url}
-      target="_blank"
-      rel="noopener noreferrer"
-      className="group flex items-center gap-3 rounded-xl border border-white/[0.07] bg-[#101a2c] p-3 transition-all duration-300 hover:-translate-y-1 hover:border-emerald-400/25 hover:bg-[#142238]"
-      aria-label={`Visit official ${technology.name} website`}>
-      <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-white/[0.05] text-slate-300 transition-all duration-300 group-hover:bg-emerald-400 group-hover:text-[#080f1e]">
-        <Icon aria-hidden="true" focusable="false" className="h-4.75 w-4.75" />
-      </div>
-
-      <div className="min-w-0 flex-1">
-        <p className="truncate text-xs font-semibold text-slate-200">
-          {technology.name}
-        </p>
-
-        <p className="text-[10px] text-slate-500">{technology.category}</p>
-      </div>
-
-      <HiArrowUpRight className="h-3.5 w-3.5 shrink-0 text-emerald-400 opacity-0 transition-all duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:opacity-100" />
-    </a>
   );
 }
 
@@ -665,116 +1021,125 @@ export default function Footer() {
         initial: { opacity: 0, y: 18 },
         whileInView: { opacity: 1, y: 0 },
         viewport: { once: true, amount: 0.15 },
-        transition: { duration: 0.55, ease: "easeOut" },
+        transition: { duration: 0.5, ease: [0.22, 1, 0.36, 1] },
       };
 
   return (
     <footer
       id="footer"
-      className="relative overflow-hidden rounded-2xl border-t border-white/[0.08] bg-[#080f1e] text-white">
-      {/* Background atmosphere */}
+      className="relative overflow-hidden border-t border-white/[0.08] bg-[#050507] text-[#FAFAFA]">
+      {/* Top 1px Specular Emerald Highlight */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-emerald-400/45 to-transparent"
+      />
+
+      {/* Subtle Ambient Atmosphere */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 overflow-hidden">
-        <div className="absolute -right-60 top-0 h-[450px] w-[450px] rounded-full bg-emerald-400/[0.05] blur-[130px]" />
-
-        <div className="absolute -left-40 bottom-0 h-[350px] w-[350px] rounded-full bg-slate-400/[0.04] blur-[120px]" />
-
+        <div className="absolute left-1/2 top-0 h-[360px] w-[720px] -translate-x-1/2 rounded-full bg-emerald-500/[0.07] blur-[140px]" />
         <div
-          className="absolute inset-0 opacity-[0.025]"
+          className="absolute inset-0 opacity-[0.35]"
           style={{
             backgroundImage:
-              "linear-gradient(to right, rgba(148,163,184,0.2) 1px, transparent 1px), linear-gradient(to bottom, rgba(148,163,184,0.2) 1px, transparent 1px)",
-            backgroundSize: "56px 56px",
+              "linear-gradient(to right, rgba(255,255,255,0.025) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.025) 1px, transparent 1px)",
+            backgroundSize: "64px 64px",
+            maskImage:
+              "radial-gradient(ellipse 80% 60% at 50% 0%, #000 35%, transparent 100%)",
+            WebkitMaskImage:
+              "radial-gradient(ellipse 80% 60% at 50% 0%, #000 35%, transparent 100%)",
           }}
         />
       </div>
 
-      <div className="relative mx-auto max-w-full px-5 sm:px-8 lg:px-10">
-        {/* CTA Section */}
-        <motion.div
-          {...reveal}
-          className="relative mx-auto max-w-5xl overflow-hidden border-b border-white/[0.08] py-16 sm:py-18">
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute -right-20 -top-20 h-72 w-72 rounded-full border border-emerald-400/[0.08]"
-          />
+      <div className="relative mx-auto max-w-6xl px-5 sm:px-8 lg:px-10">
+        {/* Studio CTA Banner */}
+        <motion.div {...reveal} className="pt-16 sm:pt-20">
+          <div className="relative overflow-hidden rounded-[24px] border border-white/[0.09] bg-[#0B0B0E]/90 p-7 sm:p-10 lg:p-12">
+            {/* Inner Top Highlight */}
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-x-12 top-0 h-px bg-gradient-to-r from-transparent via-emerald-400/50 to-transparent"
+            />
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute -right-24 -top-24 h-64 w-64 rounded-full bg-emerald-500/[0.1] blur-[90px]"
+            />
 
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute -right-8 -top-8 h-48 w-48 rounded-full border border-emerald-400/[0.08]"
-          />
-
-          <div className="relative flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
-            <div className="max-w-3xl">
-              <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-emerald-400/70">
-                // let's build something meaningful
-              </p>
-
-              <h2 className="mt-5 text-4xl font-semibold leading-[1.08] tracking-[-0.06em] text-white sm:text-5xl lg:text-6xl">
-                Have an idea?
-                <span className="mt-1 block bg-gradient-to-r from-slate-400 via-white to-slate-500 bg-clip-text text-transparent">
-                  Let's make it real.
+            <div className="relative flex flex-col gap-7 lg:flex-row lg:items-end lg:justify-between">
+              <div className="max-w-2xl">
+                <span className="inline-flex items-center gap-2 rounded-full border border-emerald-500/20 bg-emerald-500/[0.08] px-3 py-1 font-mono text-[10px] font-medium uppercase tracking-[0.18em] text-emerald-300">
+                  <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+                  Available for new projects
                 </span>
-              </h2>
 
-              <p className="mt-5 max-w-xl text-sm leading-relaxed text-slate-400">
-                From developer resources to custom digital experiences, let's
-                turn your next idea into something worth building.
-              </p>
-            </div>
+                <h2 className="mt-5 font-heading text-3xl font-bold leading-[1.06] tracking-[-0.04em] text-[#FAFAFA] sm:text-4xl lg:text-5xl">
+                  Have an idea?
+                  <span className="mt-1 block bg-gradient-to-r from-emerald-300 via-emerald-400 to-teal-300 bg-clip-text text-transparent">
+                    Let&apos;s build it better.
+                  </span>
+                </h2>
 
-            <div className="flex flex-col gap-2 sm:flex-row lg:shrink-0">
-              <a
-                href="/#contact-section"
-                className="group inline-flex items-center justify-center gap-3 rounded-xl bg-emerald-400 px-6 py-4 text-sm font-semibold text-[#080f1e] transition-all duration-300 hover:-translate-y-1 hover:bg-emerald-300">
-                Start a Project
-                <HiArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-              </a>
+                <p className="mt-4 max-w-lg text-sm leading-relaxed text-[#A1A1AA]">
+                  From production-grade React UI kits to custom brand flagships,
+                  partner with Syncxel Studio to launch faster.
+                </p>
+              </div>
 
-              <Link
-                to="/components"
-                className="inline-flex items-center justify-center gap-3 rounded-xl border border-white/10 bg-[#101a2c] px-6 py-4 text-sm font-semibold text-slate-200 transition-all duration-300 hover:-translate-y-1 hover:border-emerald-400/25 hover:bg-[#142238]">
-                Explore Resources
-                <HiArrowRight className="h-4 w-4 text-emerald-400" />
-              </Link>
+              <div className="flex flex-col gap-3 sm:flex-row lg:shrink-0">
+                <Link
+                  to="/contact"
+                  className="group inline-flex h-12 items-center justify-center gap-2.5 rounded-xl bg-emerald-400 px-6 text-sm font-bold text-[#050507] shadow-[0_0_30px_-5px_rgba(52,211,153,0.45)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-emerald-300">
+                  Start a Project
+                  <HiArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+                </Link>
+
+                <Link
+                  to="/components"
+                  className="group inline-flex h-12 items-center justify-center gap-2.5 rounded-xl border border-white/10 bg-white/[0.03] px-6 text-sm font-semibold text-[#FAFAFA] transition-all duration-300 hover:-translate-y-0.5 hover:border-emerald-500/40 hover:bg-white/[0.06]">
+                  Explore UI
+                  <HiArrowRight className="h-4 w-4 text-emerald-400 transition-transform group-hover:translate-x-0.5" />
+                </Link>
+              </div>
             </div>
           </div>
         </motion.div>
 
-        {/* Main Footer Navigation */}
+        {/* Main Footer Grid */}
         <motion.div
           {...reveal}
-          className="mx-auto grid max-w-7xl gap-14 py-16 lg:grid-cols-[1.25fr_2fr]">
-          {/* Brand */}
+          className="grid gap-12 py-16 lg:grid-cols-[1.3fr_2fr]">
+          {/* Brand Column */}
           <div>
-            <Link to="/" className="inline-flex items-center gap-3">
-              <img
-                src="/logo-s.webp"
-                alt="SyncXel"
-                className="h-11 w-12 rounded-full border border-white/10 object-cover p-0.5"
-              />
+            <Link to="/" className="group inline-flex items-center gap-3">
+              <div className="flex h-10 w-10 items-center justify-center overflow-hidden rounded-xl border border-emerald-500/25 bg-[#121215] p-0.5 transition-colors group-hover:border-emerald-400/50">
+                <img
+                  src="/logo-s.webp"
+                  alt="Syncxel Studio"
+                  className="h-full w-full rounded-[9px] object-cover"
+                />
+              </div>
 
-              <div>
-                <span className="block text-2xl font-bold tracking-tight text-white">
-                  SyncXel
+              <div className="flex items-baseline gap-1.5">
+                <span className="font-heading text-xl font-bold tracking-tight text-[#FAFAFA]">
+                  Syncxel
                 </span>
-
-                <span className="mt-0 block font-mono text-[9px] tracking-[0.2em] text-slate-500">
-                  DIGITAL EXPERIENCES
+                <span className="font-mono text-[10px] font-medium uppercase tracking-[0.16em] text-emerald-400">
+                  Studio
                 </span>
               </div>
             </Link>
 
-            <p className="mt-6 max-w-xs text-sm leading-relaxed text-slate-400">
-              Building thoughtful digital experiences, useful developer
-              resources, and modern web solutions.
+            <p className="mt-5 max-w-xs text-sm leading-relaxed text-[#A1A1AA]">
+              Premium React UI components, production templates, and bespoke web
+              engineering for ambitious brands.
             </p>
 
+            {/* Social Pills */}
             <div className="mt-6 flex flex-wrap gap-2">
               {socialLinks.map((social) => {
                 const Icon = social.icon;
-
                 return (
                   <a
                     key={social.label}
@@ -788,102 +1153,93 @@ export default function Footer() {
                         : undefined
                     }
                     aria-label={social.label}
-                    className="inline-flex items-center gap-2 rounded-lg border border-white/[0.08] bg-[#101a2c] px-3 py-2.5 text-[11px] font-medium text-slate-300 transition-all duration-300 hover:-translate-y-0.5 hover:border-emerald-400/30 hover:text-emerald-400">
-                    <Icon
-                      aria-hidden="true"
-                      focusable="false"
-                      className="h-3.5 w-3.5"
-                    />
+                    className="inline-flex items-center gap-2 rounded-xl border border-white/[0.08] bg-[#0B0B0E] px-3 py-2 text-xs font-medium text-zinc-300 transition-all duration-200 hover:-translate-y-0.5 hover:border-emerald-500/40 hover:text-emerald-400">
+                    <Icon className="h-3.5 w-3.5" aria-hidden="true" />
                     {social.label}
                   </a>
                 );
               })}
             </div>
 
-            <div className="mt-8 flex items-center gap-2 text-xs text-slate-500">
-              <HiMapPin className="h-4 w-4 text-emerald-400" />
-              Sri Lanka
+            <div className="mt-6 inline-flex items-center gap-2 font-mono text-[11px] text-zinc-500">
+              <HiMapPin className="h-3.5 w-3.5 text-emerald-400" />
+              Based in Sri Lanka • Shipping Worldwide
             </div>
           </div>
 
-          {/* Navigation Columns */}
-          <div className="grid grid-cols-2 gap-x-8 gap-y-12 sm:grid-cols-3">
-            <FooterColumn title="Platform" links={platformLinks} />
-            <FooterColumn title="Services" links={serviceLinks} />
-            <FooterColumn title="Explore" links={exploreLinks} />
+          {/* 3-Column Sitemap */}
+          <div className="grid grid-cols-2 gap-x-8 gap-y-10 sm:grid-cols-3">
+            <FooterColumn title="Resources" links={resourceLinks} />
+            <FooterColumn title="Studio" links={studioLinks} />
+            <FooterColumn title="Company" links={companyLinks} />
           </div>
         </motion.div>
 
-        {/* Technology Resources */}
+        {/* Minimal Single-Row Built-With Stack Strip */}
         <motion.div
           {...reveal}
-          className="mx-auto max-w-7xl border-y border-white/[0.08] py-12">
-          <div className="mb-7 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
-            <div>
-              <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-emerald-400/60">
-                // technology_stack_and_resources
-              </p>
+          className="flex flex-col items-start justify-between gap-4 border-y border-white/[0.07] py-6 md:flex-row md:items-center">
+          <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-zinc-500">
+            Engineered with
+          </span>
 
-              <h2 className="mt-3 text-xl font-semibold tracking-tight text-white sm:text-2xl">
-                Tech Stack & Resources
-              </h2>
-
-              <p className="mt-2 text-xs leading-6 text-slate-400">
-                Technologies and tools behind modern digital experiences.
-              </p>
-            </div>
-
-            <span className="text-[10px] text-slate-500">
-              External links · Official websites
-            </span>
-          </div>
-
-          <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6">
-            {technologies.map((technology) => (
-              <TechnologyCard key={technology.name} technology={technology} />
-            ))}
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
+            {techStack.map((tech) => {
+              const Icon = tech.icon;
+              return (
+                <div
+                  key={tech.name}
+                  className="group flex items-center gap-1.5 text-zinc-500 transition-colors hover:text-zinc-200">
+                  <Icon
+                    className="h-3.5 w-3.5 transition-colors group-hover:text-emerald-400"
+                    aria-hidden="true"
+                  />
+                  <span className="text-xs font-medium">{tech.name}</span>
+                </div>
+              );
+            })}
           </div>
         </motion.div>
 
-        {/* Bottom Bar */}
-        <div className="mx-auto flex max-w-7xl flex-col items-center gap-4 border-t border-white/[0.08] py-8 sm:flex-row sm:justify-between">
-          <p className="text-center text-[11px] text-slate-500 sm:text-left">
-            Copyright © {new Date().getFullYear()}{" "}
-            <span className="text-slate-300">SyncXel Web Solutions</span>. All
-            rights reserved.
-          </p>
-
-          <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+        {/* Bottom Legal & Back-to-Top Bar */}
+        <div className="flex flex-col items-center justify-between gap-4 py-7 sm:flex-row">
+          <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-zinc-500">
             <Link
-              to="/legal"
-              className="text-[11px] text-slate-500 transition-colors hover:text-emerald-400">
-              Privacy & Terms
+              to="/legal#privacy"
+              className="transition-colors hover:text-emerald-400">
+              Privacy Policy
             </Link>
-
-            <a
-              href="mailto:syncxelofficial@gmail.com"
-              className="text-[11px] text-slate-500 transition-colors hover:text-emerald-400">
-              Contact Us
-            </a>
+            <Link
+              to="/legal#terms"
+              className="transition-colors hover:text-emerald-400">
+              Terms
+            </Link>
+            <Link
+              to="/legal#license"
+              className="transition-colors hover:text-emerald-400">
+              License
+            </Link>
           </div>
+
+          <p className="text-center text-xs text-zinc-500">
+            © {new Date().getFullYear()}{" "}
+            <span className="text-zinc-300">Syncxel Studio</span>. All rights
+            reserved.
+          </p>
 
           <button
             type="button"
             onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-            className="group inline-flex items-center gap-2 text-[11px] font-medium text-slate-400 transition-colors hover:text-emerald-400">
-            Back to top
-            <HiArrowUp className="h-3.5 w-3.5 transition-transform group-hover:-translate-y-1" />
+            className="group inline-flex items-center gap-1.5 rounded-lg border border-white/[0.07] bg-[#0B0B0E] px-3 py-1.5 text-xs font-medium text-zinc-400 transition-colors hover:border-emerald-500/40 hover:text-emerald-400">
+            Top
+            <HiArrowUp className="h-3.5 w-3.5 transition-transform group-hover:-translate-y-0.5" />
           </button>
         </div>
 
-        {/* Brand Statement */}
-        <div className="relative mb-12 overflow-hidden py-4 pt-6 sm:mb-0 sm:py-5">
-          <p className="pointer-events-none select-none bg-gradient-to-b from-slate-700 via-white/20 to-slate-700 bg-clip-text text-center text-[clamp(4rem,13vw,24rem)] font-bold leading-none tracking-[-0.01em] text-transparent">
-            SYNCXEL .
-          </p>
-
-          <p className="mt-1 text-center font-mono text-[9px] uppercase tracking-[0.28em] text-slate-500">
-            Built with creativity. Powered by technology.
+        {/* Subtle Architectural Brand Watermark */}
+        <div className="relative overflow-hidden pb-6 pt-2">
+          <p className="pointer-events-none select-none bg-gradient-to-b from-white/[0.14] via-white/[0.05] to-transparent bg-clip-text text-center font-heading text-[clamp(3.2rem,11.5vw,10.5rem)] font-extrabold leading-[0.88] tracking-[-0.05em] text-transparent">
+            SYNCXEL STUDIO
           </p>
         </div>
       </div>
