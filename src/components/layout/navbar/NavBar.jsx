@@ -830,7 +830,7 @@ export default function Navbar() {
           className="pointer-events-none absolute inset-x-12 -top-px h-px bg-gradient-to-r from-transparent via-emerald-400/45 to-transparent"
         />
 
-        <div className="flex items-center justify-between px-4 py-4 sm:px-5">
+        <div className="flex items-center justify-between px-4 py-6 sm:py-4 sm:px-5">
           {/* Brand Logo */}
           <Link
             to="/"
