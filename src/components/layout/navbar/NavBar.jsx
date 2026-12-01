@@ -569,33 +569,231 @@
 //   );
 // }
 
+// import React, { useState, useEffect } from "react";
+// import { Link, useLocation, useNavigate } from "react-router-dom";
+// import { motion, AnimatePresence } from "framer-motion";
+// import {
+//   HiOutlineBars3,
+//   HiOutlineXMark,
+//   HiOutlineArrowUpRight,
+// } from "react-icons/hi2";
+
+// import NavLinks from "./NavLinks";
+// import ComponentsDropdown from "./ComponentsDropdown";
+// import MobileMenu from "./MobileMenu";
+// import ThemeToggle from "./ThemeToggle";
+
+// export default function Navbar() {
+//   const [mobileOpen, setMobileOpen] = useState(false);
+//   const [componentsOpen, setComponentsOpen] = useState(false);
+//   const [scrolled, setScrolled] = useState(false);
+
+//   const location = useLocation();
+//   const navigate = useNavigate();
+
+//   useEffect(() => {
+//     setMobileOpen(false);
+//     setComponentsOpen(false);
+//   }, [location.pathname]);
+
+//   useEffect(() => {
+//     document.body.style.overflow = mobileOpen ? "hidden" : "";
+//     return () => {
+//       document.body.style.overflow = "";
+//     };
+//   }, [mobileOpen]);
+
+//   useEffect(() => {
+//     const onScroll = () => setScrolled(window.scrollY > 18);
+//     window.addEventListener("scroll", onScroll, { passive: true });
+//     return () => window.removeEventListener("scroll", onScroll);
+//   }, []);
+
+//   const handleNavigation = (target) => {
+//     setMobileOpen(false);
+//     setComponentsOpen(false);
+
+//     if (target.startsWith("/")) {
+//       navigate(target);
+//       window.scrollTo({ top: 0, behavior: "smooth" });
+//       return;
+//     }
+
+//     const sectionId = target.replace("#", "");
+//     const scrollToSection = () => {
+//       document.getElementById(sectionId)?.scrollIntoView({
+//         behavior: "smooth",
+//         block: "start",
+//       });
+//     };
+
+//     if (location.pathname !== "/") {
+//       navigate("/");
+//       setTimeout(scrollToSection, 150);
+//     } else {
+//       scrollToSection();
+//     }
+//   };
+
+//   const navigationItems = [
+//     { label: "Templates", path: "/templates" },
+//     { label: "Services", path: "/services" },
+//     { label: "Work", path: "/projects" },
+//     { label: "Docs", path: "/docs" },
+//   ];
+
+//   return (
+//     <motion.header
+//       initial={{ opacity: 0, y: -16 }}
+//       animate={{ opacity: 1, y: 0 }}
+//       transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
+//       className="fixed inset-x-0 top-0 z-50 px-6 pt-4 sm:px-6 lg:px-10 py-5">
+//       <nav
+//         className={`relative mx-auto max-w-7xl rounded-2xl border transition-all duration-300 backdrop-blur-2xl ${
+//           scrolled
+//             ? "border-white/[0.1] bg-[#09090B]/90 shadow-[0_20px_60px_-15px_rgba(0,0,0,0.85)]"
+//             : "border-white/[0.07] bg-[#09090B]/70 shadow-[0_12px_40px_-15px_rgba(0,0,0,0.6)]"
+//         }`}>
+//         {/* Subtle 1px Top Specular Emerald Highlight */}
+//         <div className="pointer-events-none absolute inset-x-10 -top-px h-px bg-gradient-to-r from-transparent via-emerald-400/40 to-transparent" />
+
+//         <div className="flex items-center justify-between px-4 py-3 sm:px-5">
+//           {/* Brand Identity */}
+//           <Link
+//             to="/"
+//             onClick={() => setMobileOpen(false)}
+//             className="group flex shrink-0 items-center gap-2.5"
+//             aria-label="Syncxel Studio Home">
+//             <div className="relative flex h-9 w-9 items-center justify-center overflow-hidden rounded-xl border border-emerald-500/25 bg-[#121215] p-0.5 transition-colors group-hover:border-emerald-400/50">
+//               <img
+//                 src="/logo-s.jpg"
+//                 alt="Syncxel Studio Logo"
+//                 className="h-full w-full rounded-[9px] object-cover"
+//               />
+//             </div>
+
+//             <div className="flex items-baseline gap-1.5">
+//               <span className="font-heading text-base font-bold tracking-tight text-[#FAFAFA]">
+//                 Syncxel
+//               </span>
+//               <span className="font-mono text-[10px] font-medium uppercase tracking-[0.16em] text-emerald-400">
+//                 Studio
+//               </span>
+//             </div>
+//           </Link>
+
+//           {/* Desktop Navigation */}
+//           <div className="hidden items-center gap-1 lg:flex">
+//             <ComponentsDropdown
+//               open={componentsOpen}
+//               setOpen={setComponentsOpen}
+//               currentPath={location.pathname}
+//             />
+
+//             {navigationItems.map((item) => (
+//               <NavLinks
+//                 key={item.path}
+//                 item={item}
+//                 active={location.pathname === item.path}
+//               />
+//             ))}
+//           </div>
+
+//           {/* Right Actions */}
+//           <div className="flex items-center gap-2.5">
+//             <ThemeToggle />
+
+//             <button
+//               type="button"
+//               onClick={() => handleNavigation("#contact-section")}
+//               className="group hidden items-center gap-1.5 rounded-xl bg-emerald-400 px-4 py-2 text-xs font-bold text-[#050507] shadow-[0_0_25px_-5px_rgba(52,211,153,0.5)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-emerald-300 md:inline-flex">
+//               Hire Studio
+//               <HiOutlineArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+//             </button>
+
+//             {/* Mobile Menu Trigger */}
+//             <button
+//               type="button"
+//               onClick={() => setMobileOpen((prev) => !prev)}
+//               aria-label={mobileOpen ? "Close menu" : "Open menu"}
+//               aria-expanded={mobileOpen}
+//               className="flex h-9 w-9 items-center justify-center rounded-xl border border-white/10 bg-[#121215] text-zinc-300 transition-colors hover:border-emerald-500/40 hover:text-emerald-400 lg:hidden">
+//               {mobileOpen ? (
+//                 <HiOutlineXMark className="h-5 w-5" />
+//               ) : (
+//                 <HiOutlineBars3 className="h-5 w-5" />
+//               )}
+//             </button>
+//           </div>
+//         </div>
+
+//         {/* Mobile Drawer */}
+//         <AnimatePresence>
+//           {mobileOpen && (
+//             <MobileMenu
+//               items={navigationItems}
+//               onNavigate={handleNavigation}
+//               onClose={() => setMobileOpen(false)}
+//               currentPath={location.pathname}
+//             />
+//           )}
+//         </AnimatePresence>
+//       </nav>
+//     </motion.header>
+//   );
+// }
+
 import React, { useState, useEffect } from "react";
-import { Link, useLocation, useNavigate } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   HiOutlineBars3,
   HiOutlineXMark,
   HiOutlineArrowUpRight,
+  HiOutlineChevronDown,
+  HiOutlineCodeBracket,
+  HiOutlineCube,
 } from "react-icons/hi2";
 
-import NavLinks from "./NavLinks";
-import ComponentsDropdown from "./ComponentsDropdown";
-import MobileMenu from "./MobileMenu";
-import ThemeToggle from "./ThemeToggle";
+const componentItems = [
+  {
+    title: "Free Components",
+    description: "Copy-paste React, Tailwind & Motion UI blocks.",
+    path: "/components",
+    badge: "FREE",
+    icon: HiOutlineCodeBracket,
+  },
+  {
+    title: "Pro UI Packs",
+    description: "Commercial multi-section kits & full UI systems.",
+    path: "/ui-packs",
+    badge: "PRO",
+    icon: HiOutlineCube,
+  },
+];
+
+const mainNavLinks = [
+  { label: "Templates", path: "/templates" },
+  { label: "Services", path: "/services" },
+  { label: "Work", path: "/projects" },
+  { label: "Docs", path: "/docs" },
+];
 
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [componentsOpen, setComponentsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [logoError, setLogoError] = useState(false);
 
   const location = useLocation();
-  const navigate = useNavigate();
 
+  // Close menus on route change
   useEffect(() => {
     setMobileOpen(false);
     setComponentsOpen(false);
   }, [location.pathname]);
 
+  // Lock body scroll when mobile drawer is open
   useEffect(() => {
     document.body.style.overflow = mobileOpen ? "hidden" : "";
     return () => {
@@ -603,121 +801,206 @@ export default function Navbar() {
     };
   }, [mobileOpen]);
 
+  // Tighten glass styling on scroll
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 18);
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
+    const handleScroll = () => setScrolled(window.scrollY > 16);
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const handleNavigation = (target) => {
-    setMobileOpen(false);
-    setComponentsOpen(false);
-
-    if (target.startsWith("/")) {
-      navigate(target);
-      window.scrollTo({ top: 0, behavior: "smooth" });
-      return;
-    }
-
-    const sectionId = target.replace("#", "");
-    const scrollToSection = () => {
-      document.getElementById(sectionId)?.scrollIntoView({
-        behavior: "smooth",
-        block: "start",
-      });
-    };
-
-    if (location.pathname !== "/") {
-      navigate("/");
-      setTimeout(scrollToSection, 150);
-    } else {
-      scrollToSection();
-    }
-  };
-
-  const navigationItems = [
-    { label: "Templates", path: "/templates" },
-    { label: "Services", path: "/services" },
-    { label: "Work", path: "/projects" },
-    { label: "Docs", path: "/docs" },
-  ];
+  const isComponentsActive =
+    location.pathname === "/components" || location.pathname === "/ui-packs";
 
   return (
     <motion.header
-      initial={{ opacity: 0, y: -16 }}
+      initial={{ opacity: 0, y: -14 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
-      className="fixed inset-x-0 top-0 z-50 px-6 pt-4 sm:px-6 lg:px-10 py-5">
+      className="fixed inset-x-0 top-0 z-50 px-4 pt-3.5 sm:px-6 lg:px-8">
       <nav
-        className={`relative mx-auto max-w-7xl rounded-2xl border transition-all duration-300 backdrop-blur-2xl ${
+        aria-label="Primary Navigation"
+        className={`relative mx-auto max-w-6xl rounded-2xl border transition-all duration-300 backdrop-blur-2xl ${
           scrolled
-            ? "border-white/[0.1] bg-[#09090B]/90 shadow-[0_20px_60px_-15px_rgba(0,0,0,0.85)]"
-            : "border-white/[0.07] bg-[#09090B]/70 shadow-[0_12px_40px_-15px_rgba(0,0,0,0.6)]"
+            ? "border-white/[0.11] bg-[#09090B]/92 shadow-[0_20px_60px_-15px_rgba(0,0,0,0.9)]"
+            : "border-white/[0.08] bg-[#09090B]/75 shadow-[0_12px_40px_-15px_rgba(0,0,0,0.65)]"
         }`}>
         {/* Subtle 1px Top Specular Emerald Highlight */}
-        <div className="pointer-events-none absolute inset-x-10 -top-px h-px bg-gradient-to-r from-transparent via-emerald-400/40 to-transparent" />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-x-12 -top-px h-px bg-gradient-to-r from-transparent via-emerald-400/45 to-transparent"
+        />
 
-        <div className="flex items-center justify-between px-4 py-3 sm:px-5">
-          {/* Brand Identity */}
+        <div className="flex items-center justify-between px-4 py-4 sm:px-5">
+          {/* Brand Logo */}
           <Link
             to="/"
             onClick={() => setMobileOpen(false)}
             className="group flex shrink-0 items-center gap-2.5"
             aria-label="Syncxel Studio Home">
-            <div className="relative flex h-9 w-9 items-center justify-center overflow-hidden rounded-xl border border-emerald-500/25 bg-[#121215] p-0.5 transition-colors group-hover:border-emerald-400/50">
-              <img
-                src="/logo-s.jpg"
-                alt="Syncxel Studio Logo"
-                className="h-full w-full rounded-[9px] object-cover"
-              />
+            <div className="relative flex h-9 w-9 items-center justify-center overflow-hidden rounded-xl border border-emerald-500/30 bg-[#121216] transition-colors group-hover:border-emerald-400/60">
+              {!logoError ? (
+                <img
+                  src="/logo-s.webp"
+                  alt="Syncxel Studio"
+                  onError={() => setLogoError(true)}
+                  className="h-full w-full object-cover"
+                />
+              ) : (
+                <span className="font-heading text-base font-extrabold text-emerald-400">
+                  S
+                </span>
+              )}
             </div>
 
             <div className="flex items-baseline gap-1.5">
               <span className="font-heading text-base font-bold tracking-tight text-[#FAFAFA]">
                 Syncxel
               </span>
-              <span className="font-mono text-[10px] font-medium uppercase tracking-[0.16em] text-emerald-400">
+              <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-emerald-400">
                 Studio
               </span>
             </div>
           </Link>
 
-          {/* Desktop Navigation */}
-          <div className="hidden items-center gap-1 lg:flex">
-            <ComponentsDropdown
-              open={componentsOpen}
-              setOpen={setComponentsOpen}
-              currentPath={location.pathname}
-            />
+          {/* Desktop Links */}
+          <div className="hidden items-center gap-1 md:flex">
+            {/* Components Dropdown */}
+            <div
+              className="relative"
+              onMouseEnter={() => setComponentsOpen(true)}
+              onMouseLeave={() => setComponentsOpen(false)}>
+              <button
+                type="button"
+                onClick={() => setComponentsOpen((prev) => !prev)}
+                aria-expanded={componentsOpen}
+                className={`relative flex cursor-pointer items-center gap-1 rounded-xl px-3.5 py-2 text-[13px] font-medium transition-colors ${
+                  isComponentsActive || componentsOpen
+                    ? "text-[#FAFAFA]"
+                    : "text-[#A1A1AA] hover:text-[#FAFAFA]"
+                }`}>
+                {isComponentsActive && (
+                  <motion.span
+                    layoutId="navbarActivePill"
+                    transition={{ type: "spring", stiffness: 420, damping: 32 }}
+                    className="absolute inset-0 -z-10 rounded-xl border border-emerald-500/25 bg-emerald-500/10"
+                  />
+                )}
+                <span>Components</span>
+                <HiOutlineChevronDown
+                  className={`h-3.5 w-3.5 transition-transform duration-200 ${
+                    componentsOpen ? "rotate-180 text-emerald-400" : ""
+                  }`}
+                />
+              </button>
 
-            {navigationItems.map((item) => (
-              <NavLinks
-                key={item.path}
-                item={item}
-                active={location.pathname === item.path}
-              />
-            ))}
+              <AnimatePresence>
+                {componentsOpen && (
+                  <motion.div
+                    initial={{ opacity: 0, y: 8, scale: 0.98 }}
+                    animate={{ opacity: 1, y: 0, scale: 1 }}
+                    exit={{ opacity: 0, y: 6, scale: 0.98 }}
+                    transition={{ duration: 0.16, ease: "easeOut" }}
+                    className="absolute left-0 top-full z-50 w-80 pt-3">
+                    <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-[#0B0B0E]/98 p-2 shadow-[0_24px_60px_-15px_rgba(0,0,0,0.95)] backdrop-blur-2xl">
+                      <div
+                        aria-hidden="true"
+                        className="pointer-events-none absolute inset-x-8 top-0 h-px bg-gradient-to-r from-transparent via-emerald-400/50 to-transparent"
+                      />
+
+                      {componentItems.map((item) => {
+                        const Icon = item.icon;
+                        const isItemActive = location.pathname === item.path;
+
+                        return (
+                          <Link
+                            key={item.path}
+                            to={item.path}
+                            onClick={() => setComponentsOpen(false)}
+                            className={`group flex items-start gap-3 rounded-xl p-3 transition-colors ${
+                              isItemActive
+                                ? "bg-emerald-500/10"
+                                : "hover:bg-white/[0.04]"
+                            }`}>
+                            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-emerald-500/20 bg-emerald-500/10 text-emerald-400 transition-colors group-hover:bg-emerald-400 group-hover:text-[#050507]">
+                              <Icon className="h-4 w-4" />
+                            </span>
+
+                            <span className="min-w-0 flex-1">
+                              <span className="flex items-center justify-between gap-2">
+                                <span className="text-[13px] font-semibold text-[#FAFAFA]">
+                                  {item.title}
+                                </span>
+                                <span
+                                  className={`rounded-full px-2 py-0.5 font-mono text-[9px] font-bold tracking-wider ${
+                                    item.badge === "PRO"
+                                      ? "border border-emerald-500/30 bg-emerald-500/15 text-emerald-300"
+                                      : "border border-white/10 bg-white/[0.04] text-zinc-400"
+                                  }`}>
+                                  {item.badge}
+                                </span>
+                              </span>
+
+                              <span className="mt-1 block text-xs leading-relaxed text-[#A1A1AA]">
+                                {item.description}
+                              </span>
+                            </span>
+                          </Link>
+                        );
+                      })}
+                    </div>
+                  </motion.div>
+                )}
+              </AnimatePresence>
+            </div>
+
+            {/* Standard Links */}
+            {mainNavLinks.map((item) => {
+              const isActive =
+                location.pathname === item.path ||
+                (item.path === "/projects" &&
+                  location.pathname.startsWith("/projects/"));
+
+              return (
+                <Link
+                  key={item.path}
+                  to={item.path}
+                  className={`relative rounded-xl px-3.5 py-2 text-[13px] font-medium transition-colors ${
+                    isActive
+                      ? "text-[#FAFAFA]"
+                      : "text-[#A1A1AA] hover:text-[#FAFAFA]"
+                  }`}>
+                  {isActive && (
+                    <motion.span
+                      layoutId="navbarActivePill"
+                      transition={{
+                        type: "spring",
+                        stiffness: 420,
+                        damping: 32,
+                      }}
+                      className="absolute inset-0 -z-10 rounded-xl border border-emerald-500/25 bg-emerald-500/10"
+                    />
+                  )}
+                  {item.label}
+                </Link>
+              );
+            })}
           </div>
 
-          {/* Right Actions */}
+          {/* Right Action & Mobile Menu Trigger */}
           <div className="flex items-center gap-2.5">
-            <ThemeToggle />
-
-            <button
-              type="button"
-              onClick={() => handleNavigation("#contact-section")}
-              className="group hidden items-center gap-1.5 rounded-xl bg-emerald-400 px-4 py-2 text-xs font-bold text-[#050507] shadow-[0_0_25px_-5px_rgba(52,211,153,0.5)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-emerald-300 md:inline-flex">
-              Hire Studio
+            <Link
+              to="/contact"
+              className="group hidden items-center gap-1.5 rounded-xl bg-emerald-400 px-4 py-2 text-xs font-bold text-[#050507] shadow-[0_0_25px_-5px_rgba(52,211,153,0.5)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-emerald-300 sm:inline-flex">
+              <span>Hire Studio</span>
               <HiOutlineArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-            </button>
+            </Link>
 
-            {/* Mobile Menu Trigger */}
             <button
               type="button"
               onClick={() => setMobileOpen((prev) => !prev)}
               aria-label={mobileOpen ? "Close menu" : "Open menu"}
               aria-expanded={mobileOpen}
-              className="flex h-9 w-9 items-center justify-center rounded-xl border border-white/10 bg-[#121215] text-zinc-300 transition-colors hover:border-emerald-500/40 hover:text-emerald-400 lg:hidden">
+              className="flex h-9 w-9 items-center justify-center rounded-xl border border-white/10 bg-[#121216] text-zinc-300 transition-colors hover:border-emerald-500/40 hover:text-emerald-400 md:hidden">
               {mobileOpen ? (
                 <HiOutlineXMark className="h-5 w-5" />
               ) : (
@@ -730,12 +1013,78 @@ export default function Navbar() {
         {/* Mobile Drawer */}
         <AnimatePresence>
           {mobileOpen && (
-            <MobileMenu
-              items={navigationItems}
-              onNavigate={handleNavigation}
-              onClose={() => setMobileOpen(false)}
-              currentPath={location.pathname}
-            />
+            <motion.div
+              initial={{ opacity: 0, height: 0 }}
+              animate={{ opacity: 1, height: "auto" }}
+              exit={{ opacity: 0, height: 0 }}
+              transition={{ duration: 0.22, ease: "easeInOut" }}
+              className="overflow-hidden border-t border-white/[0.08] bg-[#09090B]/98 md:hidden">
+              <div className="space-y-1.5 p-4">
+                <p className="px-3 pb-1 pt-1 font-mono text-[10px] uppercase tracking-[0.18em] text-zinc-500">
+                  Components
+                </p>
+
+                {componentItems.map((item) => {
+                  const isActive = location.pathname === item.path;
+                  return (
+                    <Link
+                      key={item.path}
+                      to={item.path}
+                      onClick={() => setMobileOpen(false)}
+                      className={`flex items-center justify-between rounded-xl px-3.5 py-2.5 text-sm font-medium transition-colors ${
+                        isActive
+                          ? "border border-emerald-500/25 bg-emerald-500/10 text-emerald-300"
+                          : "text-zinc-300 hover:bg-white/[0.04] hover:text-white"
+                      }`}>
+                      <span>{item.title}</span>
+                      <span
+                        className={`font-mono text-[10px] font-semibold ${
+                          item.badge === "PRO"
+                            ? "text-emerald-400"
+                            : "text-zinc-500"
+                        }`}>
+                        {item.badge}
+                      </span>
+                    </Link>
+                  );
+                })}
+
+                <div className="my-2 border-t border-white/[0.07] pt-2">
+                  <p className="px-3 pb-1 font-mono text-[10px] uppercase tracking-[0.18em] text-zinc-500">
+                    Studio
+                  </p>
+
+                  {mainNavLinks.map((item) => {
+                    const isActive =
+                      location.pathname === item.path ||
+                      (item.path === "/projects" &&
+                        location.pathname.startsWith("/projects/"));
+
+                    return (
+                      <Link
+                        key={item.path}
+                        to={item.path}
+                        onClick={() => setMobileOpen(false)}
+                        className={`flex items-center justify-between rounded-xl px-3.5 py-2.5 text-sm font-medium transition-colors ${
+                          isActive
+                            ? "border border-emerald-500/25 bg-emerald-500/10 text-emerald-300"
+                            : "text-zinc-300 hover:bg-white/[0.04] hover:text-white"
+                        }`}>
+                        {item.label}
+                      </Link>
+                    );
+                  })}
+                </div>
+
+                <Link
+                  to="/contact"
+                  onClick={() => setMobileOpen(false)}
+                  className="mt-3 flex w-full items-center justify-center gap-2 rounded-xl bg-emerald-400 px-4 py-3 text-sm font-bold text-[#050507] transition-colors hover:bg-emerald-300">
+                  <span>Hire Studio</span>
+                  <HiOutlineArrowUpRight className="h-4 w-4" />
+                </Link>
+              </div>
+            </motion.div>
           )}
         </AnimatePresence>
       </nav>
