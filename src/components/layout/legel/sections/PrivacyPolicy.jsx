@@ -108,6 +108,101 @@
 //   );
 // }
 
+// import React from "react";
+// import PolicySection, { PolicyItem } from "./PolicySection";
+
+// export default function PrivacyPolicy() {
+//   return (
+//     <PolicySection
+//       number="01 / PRIVACY"
+//       title="Privacy Policy"
+//       description="This policy explains what information may be handled when you visit or communicate with SyncXel.">
+//       <PolicyItem title="Information We Receive">
+//         <p>
+//           SyncXel may receive information that you voluntarily provide when
+//           contacting us, requesting support, or communicating about our products
+//           and services.
+//         </p>
+//         <p className="mt-3">
+//           This may include your name, email address, and the details you choose
+//           to share with us.
+//         </p>
+//       </PolicyItem>
+
+//       <PolicyItem title="Website Information">
+//         <p>
+//           When you visit our website, technical information may be processed by
+//           our hosting provider to deliver and maintain the website. This may
+//           include basic connection and server information.
+//         </p>
+//       </PolicyItem>
+
+//       <PolicyItem title="How We Use Information">
+//         <ul className="list-disc space-y-2 pl-5">
+//           <li>To respond to messages and support requests.</li>
+//           <li>To provide information about our products and services.</li>
+//           <li>To troubleshoot website or product-related issues.</li>
+//           <li>To maintain and improve the website experience.</li>
+//         </ul>
+//       </PolicyItem>
+
+//       <PolicyItem title="Information Sharing">
+//         <p>
+//           We do not sell personal information. Information may be shared with
+//           service providers only when reasonably necessary to operate the
+//           website or provide a requested service.
+//         </p>
+//       </PolicyItem>
+
+//       <PolicyItem title="Data Security">
+//         <p>
+//           We take reasonable steps to protect information handled through our
+//           website and communication channels. However, no online service or
+//           method of transmission can be guaranteed to be completely secure.
+//         </p>
+//       </PolicyItem>
+
+//       <PolicyItem title="External Links">
+//         <p>
+//           Our website may contain links to third-party websites or services.
+//           Their privacy practices are controlled by their own policies, so we
+//           recommend reviewing those policies before sharing personal
+//           information.
+//         </p>
+//       </PolicyItem>
+
+//       <PolicyItem title="Policy Updates">
+//         <p>
+//           This Privacy Policy may be updated as SyncXel develops new features or
+//           services. Any revised version will be published on this page.
+//         </p>
+//       </PolicyItem>
+
+//       {/* FUTURE PAYMENT PROCESSING SECTION
+
+//         Add this section after selecting and connecting the payment provider.
+
+//         Update the policy with:
+//         - Actual payment provider name.
+//         - Information collected by that provider.
+//         - Information shared with SyncXel.
+//         - Relevant provider privacy policy link.
+
+//         Do not publish this section until the payment integration is active.
+
+//       <PolicyItem title="Payment Information">
+//         <p>
+//           Payments are processed through [PAYMENT PROVIDER].
+//           SyncXel does not directly store full payment card details.
+//           Please refer to the provider's privacy policy for more
+//           information about payment data processing.
+//         </p>
+//       </PolicyItem>
+//       */}
+//     </PolicySection>
+//   );
+// }
+
 import React from "react";
 import PolicySection, { PolicyItem } from "./PolicySection";
 
@@ -116,12 +211,12 @@ export default function PrivacyPolicy() {
     <PolicySection
       number="01 / PRIVACY"
       title="Privacy Policy"
-      description="This policy explains what information may be handled when you visit or communicate with SyncXel.">
+      description="This policy explains what information may be handled when you visit or communicate with Syncxel Studio.">
       <PolicyItem title="Information We Receive">
         <p>
-          SyncXel may receive information that you voluntarily provide when
-          contacting us, requesting support, or communicating about our products
-          and services.
+          Syncxel Studio may receive information that you voluntarily provide
+          when contacting us, requesting support, or communicating about our
+          products and services.
         </p>
         <p className="mt-3">
           This may include your name, email address, and the details you choose
@@ -173,32 +268,11 @@ export default function PrivacyPolicy() {
 
       <PolicyItem title="Policy Updates">
         <p>
-          This Privacy Policy may be updated as SyncXel develops new features or
-          services. Any revised version will be published on this page.
+          This Privacy Policy may be updated as Syncxel Studio develops new
+          features or services. Any revised version will be published on this
+          page.
         </p>
       </PolicyItem>
-
-      {/* FUTURE PAYMENT PROCESSING SECTION
-
-        Add this section after selecting and connecting the payment provider.
-
-        Update the policy with:
-        - Actual payment provider name.
-        - Information collected by that provider.
-        - Information shared with SyncXel.
-        - Relevant provider privacy policy link.
-
-        Do not publish this section until the payment integration is active.
-
-      <PolicyItem title="Payment Information">
-        <p>
-          Payments are processed through [PAYMENT PROVIDER].
-          SyncXel does not directly store full payment card details.
-          Please refer to the provider's privacy policy for more
-          information about payment data processing.
-        </p>
-      </PolicyItem>
-      */}
     </PolicySection>
   );
 }

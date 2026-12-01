@@ -94,6 +94,74 @@
 //   );
 // }
 
+// import React from "react";
+// import PolicySection, { PolicyItem } from "./PolicySection";
+
+// export default function RefundPolicy() {
+//   return (
+//     <PolicySection
+//       number="03 / REFUNDS"
+//       title="Refund Policy"
+//       description="Our approach to refund requests, digital product delivery issues, and purchase-related problems.">
+//       <PolicyItem title="Digital Products">
+//         <p>
+//           SyncXel offers digital products such as UI Packs and Full Templates.
+//           Because digital products can be delivered and accessed electronically,
+//           refund requests are reviewed individually based on the circumstances
+//           of each purchase.
+//         </p>
+//       </PolicyItem>
+
+//       <PolicyItem title="When You Can Contact Us">
+//         <p>You can contact us if you experience any of the following:</p>
+
+//         <ul className="mt-3 list-disc space-y-2 pl-5">
+//           <li>A purchased product is missing or was not delivered.</li>
+//           <li>A downloaded archive is corrupted or cannot be extracted.</li>
+//           <li>
+//             The delivered files are materially different from the product
+//             description.
+//           </li>
+//           <li>You were charged more than once for the same purchase.</li>
+//           <li>A billing or payment-related discrepancy occurred.</li>
+//         </ul>
+//       </PolicyItem>
+
+//       <PolicyItem title="How to Request a Refund">
+//         <p>
+//           Send an email to our support address with your purchase details and a
+//           clear explanation of the issue.
+//         </p>
+
+//         <p className="mt-3">
+//           Where possible, include relevant screenshots or other information that
+//           helps us investigate the request.
+//         </p>
+//       </PolicyItem>
+
+//       <PolicyItem title="Review Process">
+//         <p>
+//           We review each request and may first offer a replacement file,
+//           corrected download, or another reasonable solution when appropriate.
+//         </p>
+//         <p className="mt-3">
+//           If a refund is approved, the available refund method and processing
+//           time may depend on the payment provider used for that transaction.
+//         </p>
+//       </PolicyItem>
+
+//       <PolicyItem title="Consumer Rights">
+//         <p>
+//           This policy does not limit any consumer rights or legal protections
+//           that cannot be excluded under applicable law.
+//         </p>
+//       </PolicyItem>
+//     </PolicySection>
+//   );
+// }
+
+
+
 import React from "react";
 import PolicySection, { PolicyItem } from "./PolicySection";
 
@@ -102,13 +170,14 @@ export default function RefundPolicy() {
     <PolicySection
       number="03 / REFUNDS"
       title="Refund Policy"
-      description="Our approach to refund requests, digital product delivery issues, and purchase-related problems.">
+      description="Our approach to refund requests, digital product delivery issues, and purchase-related problems."
+    >
       <PolicyItem title="Digital Products">
         <p>
-          SyncXel offers digital products such as UI Packs and Full Templates.
-          Because digital products can be delivered and accessed electronically,
-          refund requests are reviewed individually based on the circumstances
-          of each purchase.
+          Syncxel Studio offers digital products such as Pro UI Packs and Full
+          Templates. Because digital products can be delivered and accessed
+          electronically, refund requests are reviewed individually based on the
+          circumstances of each purchase.
         </p>
       </PolicyItem>
 

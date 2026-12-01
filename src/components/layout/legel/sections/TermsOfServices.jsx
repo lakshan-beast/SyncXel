@@ -87,20 +87,121 @@
 //   );
 // }
 
+// import React from "react";
+// import PolicySection, { PolicyItem } from "./PolicySection";
+
+// export default function TermsOfService() {
+//   return (
+//     <PolicySection
+//       number="02 / TERMS"
+//       title="Terms of Service"
+//       description="These terms apply when accessing SyncXel, using free resources, or purchasing digital products.">
+//       <PolicyItem title="Using SyncXel">
+//         <p>
+//           By accessing or using SyncXel, you agree to follow these terms and use
+//           the website and its resources responsibly. If you do not agree with
+//           these terms, please discontinue using the relevant services.
+//         </p>
+//       </PolicyItem>
+
+//       <PolicyItem title="Free Resources">
+//         <p>
+//           Free resources are provided for learning, development, and project
+//           use. Unless a specific resource states otherwise, you may use them in
+//           personal and commercial projects.
+//         </p>
+//         <p className="mt-3">
+//           You must not redistribute or sell the original resource files as
+//           standalone products.
+//         </p>
+//       </PolicyItem>
+
+//       <PolicyItem title="Paid Products">
+//         <p>
+//           SyncXel may offer paid UI Packs and Full Templates. Each product is
+//           supplied with its applicable product description and usage conditions.
+//         </p>
+//         <p className="mt-3">
+//           Purchasing a product grants you permission to use its included
+//           resources in your own projects. It does not transfer ownership or
+//           copyright of the original source files.
+//         </p>
+//       </PolicyItem>
+
+//       <PolicyItem title="Restrictions">
+//         <p>You must not:</p>
+//         <ul className="mt-3 list-disc space-y-2 pl-5">
+//           <li>
+//             Resell, redistribute, or sublicense source files as standalone
+//             products.
+//           </li>
+//           <li>
+//             Claim ownership or authorship of the original SyncXel resources.
+//           </li>
+//           <li>
+//             Share paid downloads publicly or provide unauthorized access to
+//             purchased files.
+//           </li>
+//           <li>Use the website or its resources for unlawful activities.</li>
+//         </ul>
+//       </PolicyItem>
+
+//       <PolicyItem title="Product Updates & Support">
+//         <p>
+//           Product updates and support availability may vary depending on the
+//           product purchased. Any included support or update conditions will be
+//           described with the relevant product.
+//         </p>
+//       </PolicyItem>
+
+//       <PolicyItem title="Intellectual Property">
+//         <p>
+//           SyncXel branding, original designs, documentation, and product
+//           materials remain the property of their respective owners. Purchasing a
+//           digital product does not transfer intellectual property ownership.
+//         </p>
+//       </PolicyItem>
+
+//       <PolicyItem title="Changes to Products & Terms">
+//         <p>
+//           We may update, modify, or discontinue website features, resources, or
+//           products. These terms may also be revised when necessary. Updated
+//           terms will be published on this page.
+//         </p>
+//       </PolicyItem>
+
+//       <PolicyItem title="Limitation of Liability">
+//         <p>
+//           SyncXel resources are provided on an as-available basis. We make
+//           reasonable efforts to provide usable products, but cannot guarantee
+//           that every resource will work in every environment or with every
+//           third-party tool.
+//         </p>
+//         <p className="mt-3">
+//           Nothing in these terms excludes rights or protections that cannot
+//           legally be excluded under applicable law.
+//         </p>
+//       </PolicyItem>
+//     </PolicySection>
+//   );
+// }
+
+
 import React from "react";
 import PolicySection, { PolicyItem } from "./PolicySection";
 
 export default function TermsOfService() {
   return (
     <PolicySection
-      number="02 / TERMS"
+      number="02 / TERMS & LICENSE"
       title="Terms of Service"
-      description="These terms apply when accessing SyncXel, using free resources, or purchasing digital products.">
-      <PolicyItem title="Using SyncXel">
+      description="These terms apply when accessing Syncxel Studio, using free resources, or purchasing digital products."
+    >
+      <PolicyItem title="Using Syncxel Studio">
         <p>
-          By accessing or using SyncXel, you agree to follow these terms and use
-          the website and its resources responsibly. If you do not agree with
-          these terms, please discontinue using the relevant services.
+          By accessing or using Syncxel Studio, you agree to follow these terms
+          and use the website and its resources responsibly. If you do not agree
+          with these terms, please discontinue using the relevant services.
         </p>
       </PolicyItem>
 
@@ -118,13 +219,14 @@ export default function TermsOfService() {
 
       <PolicyItem title="Paid Products">
         <p>
-          SyncXel may offer paid UI Packs and Full Templates. Each product is
-          supplied with its applicable product description and usage conditions.
+          Syncxel Studio offers paid Pro UI Packs and Full Templates. Each
+          product is supplied with its applicable product description and usage
+          conditions.
         </p>
         <p className="mt-3">
           Purchasing a product grants you permission to use its included
-          resources in your own projects. It does not transfer ownership or
-          copyright of the original source files.
+          resources in your own personal and client projects. It does not
+          transfer ownership or copyright of the original source files.
         </p>
       </PolicyItem>
 
@@ -136,7 +238,8 @@ export default function TermsOfService() {
             products.
           </li>
           <li>
-            Claim ownership or authorship of the original SyncXel resources.
+            Claim ownership or authorship of the original Syncxel Studio
+            resources.
           </li>
           <li>
             Share paid downloads publicly or provide unauthorized access to
@@ -156,7 +259,7 @@ export default function TermsOfService() {
 
       <PolicyItem title="Intellectual Property">
         <p>
-          SyncXel branding, original designs, documentation, and product
+          Syncxel Studio branding, original designs, documentation, and product
           materials remain the property of their respective owners. Purchasing a
           digital product does not transfer intellectual property ownership.
         </p>
@@ -172,10 +275,10 @@ export default function TermsOfService() {
 
       <PolicyItem title="Limitation of Liability">
         <p>
-          SyncXel resources are provided on an as-available basis. We make
-          reasonable efforts to provide usable products, but cannot guarantee
-          that every resource will work in every environment or with every
-          third-party tool.
+          Syncxel Studio resources are provided on an as-available basis. We
+          make reasonable efforts to provide usable products, but cannot
+          guarantee that every resource will work in every environment or with
+          every third-party tool.
         </p>
         <p className="mt-3">
           Nothing in these terms excludes rights or protections that cannot
