@@ -104,7 +104,7 @@ export default function ServicesHeader() {
       {/* Top Emerald Studio Aurora Beam */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute left-1/2 top-[-140px] -z-10 h-[380px] w-[760px] -translate-x-1/2 rounded-full bg-emerald-500/[0.15] blur-[130px]"
+        className="pointer-events-none absolute left-1/2 top-[-140px] -z-10 h-[580px] w-[860px] -translate-x-1/2 rounded-full bg-emerald-500/[0.5] blur-[130px]"
       />
 
       <motion.div

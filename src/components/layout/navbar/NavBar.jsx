@@ -819,10 +819,10 @@ export default function Navbar() {
       className="fixed inset-x-0 top-0 z-50 px-4 pt-3.5 sm:px-6 lg:px-8">
       <nav
         aria-label="Primary Navigation"
-        className={`relative mx-auto max-w-6xl rounded-2xl border transition-all duration-300 backdrop-blur-2xl ${
+        className={`relative mx-auto max-w-7xl rounded-2xl border transition-all duration-300 backdrop-blur-2xl ${
           scrolled
-            ? "border-white/[0.11] bg-[#09090B]/92 shadow-[0_20px_60px_-15px_rgba(0,0,0,0.9)]"
-            : "border-white/[0.08] bg-[#09090B]/75 shadow-[0_12px_40px_-15px_rgba(0,0,0,0.65)]"
+            ? "border-white/[0.3] bg-emerald-500/25 shadow-[0_20px_60px_-15px_rgba(0,0,0,0.9)]"
+            : "border-white/[0.2] bg-emerald-800/60 shadow-[0_12px_40px_-15px_rgba(0,0,0,0.85)]"
         }`}>
         {/* Subtle 1px Top Specular Emerald Highlight */}
         <div
@@ -835,9 +835,9 @@ export default function Navbar() {
           <Link
             to="/"
             onClick={() => setMobileOpen(false)}
-            className="group flex shrink-0 items-center gap-2.5"
+            className="group flex shrink-0 items-center gap-2.5 shadow-emerald-400"
             aria-label="Syncxel Studio Home">
-            <div className="relative flex h-9 w-9 items-center justify-center overflow-hidden rounded-xl border border-emerald-500/30 bg-[#121216] transition-colors group-hover:border-emerald-400/60">
+            <div className="relative flex h-9 w-9 items-center justify-center overflow-hidden rounded-xl border border-emerald-500/30 bg-[#121216] transition-colors group-hover:border-emerald-400/60 ">
               {!logoError ? (
                 <img
                   src="/logo-s.webp"
@@ -853,7 +853,7 @@ export default function Navbar() {
             </div>
 
             <div className="flex items-baseline gap-1.5">
-              <span className="font-heading text-base font-bold tracking-tight text-[#FAFAFA]">
+              <span className="font-heading text-2xl font-bold tracking-tight text-[#FAFAFA]">
                 Syncxel
               </span>
               <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-emerald-400">

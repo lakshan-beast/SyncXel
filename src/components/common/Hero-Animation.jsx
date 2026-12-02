@@ -2,13 +2,13 @@ import React from "react";
 import { motion, useReducedMotion } from "framer-motion";
 
 // Subtle, lightweight micro-particles (28 instead of 300 for silky 60fps)
-const dustParticles = Array.from({ length: 28 }, (_, i) => ({
+const dustParticles = Array.from({ length: 38 }, (_, i) => ({
   id: i,
   left: `${((i * 37 + 11) % 96) + 2}%`,
   top: `${((i * 53 + 7) % 88) + 4}%`,
-  size: i % 5 === 0 ? 2.5 : 1.5,
+  size: i % 5 === 0 ? 2.5 : 2.5,
   duration: 4 + (i % 4) * 1.5,
-  delay: (i % 7) * 0.6,
+  delay: (i % 7) * 0.3,
 }));
 
 // Vertical light beams gliding cleanly along the 64px architectural grid
@@ -47,7 +47,7 @@ export default function BackgroundAtmosphere() {
           shouldReduceMotion
             ? {}
             : {
-                opacity: [0.55, 0.8, 0.55],
+                opacity: [0.55, 0.8, 0.95],
                 scale: [1, 1.06, 1],
               }
         }
@@ -108,7 +108,7 @@ export default function BackgroundAtmosphere() {
             className="absolute left-0 h-px"
             style={{
               top: beam.top,
-              width: "180px",
+              width: "280px",
               background:
                 "linear-gradient(to right, transparent, rgba(52,211,153,0.55), transparent)",
             }}

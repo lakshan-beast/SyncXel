@@ -910,6 +910,7 @@ import {
   SiVite,
   SiVercel,
 } from "react-icons/si";
+// import { FiDroplet } from "react-icons/fi";
 
 const resourceLinks = [
   { label: "Free Components", href: "/components" },
@@ -1027,17 +1028,17 @@ export default function Footer() {
   return (
     <footer
       id="footer"
-      className="relative overflow-hidden border-t border-white/[0.08] bg-[#050507] text-[#FAFAFA]">
+      className="relative overflow-hidden border-t border-white/0 bg-[#050507] text-[#FAFAFA] ">
       {/* Top 1px Specular Emerald Highlight */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-emerald-400/45 to-transparent"
+        className="pointer-events-none absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-transparent via-emerald-400/45 to-transparent"
       />
 
       {/* Subtle Ambient Atmosphere */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 overflow-hidden">
+        className="pointer-events-none absolute inset-0 overflow-hidden ">
         <div className="absolute left-1/2 top-0 h-[360px] w-[720px] -translate-x-1/2 rounded-full bg-emerald-500/[0.07] blur-[140px]" />
         <div
           className="absolute inset-0 opacity-[0.35]"
@@ -1053,10 +1054,10 @@ export default function Footer() {
         />
       </div>
 
-      <div className="relative mx-auto max-w-6xl px-5 sm:px-8 lg:px-10">
+      <div className="relative mx-auto max-w-full px-5 sm:px-8 lg:px-40 ">
         {/* Studio CTA Banner */}
         <motion.div {...reveal} className="pt-16 sm:pt-20">
-          <div className="relative overflow-hidden rounded-[24px] border border-white/[0.09] bg-[#0B0B0E]/90 p-7 sm:p-10 lg:p-12">
+          <div className="relative overflow-hidden rounded-[24px] border border-white/[0.1] bg-[#0B0B0E]/90 p-7 sm:p-10 lg:p-12 max-w-5xl mx-auto">
             {/* Inner Top Highlight */}
             <div
               aria-hidden="true"
@@ -1064,12 +1065,12 @@ export default function Footer() {
             />
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute -right-24 -top-24 h-64 w-64 rounded-full bg-emerald-500/[0.1] blur-[90px]"
+              className="pointer-events-none absolute -right-24 -top-24 h-64 w-64 rounded-full bg-emerald-500/20 hover:bg-emerald-300 blur-[90px]"
             />
 
             <div className="relative flex flex-col gap-7 lg:flex-row lg:items-end lg:justify-between">
               <div className="max-w-2xl">
-                <span className="inline-flex items-center gap-2 rounded-full border border-emerald-500/20 bg-emerald-500/[0.08] px-3 py-1 font-mono text-[10px] font-medium uppercase tracking-[0.18em] text-emerald-300">
+                <span className="inline-flex items-center gap-2 rounded-full border border-emerald-500/20 bg-emerald-500/[0.08] px-3 py- text-[10px] font-medium uppercase tracking-[0.18em] text-emerald-300">
                   <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
                   Available for new projects
                 </span>
@@ -1094,6 +1095,23 @@ export default function Footer() {
                   Start a Project
                   <HiArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
                 </Link>
+
+                {/* <motion.button
+                  whileHover="hover"
+                  whileTap={{ scale: 0.95 }}
+                  // onClick={onClick}
+                  className="relative overflow-hidden px-8 py-3.5 bg-[#08120d] border-2 border-emerald-500/50 text-emerald-300 font-baloo text-xs font-bold rounded-2xl cursor-pointer group select-none shadow-[0_10px_25px_rgba(16,185,129,0.2)]">
+                  <span className="relative z-10 flex items-center gap-2.5 group-hover:text-slate-950 transition-colors duration-300">
+                    <FiDroplet className="w-4 h-4 text-emerald-400 group-hover:text-slate-950 transition-colors duration-300" />
+                    Start Project
+                  </span>
+                  <motion.span
+                    variants={{ hover: { y: "0%" } }}
+                    initial={{ y: "100%" }}
+                    transition={{ duration: 0.35, ease: "easeInOut" }}
+                    className="absolute inset-0 bg-emerald-400 z-0 pointer-events-none"
+                  />
+                </motion.button> */}
 
                 <Link
                   to="/components"
@@ -1122,7 +1140,7 @@ export default function Footer() {
               </div>
 
               <div className="flex items-baseline gap-1.5">
-                <span className="font-heading text-xl font-bold tracking-tight text-[#FAFAFA]">
+                <span className="font-heading text-2xl font-bold tracking-tight text-[#FAFAFA]">
                   Syncxel
                 </span>
                 <span className="font-mono text-[10px] font-medium uppercase tracking-[0.16em] text-emerald-400">
@@ -1153,7 +1171,7 @@ export default function Footer() {
                         : undefined
                     }
                     aria-label={social.label}
-                    className="inline-flex items-center gap-2 rounded-xl border border-white/[0.08] bg-[#0B0B0E] px-3 py-2 text-xs font-medium text-zinc-300 transition-all duration-200 hover:-translate-y-0.5 hover:border-emerald-500/40 hover:text-emerald-400">
+                    className="inline-flex items-center gap-2 rounded-xl border border-white/[0.18] bg-[#0B0B0E] px-5 py-2 text-xs font-medium text-zinc-300 transition-all duration-200 hover:-translate-y-0.5 hover:border-emerald-500/40 hover:text-emerald-400">
                     <Icon className="h-3.5 w-3.5" aria-hidden="true" />
                     {social.label}
                   </a>
@@ -1161,7 +1179,7 @@ export default function Footer() {
               })}
             </div>
 
-            <div className="mt-6 inline-flex items-center gap-2 font-mono text-[11px] text-zinc-500">
+            <div className="mt-6 inline-flex items-center gap-2 tracking-wide text-[11px] text-zinc-500">
               <HiMapPin className="h-3.5 w-3.5 text-emerald-400" />
               Based in Sri Lanka • Shipping Worldwide
             </div>
@@ -1179,7 +1197,7 @@ export default function Footer() {
         <motion.div
           {...reveal}
           className="flex flex-col items-start justify-between gap-4 border-y border-white/[0.07] py-6 md:flex-row md:items-center">
-          <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-zinc-500">
+          <span className="text-[10px] uppercase tracking-[0.2em] text-zinc-500">
             Engineered with
           </span>
 
@@ -1222,7 +1240,7 @@ export default function Footer() {
           </div>
 
           <p className="text-center text-xs text-zinc-500">
-            © {new Date().getFullYear()}{" "}
+            Copyrights © {new Date().getFullYear()}{" "}
             <span className="text-zinc-300">Syncxel Studio</span>. All rights
             reserved.
           </p>
@@ -1237,8 +1255,8 @@ export default function Footer() {
         </div>
 
         {/* Subtle Architectural Brand Watermark */}
-        <div className="relative overflow-hidden pb-6 pt-2">
-          <p className="pointer-events-none select-none bg-gradient-to-b from-white/[0.2] via-white/[0.15] to-transparent bg-clip-text text-center font-heading text-[clamp(3.2rem,11.5vw,10.5rem)] font-extrabold leading-[0.88] tracking-[-0.05em] text-transparent">
+        <div className="relative overflow-hidden pb-6 pt-2 max-w-4xl mx-auto">
+          <p className="pointer-events-none select-none bg-gradient-to-b from-emerald-500/[0.6] via-white/[0.3] to-transparent bg-clip-text text-center font-heading text-[clamp(3.2rem,11.5vw,10.5rem)] font-extrabold leading-[0.88] tracking-[-0.05em] text-transparent">
             SYNCXEL STUDIO
           </p>
         </div>
