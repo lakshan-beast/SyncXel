@@ -1266,135 +1266,488 @@
 //   );
 // }
 
-import React, { useState } from "react";
-import { motion, useReducedMotion } from "framer-motion";
+// import React, { useState } from "react";
+// import { motion, useReducedMotion } from "framer-motion";
+// import { Link } from "react-router-dom";
+// import {
+//   LuChevronsRight,
+//   LuArrowRight,
+//   LuArrowUpRight,
+//   LuArrowUp,
+//   LuMail,
+//   LuMapPin,
+// } from "react-icons/lu";
+// import { FaGithub, FaWhatsapp, FaTelegram, FaReact } from "react-icons/fa6";
+// import {
+//   SiTailwindcss,
+//   SiTypescript,
+//   SiNextdotjs,
+//   SiSupabase,
+//   SiFramer,
+//   SiVite,
+//   SiVercel,
+// } from "react-icons/si";
+// import { STUDIO_CONFIG, getWhatsAppLink } from "../../../data/siteData";
+// import LegalModal from "./LegalModal";
+
+// const resourceLinks = [
+//   { label: "Free Components", href: "/components" },
+//   { label: "Pro UI Packs", href: "/ui-packs" },
+//   { label: "Templates", href: "/templates" },
+//   { label: "Documentation", href: "/docs", badge: "SOON" },
+// ];
+
+// const studioLinks = [
+//   { label: "Custom Websites", href: "/services" },
+//   { label: "Work & Live Demos", href: "/projects" },
+//   { label: "Why Syncxel", href: "/#why-syncxel" },
+//   { label: "Start a Project", href: "/contact" },
+// ];
+
+// const companyLinks = [
+//   { label: "Business Hub", href: "/#business-hub" },
+//   { label: "Developer Hub", href: "/#dev-hub" },
+//   { label: "FAQs", href: "/contact#faq" },
+//   { label: "Contact & Quote", href: "/contact" },
+// ];
+
+// const techStack = [
+//   { name: "React", icon: FaReact },
+//   { name: "Next.js", icon: SiNextdotjs },
+//   { name: "TypeScript", icon: SiTypescript },
+//   { name: "Tailwind CSS", icon: SiTailwindcss },
+//   { name: "Supabase", icon: SiSupabase },
+//   { name: "Motion", icon: SiFramer },
+//   { name: "Vite", icon: SiVite },
+//   { name: "Vercel", icon: SiVercel },
+// ];
+
+// function FooterLink({ href, badge, children }) {
+//   const className =
+//     "group inline-flex w-fit items-center gap-2 text-[13px] font-medium text-[#1A1A1A]/75 transition-colors duration-200 hover:text-[#1A1A1A]";
+
+//   const content = (
+//     <>
+//       <span className="h-1 w-1 rounded-full bg-[#1A1A1A]/30 transition-all duration-200 group-hover:w-2 group-hover:bg-[#F98B1D]" />
+//       <span>{children}</span>
+//       {badge && (
+//         <span className="rounded bg-[#1A1A1A]/10 px-1.5 py-0.5 font-pixel text-[8px] tracking-wider text-[#1A1A1A]/70">
+//           {badge}
+//         </span>
+//       )}
+//       {href.startsWith("http") && (
+//         <LuArrowUpRight className="h-3.5 w-3.5 opacity-0 transition-opacity group-hover:opacity-100" />
+//       )}
+//     </>
+//   );
+
+//   if (href.startsWith("http") || href.startsWith("mailto:")) {
+//     return (
+//       <a
+//         href={href}
+//         className={className}
+//         target={href.startsWith("http") ? "_blank" : undefined}
+//         rel={href.startsWith("http") ? "noopener noreferrer" : undefined}>
+//         {content}
+//       </a>
+//     );
+//   }
+
+//   if (href.includes("#")) {
+//     return (
+//       <a href={href} className={className}>
+//         {content}
+//       </a>
+//     );
+//   }
+
+//   return (
+//     <Link to={href} className={className}>
+//       {content}
+//     </Link>
+//   );
+// }
+
+// function FooterColumn({ title, links }) {
+//   return (
+//     <div>
+//       <h3 className="mb-4 font-pixel text-[10px] uppercase tracking-[0.16em] text-[#1A1A1A]">
+//         {title}
+//       </h3>
+//       <ul className="flex flex-col gap-2.5">
+//         {links.map((link) => (
+//           <li key={link.label}>
+//             <FooterLink href={link.href} badge={link.badge}>
+//               {link.label}
+//             </FooterLink>
+//           </li>
+//         ))}
+//       </ul>
+//     </div>
+//   );
+// }
+
+// export default function Footer() {
+//   const shouldReduceMotion = useReducedMotion();
+//   const [legalModal, setLegalModal] = useState({ open: false, tab: "terms" });
+
+//   const openLegal = (tab) => setLegalModal({ open: true, tab });
+
+//   const whatsappUrl = getWhatsAppLink(
+//     "Hi Syncxel Studio! I'd like to discuss a custom website or UI project.",
+//   );
+
+//   const rawTelegram = (
+//     STUDIO_CONFIG.telegramNumber ||
+//     STUDIO_CONFIG.whatsappNumber ||
+//     ""
+//   ).trim();
+//   const telegramUrl = rawTelegram.startsWith("http")
+//     ? rawTelegram
+//     : /^\+?\d+$/.test(rawTelegram.replace(/\s+/g, ""))
+//       ? `https://t.me/+${rawTelegram.replace(/\D/g, "")}`
+//       : `https://t.me/${rawTelegram.replace(/^@/, "")}`;
+
+//   const socialLinks = [
+//     {
+//       label: "GitHub",
+//       href: "https://github.com/lakshan-beast",
+//       icon: FaGithub,
+//     },
+//     {
+//       label: "WhatsApp",
+//       href: whatsappUrl,
+//       icon: FaWhatsapp,
+//     },
+//     {
+//       label: "Telegram",
+//       href: telegramUrl,
+//       icon: FaTelegram,
+//     },
+//     {
+//       label: "Email",
+//       href: `mailto:${STUDIO_CONFIG.email}`,
+//       icon: LuMail,
+//     },
+//   ];
+
+//   const reveal = shouldReduceMotion
+//     ? {}
+//     : {
+//         initial: { opacity: 0, y: 18 },
+//         whileInView: { opacity: 1, y: 0 },
+//         viewport: { once: true, amount: 0.12 },
+//         transition: { duration: 0.5, ease: [0.22, 1, 0.36, 1] },
+//       };
+
+//   return (
+//     <>
+//       <footer
+//         id="footer"
+//         className="relative overflow-hidden border-t border-[#1A1A1A]/12 bg-[#DCD9D3] text-[#1A1A1A]">
+//         {/* Subtle Architectural Grid Texture */}
+//         <div
+//           aria-hidden="true"
+//           className="pointer-events-none absolute inset-0 opacity-45"
+//           style={{
+//             backgroundImage:
+//               "linear-gradient(to right, rgba(26,26,26,0.035) 1px, transparent 1px), linear-gradient(to bottom, rgba(26,26,26,0.035) 1px, transparent 1px)",
+//             backgroundSize: "48px 48px",
+//           }}
+//         />
+
+//         <div className="relative mx-auto max-w-[1440px] px-5 sm:px-10 lg:px-14">
+//           {/* STUDIO CTA BANNER (High-Contrast Charcoal + Tangerine Block) */}
+//           <motion.div {...reveal} className="pt-14 sm:pt-18">
+//             <div className="relative overflow-hidden rounded-3xl border border-[#1A1A1A]/15 bg-[#1A1A1A] p-7 sm:p-10 lg:p-12 text-white shadow-lg">
+//               {/* Decorative Pixel-Block Corner Accent */}
+//               <div
+//                 aria-hidden="true"
+//                 className="pointer-events-none absolute top-4 right-4 hidden sm:grid grid-cols-3 gap-1 opacity-25">
+//                 <span className="h-3 w-3 bg-[#F98B1D]" />
+//                 <span className="h-3 w-3 bg-transparent" />
+//                 <span className="h-3 w-3 bg-white" />
+//                 <span className="h-3 w-3 bg-transparent" />
+//                 <span className="h-3 w-3 bg-[#F98B1D]" />
+//                 <span className="h-3 w-3 bg-transparent" />
+//               </div>
+
+//               <div className="relative flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+//                 <div className="max-w-2xl">
+//                   <span className="inline-flex items-center gap-2 rounded-lg border border-white/15 bg-white/[0.06] px-3 py-1.5 font-pixel text-[10px] uppercase tracking-wider text-[#F98B1D]">
+//                     <span className="h-1.5 w-1.5 rounded-full bg-[#F98B1D] animate-pulse" />
+//                     Available for new projects
+//                   </span>
+
+//                   <h2 className="mt-5 text-3xl sm:text-4xl lg:text-5xl font-bold leading-[1.06] tracking-tight text-white">
+//                     Have an idea?
+//                     <span className="mt-1 block text-[#F98B1D]">
+//                       Let&apos;s build it better.
+//                     </span>
+//                   </h2>
+
+//                   <p className="mt-4 max-w-lg text-xs sm:text-sm leading-relaxed text-[#E4E2DF]/75">
+//                     From custom fashion &amp; brand storefronts to
+//                     production-ready React UI systems — partner with Syncxel
+//                     Studio to launch faster.
+//                   </p>
+//                 </div>
+
+//                 <div className="flex flex-wrap items-center gap-3 lg:shrink-0">
+//                   <Link
+//                     to="/contact"
+//                     className="group inline-flex items-center gap-3.5 rounded-xl bg-[#F98B1D] hover:bg-[#E0760C] pl-5 pr-2 py-2 font-pixel text-[11px] sm:text-xs uppercase tracking-wider text-[#1A1A1A] transition-all duration-200 shadow-sm">
+//                     <span>START A PROJECT</span>
+//                     <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-white text-[#1A1A1A] transition-transform duration-200 group-hover:translate-x-0.5">
+//                       <LuChevronsRight className="h-4 w-4" />
+//                     </span>
+//                   </Link>
+
+//                   <Link
+//                     to="/components"
+//                     className="group inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/[0.07] hover:bg-white/[0.14] px-5 font-pixel text-[11px] sm:text-xs uppercase tracking-wider text-white transition-all duration-200">
+//                     <span>EXPLORE UI</span>
+//                     <LuArrowRight className="h-4 w-4 text-[#F98B1D] transition-transform group-hover:translate-x-0.5" />
+//                   </Link>
+//                 </div>
+//               </div>
+//             </div>
+//           </motion.div>
+
+//           {/* MAIN FOOTER GRID */}
+//           <motion.div
+//             {...reveal}
+//             className="grid gap-12 py-14 sm:py-16 lg:grid-cols-[1.35fr_2fr]">
+//             {/* Brand Column */}
+//             <div>
+//               <Link
+//                 to="/"
+//                 className="group inline-flex items-center gap-3 select-none">
+//                 {/* Interlocking Dual-Block Diamond Mark */}
+//                 <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-[#1A1A1A]/12 bg-[#ECEAE7] shadow-2xs transition-transform duration-200 group-hover:scale-105">
+//                   <svg
+//                     viewBox="0 0 44 30"
+//                     className="w-6 h-4.5"
+//                     fill="none"
+//                     xmlns="http://www.w3.org/2000/svg">
+//                     <path
+//                       d="M15 3L27 15L15 27L3 15L15 3Z"
+//                       stroke="#1A1A1A"
+//                       strokeWidth="4.2"
+//                     />
+//                     <path
+//                       d="M29 3L41 15L29 27L17 15L29 3Z"
+//                       stroke="#F98B1D"
+//                       strokeWidth="4.2"
+//                     />
+//                     <path d="M21 9L27 15" stroke="#1A1A1A" strokeWidth="4.4" />
+//                   </svg>
+//                 </div>
+
+//                 <div className="flex items-baseline gap-2">
+//                   <span className="text-2xl font-bold tracking-tight text-[#1A1A1A]">
+//                     Syncxel
+//                   </span>
+//                   <span className="rounded bg-[#1A1A1A] px-1.5 py-0.5 font-pixel text-[10px] uppercase tracking-wider text-[#E4E2DF]">
+//                     STUDIO
+//                   </span>
+//                 </div>
+//               </Link>
+
+//               <p className="mt-4 max-w-sm text-xs sm:text-sm leading-relaxed text-[#1A1A1A]/75">
+//                 Custom web engineering, conversion-focused storefronts, and
+//                 reusable React + Tailwind UI systems crafted with precision.
+//               </p>
+
+//               {/* Tactile Social & Direct Contact Pills */}
+//               <div className="mt-6 flex flex-wrap gap-2">
+//                 {socialLinks.map((social) => {
+//                   const Icon = social.icon;
+//                   return (
+//                     <a
+//                       key={social.label}
+//                       href={social.href}
+//                       target={
+//                         social.href.startsWith("http") ? "_blank" : undefined
+//                       }
+//                       rel={
+//                         social.href.startsWith("http")
+//                           ? "noopener noreferrer"
+//                           : undefined
+//                       }
+//                       aria-label={social.label}
+//                       className="inline-flex items-center gap-2 rounded-xl border border-[#1A1A1A]/12 bg-[#ECEAE7] px-3.5 py-2 text-xs font-semibold text-[#1A1A1A] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#1A1A1A] hover:bg-[#1A1A1A] hover:text-white">
+//                       <Icon className="h-3.5 w-3.5 text-[#F98B1D]" />
+//                       <span>{social.label}</span>
+//                     </a>
+//                   );
+//                 })}
+//               </div>
+
+//               <div className="mt-6 inline-flex items-center gap-2 font-mono text-[11px] text-[#1A1A1A]/65">
+//                 <LuMapPin className="h-3.5 w-3.5 text-[#F98B1D]" />
+//                 <span>
+//                   Based in {STUDIO_CONFIG.location} • Shipping Worldwide
+//                 </span>
+//               </div>
+//             </div>
+
+//             {/* 3-Column Sitemap */}
+//             <div className="grid grid-cols-2 gap-x-8 gap-y-10 sm:grid-cols-3">
+//               <FooterColumn title="Resources" links={resourceLinks} />
+//               <FooterColumn title="Studio" links={studioLinks} />
+//               <FooterColumn title="Company" links={companyLinks} />
+//             </div>
+//           </motion.div>
+
+//           {/* MINIMAL SINGLE-ROW BUILT-WITH STACK STRIP */}
+//           <motion.div
+//             {...reveal}
+//             className="flex flex-col items-start justify-between gap-4 border-y border-[#1A1A1A]/10 py-5 md:flex-row md:items-center">
+//             <span className="font-pixel text-[10px] uppercase tracking-[0.18em] text-[#1A1A1A]/60">
+//               ENGINEERED WITH
+//             </span>
+
+//             <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+//               {techStack.map((tech) => {
+//                 const Icon = tech.icon;
+//                 return (
+//                   <div
+//                     key={tech.name}
+//                     className="group flex items-center gap-2 text-[#1A1A1A]/70 transition-colors hover:text-[#1A1A1A]">
+//                     <Icon
+//                       className="h-3.5 w-3.5 transition-colors group-hover:text-[#F98B1D]"
+//                       aria-hidden="true"
+//                     />
+//                     <span className="text-xs font-semibold">{tech.name}</span>
+//                   </div>
+//                 );
+//               })}
+//             </div>
+//           </motion.div>
+
+//           {/* BOTTOM LEGAL MODAL TRIGGERS & BACK-TO-TOP BAR */}
+//           <div className="flex flex-col items-center justify-between gap-4 py-6 sm:flex-row">
+//             <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs font-semibold text-[#1A1A1A]/75">
+//               <button
+//                 type="button"
+//                 onClick={() => openLegal("terms")}
+//                 className="transition-colors hover:text-[#F98B1D] cursor-pointer">
+//                 Terms of Service
+//               </button>
+//               <button
+//                 type="button"
+//                 onClick={() => openLegal("licenses")}
+//                 className="transition-colors hover:text-[#F98B1D] cursor-pointer">
+//                 Licenses &amp; Refunds
+//               </button>
+//               <button
+//                 type="button"
+//                 onClick={() => openLegal("privacy")}
+//                 className="transition-colors hover:text-[#F98B1D] cursor-pointer">
+//                 Privacy Policy
+//               </button>
+//             </div>
+
+//             <p className="text-center text-xs text-[#1A1A1A]/65">
+//               Copyright © {new Date().getFullYear()}{" "}
+//               <span className="font-bold text-[#1A1A1A]">Syncxel Studio</span>.
+//               All rights reserved.
+//             </p>
+
+//             <button
+//               type="button"
+//               onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+//               className="group inline-flex items-center gap-1.5 rounded-xl border border-[#1A1A1A]/12 bg-[#ECEAE7] px-3.5 py-2 font-pixel text-[10px] uppercase tracking-wider text-[#1A1A1A] transition-colors hover:border-[#1A1A1A] hover:bg-[#1A1A1A] hover:text-white cursor-pointer">
+//               <span>TOP</span>
+//               <LuArrowUp className="h-3.5 w-3.5 text-[#F98B1D] transition-transform group-hover:-translate-y-0.5" />
+//             </button>
+//           </div>
+
+//           {/* SUBTLE ARCHITECTURAL PIXEL WATERMARK */}
+//           <div className="relative overflow-hidden pb-6 pt-2">
+//             <p
+//               aria-hidden="true"
+//               className="pointer-events-none select-none text-center font-pixel text-[clamp(2.1rem,8.8vw,7.6rem)] leading-none tracking-tight text-white/85">
+//               SYNCXEL STUDIO
+//             </p>
+//           </div>
+//         </div>
+//       </footer>
+
+//       {/* Real-World Policies, Licenses & Privacy Modal */}
+//       <LegalModal
+//         isOpen={legalModal.open}
+//         initialTab={legalModal.tab}
+//         onClose={() => setLegalModal((prev) => ({ ...prev, open: false }))}
+//       />
+//     </>
+//   );
+// }
+
+import React, { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
+import { motion } from "framer-motion";
 import {
   LuChevronsRight,
-  LuArrowRight,
+  LuChevronUp,
   LuArrowUpRight,
-  LuArrowUp,
-  LuMail,
-  LuMapPin,
+  LuCopy,
+  LuCheck,
+  LuShieldCheck,
 } from "react-icons/lu";
-import { FaGithub, FaWhatsapp, FaTelegram, FaReact } from "react-icons/fa6";
-import {
-  SiTailwindcss,
-  SiTypescript,
-  SiNextdotjs,
-  SiSupabase,
-  SiFramer,
-  SiVite,
-  SiVercel,
-} from "react-icons/si";
+import { FaWhatsapp, FaTelegram, FaGithub } from "react-icons/fa6";
 import { STUDIO_CONFIG, getWhatsAppLink } from "../../../data/siteData";
 import LegalModal from "./LegalModal";
 
-const resourceLinks = [
-  { label: "Free Components", href: "/components" },
-  { label: "Pro UI Packs", href: "/ui-packs" },
-  { label: "Templates", href: "/templates" },
-  { label: "Documentation", href: "/docs", badge: "SOON" },
+const STUDIO_NAV = [
+  { code: "01", label: "Home", path: "/" },
+  { code: "02", label: "Services & Options", path: "/services" },
+  { code: "03", label: "Work & Live Demos", path: "/projects" },
+  { code: "04", label: "Start a Project", path: "/contact" },
 ];
 
-const studioLinks = [
-  { label: "Custom Websites", href: "/services" },
-  { label: "Work & Live Demos", href: "/projects" },
-  { label: "Why Syncxel", href: "/#why-syncxel" },
-  { label: "Start a Project", href: "/contact" },
+const DEVHUB_NAV = [
+  { code: "01", label: "Free Components", path: "/components", tag: "100+" },
+  { code: "02", label: "Pro UI Packs", path: "/ui-packs", tag: "8 PACKS" },
+  { code: "03", label: "Website Templates", path: "/templates", tag: "REACT" },
+  { code: "04", label: "Documentation", path: "/docs", tag: "SOON" },
 ];
-
-const companyLinks = [
-  { label: "Business Hub", href: "/#business-hub" },
-  { label: "Developer Hub", href: "/#dev-hub" },
-  { label: "FAQs", href: "/contact#faq" },
-  { label: "Contact & Quote", href: "/contact" },
-];
-
-const techStack = [
-  { name: "React", icon: FaReact },
-  { name: "Next.js", icon: SiNextdotjs },
-  { name: "TypeScript", icon: SiTypescript },
-  { name: "Tailwind CSS", icon: SiTailwindcss },
-  { name: "Supabase", icon: SiSupabase },
-  { name: "Motion", icon: SiFramer },
-  { name: "Vite", icon: SiVite },
-  { name: "Vercel", icon: SiVercel },
-];
-
-function FooterLink({ href, badge, children }) {
-  const className =
-    "group inline-flex w-fit items-center gap-2 text-[13px] font-medium text-[#1A1A1A]/75 transition-colors duration-200 hover:text-[#1A1A1A]";
-
-  const content = (
-    <>
-      <span className="h-1 w-1 rounded-full bg-[#1A1A1A]/30 transition-all duration-200 group-hover:w-2 group-hover:bg-[#F98B1D]" />
-      <span>{children}</span>
-      {badge && (
-        <span className="rounded bg-[#1A1A1A]/10 px-1.5 py-0.5 font-pixel text-[8px] tracking-wider text-[#1A1A1A]/70">
-          {badge}
-        </span>
-      )}
-      {href.startsWith("http") && (
-        <LuArrowUpRight className="h-3.5 w-3.5 opacity-0 transition-opacity group-hover:opacity-100" />
-      )}
-    </>
-  );
-
-  if (href.startsWith("http") || href.startsWith("mailto:")) {
-    return (
-      <a
-        href={href}
-        className={className}
-        target={href.startsWith("http") ? "_blank" : undefined}
-        rel={href.startsWith("http") ? "noopener noreferrer" : undefined}>
-        {content}
-      </a>
-    );
-  }
-
-  if (href.includes("#")) {
-    return (
-      <a href={href} className={className}>
-        {content}
-      </a>
-    );
-  }
-
-  return (
-    <Link to={href} className={className}>
-      {content}
-    </Link>
-  );
-}
-
-function FooterColumn({ title, links }) {
-  return (
-    <div>
-      <h3 className="mb-4 font-pixel text-[10px] uppercase tracking-[0.16em] text-[#1A1A1A]">
-        {title}
-      </h3>
-      <ul className="flex flex-col gap-2.5">
-        {links.map((link) => (
-          <li key={link.label}>
-            <FooterLink href={link.href} badge={link.badge}>
-              {link.label}
-            </FooterLink>
-          </li>
-        ))}
-      </ul>
-    </div>
-  );
-}
 
 export default function Footer() {
-  const shouldReduceMotion = useReducedMotion();
   const [legalModal, setLegalModal] = useState({ open: false, tab: "terms" });
+  const [copiedEmail, setCopiedEmail] = useState(false);
+  const [lkTime, setLkTime] = useState("");
 
   const openLegal = (tab) => setLegalModal({ open: true, tab });
 
+  useEffect(() => {
+    const updateClock = () => {
+      try {
+        const formatted = new Intl.DateTimeFormat("en-US", {
+          timeZone: "Asia/Colombo",
+          hour: "2-digit",
+          minute: "2-digit",
+          hour12: true,
+        }).format(new Date());
+        setLkTime(formatted);
+      } catch {
+        setLkTime("IST (UTC+5:30)");
+      }
+    };
+    updateClock();
+    const timer = setInterval(updateClock, 30000);
+    return () => clearInterval(timer);
+  }, []);
+
+  const handleCopyEmail = () => {
+    navigator.clipboard.writeText(STUDIO_CONFIG.email);
+    setCopiedEmail(true);
+    setTimeout(() => setCopiedEmail(false), 2200);
+  };
+
   const whatsappUrl = getWhatsAppLink(
-    "Hi Syncxel Studio! I'd like to discuss a custom website or UI project.",
+    "Hi Syncxel Studio! I visited your website and would like to discuss a project.",
   );
 
   const rawTelegram = (
@@ -1408,268 +1761,267 @@ export default function Footer() {
       ? `https://t.me/+${rawTelegram.replace(/\D/g, "")}`
       : `https://t.me/${rawTelegram.replace(/^@/, "")}`;
 
-  const socialLinks = [
-    {
-      label: "GitHub",
-      href: "https://github.com/lakshan-beast",
-      icon: FaGithub,
-    },
-    {
-      label: "WhatsApp",
-      href: whatsappUrl,
-      icon: FaWhatsapp,
-    },
-    {
-      label: "Telegram",
-      href: telegramUrl,
-      icon: FaTelegram,
-    },
-    {
-      label: "Email",
-      href: `mailto:${STUDIO_CONFIG.email}`,
-      icon: LuMail,
-    },
-  ];
-
-  const reveal = shouldReduceMotion
-    ? {}
-    : {
-        initial: { opacity: 0, y: 18 },
-        whileInView: { opacity: 1, y: 0 },
-        viewport: { once: true, amount: 0.12 },
-        transition: { duration: 0.5, ease: [0.22, 1, 0.36, 1] },
-      };
-
   return (
     <>
       <footer
         id="footer"
-        className="relative overflow-hidden border-t border-[#1A1A1A]/12 bg-[#DCD9D3] text-[#1A1A1A]">
-        {/* Subtle Architectural Grid Texture */}
+        className="relative w-full overflow-hidden bg-[#D5D1C9] text-[#1A1A1A] border-t border-[#1A1A1A]/15 pt-24 sm:pt-28 pb-10 select-none">
+        {/* TOP-CENTER STEPPED ARCHITECTURAL DOCK */}
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 z-20">
+          <button
+            type="button"
+            onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+            aria-label="Back to top"
+            className="group relative bg-[#F3F1ED] hover:bg-[#1A1A1A] text-[#1A1A1A] hover:text-white px-9 sm:px-12 pt-2.5 pb-3 rounded-b-2xl border-x border-b border-[#1A1A1A]/15 flex flex-col items-center gap-1 transition-colors duration-200 cursor-pointer shadow-xs">
+            <span
+              aria-hidden="true"
+              className="hidden sm:block absolute top-0 -left-5 w-6 h-5 bg-[#F3F1ED] group-hover:bg-[#1A1A1A] rounded-bl-xl border-b border-[#1A1A1A]/15 transition-colors duration-200"
+            />
+            <span
+              aria-hidden="true"
+              className="hidden sm:block absolute top-0 -right-5 w-6 h-5 bg-[#F3F1ED] group-hover:bg-[#1A1A1A] rounded-br-xl border-b border-[#1A1A1A]/15 transition-colors duration-200"
+            />
+
+            <LuChevronUp className="w-4 h-4 text-[#F98B1D] transition-transform duration-200 group-hover:-translate-y-0.5" />
+            <span className="font-mono text-[10px] font-bold tracking-[0.18em] uppercase">
+              BACK TO TOP
+            </span>
+          </button>
+        </div>
+
+        {/* DECORATIVE CORNER PIXEL CLUSTERS */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 opacity-45"
-          style={{
-            backgroundImage:
-              "linear-gradient(to right, rgba(26,26,26,0.035) 1px, transparent 1px), linear-gradient(to bottom, rgba(26,26,26,0.035) 1px, transparent 1px)",
-            backgroundSize: "48px 48px",
-          }}
-        />
+          className="pointer-events-none absolute top-8 right-8 hidden md:grid grid-cols-3 gap-1.5 opacity-70">
+          <span className="w-4 h-4 bg-[#C4BFB6]" />
+          <span className="w-4 h-4 bg-transparent" />
+          <span className="w-4 h-4 bg-white/90" />
+          <span className="w-4 h-4 bg-transparent" />
+          <span className="w-4 h-4 bg-[#F98B1D]/45" />
+          <span className="w-4 h-4 bg-[#C4BFB6]" />
+        </div>
 
-        <div className="relative mx-auto max-w-[1440px] px-5 sm:px-10 lg:px-14">
-          {/* STUDIO CTA BANNER (High-Contrast Charcoal + Tangerine Block) */}
-          <motion.div {...reveal} className="pt-14 sm:pt-18">
-            <div className="relative overflow-hidden rounded-3xl border border-[#1A1A1A]/15 bg-[#1A1A1A] p-7 sm:p-10 lg:p-12 text-white shadow-lg">
-              {/* Decorative Pixel-Block Corner Accent */}
-              <div
-                aria-hidden="true"
-                className="pointer-events-none absolute top-4 right-4 hidden sm:grid grid-cols-3 gap-1 opacity-25">
-                <span className="h-3 w-3 bg-[#F98B1D]" />
-                <span className="h-3 w-3 bg-transparent" />
-                <span className="h-3 w-3 bg-white" />
-                <span className="h-3 w-3 bg-transparent" />
-                <span className="h-3 w-3 bg-[#F98B1D]" />
-                <span className="h-3 w-3 bg-transparent" />
-              </div>
-
-              <div className="relative flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
-                <div className="max-w-2xl">
-                  <span className="inline-flex items-center gap-2 rounded-lg border border-white/15 bg-white/[0.06] px-3 py-1.5 font-pixel text-[10px] uppercase tracking-wider text-[#F98B1D]">
-                    <span className="h-1.5 w-1.5 rounded-full bg-[#F98B1D] animate-pulse" />
-                    Available for new projects
+        {/* MAIN ARCHITECTURAL CONTENT CONTAINER */}
+        <div className="relative z-10 max-w-[1440px] mx-auto px-5 sm:px-10 lg:px-14">
+          {/* UPPER MODULAR BENTO GRID */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-stretch">
+            {/* LEFT MODULE (7 Cols): Crisp Ivory-Stone Card */}
+            <motion.div
+              initial={{ opacity: 0, y: 16 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5 }}
+              className="lg:col-span-7 rounded-2xl border border-[#1A1A1A]/14 bg-[#F3F1ED] p-7 sm:p-10 lg:p-11 flex flex-col justify-between shadow-[0_2px_12px_rgba(26,26,26,0.04)]">
+              <div>
+                {/* Top Index + Availability Pill */}
+                <div className="flex flex-wrap items-center justify-between gap-3 mb-7">
+                  <span className="font-mono text-xs font-medium tracking-[0.18em] text-[#1A1A1A]/65">
+                    ( 5 / 5 ) STUDIO TERMINAL
                   </span>
 
-                  <h2 className="mt-5 text-3xl sm:text-4xl lg:text-5xl font-bold leading-[1.06] tracking-tight text-white">
-                    Have an idea?
-                    <span className="mt-1 block text-[#F98B1D]">
-                      Let&apos;s build it better.
-                    </span>
-                  </h2>
+                  <span className="inline-flex items-center gap-2 rounded-lg bg-[#1A1A1A] px-3 py-1.5 font-mono text-[10px] font-semibold uppercase tracking-wider text-white">
+                    <span className="h-1.5 w-1.5 rounded-full bg-[#F98B1D] animate-pulse" />
+                    OPEN FOR PROJECTS
+                  </span>
+                </div>
 
-                  <p className="mt-4 max-w-lg text-xs sm:text-sm leading-relaxed text-[#E4E2DF]/75">
-                    From custom fashion &amp; brand storefronts to
-                    production-ready React UI systems — partner with Syncxel
-                    Studio to launch faster.
+                {/* Stepped Architectural Display Headline */}
+                <div className="space-y-1.5">
+                  <h2 className="text-2xl sm:text-4xl xl:text-[2.6rem] font-semibold uppercase tracking-tight text-[#1A1A1A] leading-[1.08]">
+                    HAVE AN IDEA?
+                  </h2>
+                  <p className="pl-4 sm:pl-10 text-2xl sm:text-4xl xl:text-[2.6rem] font-semibold uppercase tracking-tight text-[#1A1A1A] leading-[1.08]">
+                    LET&apos;S BUILD IT
+                  </p>
+                  <p className="pl-8 sm:pl-20 text-2xl sm:text-4xl xl:text-[2.6rem] font-bold uppercase tracking-tight text-[#F98B1D] leading-[1.08]">
+                    WITH PRECISION.
                   </p>
                 </div>
 
-                <div className="flex flex-wrap items-center gap-3 lg:shrink-0">
-                  <Link
-                    to="/contact"
-                    className="group inline-flex items-center gap-3.5 rounded-xl bg-[#F98B1D] hover:bg-[#E0760C] pl-5 pr-2 py-2 font-pixel text-[11px] sm:text-xs uppercase tracking-wider text-[#1A1A1A] transition-all duration-200 shadow-sm">
-                    <span>START A PROJECT</span>
-                    <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-white text-[#1A1A1A] transition-transform duration-200 group-hover:translate-x-0.5">
-                      <LuChevronsRight className="h-4 w-4" />
+                <p className="mt-6 max-w-md text-xs sm:text-sm leading-relaxed text-[#1A1A1A]/75">
+                  Custom fashion &amp; brand storefronts, live customizable
+                  demos, and modular React + Tailwind UI kits engineered by{" "}
+                  <span className="font-semibold text-[#1A1A1A]">
+                    {STUDIO_CONFIG.founder}
+                  </span>
+                  .
+                </p>
+              </div>
+
+              {/* Bottom CTA + Direct Channel Bar */}
+              <div className="mt-9 pt-6 border-t border-[#1A1A1A]/10 flex flex-wrap items-center justify-between gap-4">
+                <Link
+                  to="/contact"
+                  className="group inline-flex items-center gap-3.5 bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-pixel text-[11px] sm:text-xs tracking-wider uppercase rounded-xl pl-4 pr-1.5 py-1.5 transition-all duration-200 shadow-xs">
+                  <span>START PROJECT</span>
+                  <span className="w-8 h-8 rounded-lg bg-white flex items-center justify-center text-[#1A1A1A] transition-transform duration-200 group-hover:translate-x-0.5">
+                    <LuChevronsRight className="w-4 h-4" />
+                  </span>
+                </Link>
+
+                {/* Instant Email Copy Chip */}
+                <button
+                  type="button"
+                  onClick={handleCopyEmail}
+                  className="group inline-flex items-center gap-2.5 rounded-xl border border-[#1A1A1A]/14 bg-[#E4E2DF] hover:bg-[#1A1A1A] hover:text-white px-4 py-2.5 text-xs font-mono text-[#1A1A1A] transition-colors cursor-pointer"
+                  title="Click to copy studio email">
+                  <span>{STUDIO_CONFIG.email}</span>
+                  {copiedEmail ? (
+                    <span className="inline-flex items-center gap-1 font-mono text-[10px] font-bold text-[#F98B1D]">
+                      <LuCheck className="w-3.5 h-3.5" />
+                      COPIED
                     </span>
-                  </Link>
-
-                  <Link
-                    to="/components"
-                    className="group inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/[0.07] hover:bg-white/[0.14] px-5 font-pixel text-[11px] sm:text-xs uppercase tracking-wider text-white transition-all duration-200">
-                    <span>EXPLORE UI</span>
-                    <LuArrowRight className="h-4 w-4 text-[#F98B1D] transition-transform group-hover:translate-x-0.5" />
-                  </Link>
-                </div>
+                  ) : (
+                    <LuCopy className="w-3.5 h-3.5 opacity-60 group-hover:opacity-100" />
+                  )}
+                </button>
               </div>
-            </div>
-          </motion.div>
+            </motion.div>
 
-          {/* MAIN FOOTER GRID */}
-          <motion.div
-            {...reveal}
-            className="grid gap-12 py-14 sm:py-16 lg:grid-cols-[1.35fr_2fr]">
-            {/* Brand Column */}
-            <div>
-              <Link
-                to="/"
-                className="group inline-flex items-center gap-3 select-none">
-                {/* Interlocking Dual-Block Diamond Mark */}
-                <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-[#1A1A1A]/12 bg-[#ECEAE7] shadow-2xs transition-transform duration-200 group-hover:scale-105">
-                  <svg
-                    viewBox="0 0 44 30"
-                    className="w-6 h-4.5"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg">
-                    <path
-                      d="M15 3L27 15L15 27L3 15L15 3Z"
-                      stroke="#1A1A1A"
-                      strokeWidth="4.2"
-                    />
-                    <path
-                      d="M29 3L41 15L29 27L17 15L29 3Z"
-                      stroke="#F98B1D"
-                      strokeWidth="4.2"
-                    />
-                    <path d="M21 9L27 15" stroke="#1A1A1A" strokeWidth="4.4" />
-                  </svg>
-                </div>
-
-                <div className="flex items-baseline gap-2">
-                  <span className="text-2xl font-bold tracking-tight text-[#1A1A1A]">
-                    Syncxel
+            {/* RIGHT MODULE (5 Cols): Separated Directory Cards */}
+            <motion.div
+              initial={{ opacity: 0, y: 16 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: 0.08 }}
+              className="lg:col-span-5 flex flex-col justify-between gap-5">
+              {/* Box 01: Studio Navigation */}
+              <div className="rounded-2xl border border-[#1A1A1A]/14 bg-[#F3F1ED] p-6 shadow-[0_2px_12px_rgba(26,26,26,0.04)]">
+                <div className="flex items-center justify-between mb-4">
+                  <span className="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-[#1A1A1A]/70">
+                    01 // STUDIO PAGES
                   </span>
-                  <span className="rounded bg-[#1A1A1A] px-1.5 py-0.5 font-pixel text-[10px] uppercase tracking-wider text-[#E4E2DF]">
-                    STUDIO
-                  </span>
+                  <span className="w-2.5 h-2.5 rounded-xs bg-[#1A1A1A]" />
                 </div>
-              </Link>
 
-              <p className="mt-4 max-w-sm text-xs sm:text-sm leading-relaxed text-[#1A1A1A]/75">
-                Custom web engineering, conversion-focused storefronts, and
-                reusable React + Tailwind UI systems crafted with precision.
-              </p>
-
-              {/* Tactile Social & Direct Contact Pills */}
-              <div className="mt-6 flex flex-wrap gap-2">
-                {socialLinks.map((social) => {
-                  const Icon = social.icon;
-                  return (
-                    <a
-                      key={social.label}
-                      href={social.href}
-                      target={
-                        social.href.startsWith("http") ? "_blank" : undefined
-                      }
-                      rel={
-                        social.href.startsWith("http")
-                          ? "noopener noreferrer"
-                          : undefined
-                      }
-                      aria-label={social.label}
-                      className="inline-flex items-center gap-2 rounded-xl border border-[#1A1A1A]/12 bg-[#ECEAE7] px-3.5 py-2 text-xs font-semibold text-[#1A1A1A] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#1A1A1A] hover:bg-[#1A1A1A] hover:text-white">
-                      <Icon className="h-3.5 w-3.5 text-[#F98B1D]" />
-                      <span>{social.label}</span>
-                    </a>
-                  );
-                })}
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                  {STUDIO_NAV.map((item) => (
+                    <Link
+                      key={item.path}
+                      to={item.path}
+                      className="group flex items-center justify-between rounded-xl border border-[#1A1A1A]/10 bg-[#E4E2DF] hover:bg-[#1A1A1A] hover:text-white px-3.5 py-3 text-xs font-semibold transition-all duration-150">
+                      <span className="flex items-center gap-2">
+                        <span className="font-mono text-[10px] font-bold text-[#F98B1D]">
+                          {item.code}
+                        </span>
+                        <span>{item.label}</span>
+                      </span>
+                      <LuArrowUpRight className="w-3.5 h-3.5 opacity-45 group-hover:opacity-100" />
+                    </Link>
+                  ))}
+                </div>
               </div>
 
-              <div className="mt-6 inline-flex items-center gap-2 font-mono text-[11px] text-[#1A1A1A]/65">
-                <LuMapPin className="h-3.5 w-3.5 text-[#F98B1D]" />
-                <span>
-                  Based in {STUDIO_CONFIG.location} • Shipping Worldwide
-                </span>
+              {/* Box 02: DevHub Vault */}
+              <div className="rounded-2xl border border-[#1A1A1A]/14 bg-[#F3F1ED] p-6 shadow-[0_2px_12px_rgba(26,26,26,0.04)]">
+                <div className="flex items-center justify-between mb-4">
+                  <span className="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-[#1A1A1A]/70">
+                    02 // DEVHUB VAULT
+                  </span>
+                  <span className="w-2.5 h-2.5 rounded-xs bg-[#F98B1D]" />
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                  {DEVHUB_NAV.map((item) => (
+                    <Link
+                      key={item.path}
+                      to={item.path}
+                      className="group flex items-center justify-between rounded-xl border border-[#1A1A1A]/10 bg-[#E4E2DF] hover:bg-[#1A1A1A] hover:text-white px-3.5 py-3 text-xs font-semibold transition-all duration-150">
+                      <span className="truncate">{item.label}</span>
+                      <span className="ml-2 shrink-0 rounded bg-[#1A1A1A]/10 group-hover:bg-[#F98B1D] group-hover:text-[#1A1A1A] px-1.5 py-0.5 font-mono text-[9px] font-bold">
+                        {item.tag}
+                      </span>
+                    </Link>
+                  ))}
+                </div>
               </div>
-            </div>
 
-            {/* 3-Column Sitemap */}
-            <div className="grid grid-cols-2 gap-x-8 gap-y-10 sm:grid-cols-3">
-              <FooterColumn title="Resources" links={resourceLinks} />
-              <FooterColumn title="Studio" links={studioLinks} />
-              <FooterColumn title="Company" links={companyLinks} />
-            </div>
-          </motion.div>
+              {/* Box 03: Direct Social & Chat Docks */}
+              <div className="grid grid-cols-3 gap-3">
+                <a
+                  href={whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group flex items-center justify-center gap-2 rounded-xl border border-[#1A1A1A] bg-[#1A1A1A] hover:bg-[#2E2E2E] text-white py-3.5 px-3 text-xs font-semibold transition-colors shadow-2xs">
+                  <FaWhatsapp className="w-4 h-4 text-[#25D366]" />
+                  <span>WhatsApp</span>
+                </a>
 
-          {/* MINIMAL SINGLE-ROW BUILT-WITH STACK STRIP */}
-          <motion.div
-            {...reveal}
-            className="flex flex-col items-start justify-between gap-4 border-y border-[#1A1A1A]/10 py-5 md:flex-row md:items-center">
-            <span className="font-pixel text-[10px] uppercase tracking-[0.18em] text-[#1A1A1A]/60">
-              ENGINEERED WITH
+                <a
+                  href={telegramUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group flex items-center justify-center gap-2 rounded-xl border border-[#1A1A1A]/14 bg-[#F3F1ED] hover:bg-white text-[#1A1A1A] py-3.5 px-3 text-xs font-semibold transition-colors shadow-2xs">
+                  <FaTelegram className="w-4 h-4 text-[#229ED9]" />
+                  <span>Telegram</span>
+                </a>
+
+                <a
+                  href="https://github.com/lakshan-beast"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group flex items-center justify-center gap-2 rounded-xl border border-[#1A1A1A]/14 bg-[#F3F1ED] hover:bg-white text-[#1A1A1A] py-3.5 px-3 text-xs font-semibold transition-colors shadow-2xs">
+                  <FaGithub className="w-4 h-4 text-[#1A1A1A]" />
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </motion.div>
+          </div>
+
+          {/* DEDICATED GIANT WHITE PIXEL WATERMARK BAND (Zero Text Overlap) */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none my-8 sm:my-10 flex flex-col sm:flex-row items-center justify-between gap-2 overflow-hidden px-1">
+            <span className="font-pixel text-[2.6rem] sm:text-[4.2rem] lg:text-[6.2rem] leading-none tracking-tight text-white/85">
+              Syncxel
             </span>
+            <span className="font-pixel text-[2.6rem] sm:text-[4.2rem] lg:text-[6.2rem] leading-none tracking-tight text-white/85">
+              Studio
+            </span>
+          </div>
 
-            <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
-              {techStack.map((tech) => {
-                const Icon = tech.icon;
-                return (
-                  <div
-                    key={tech.name}
-                    className="group flex items-center gap-2 text-[#1A1A1A]/70 transition-colors hover:text-[#1A1A1A]">
-                    <Icon
-                      className="h-3.5 w-3.5 transition-colors group-hover:text-[#F98B1D]"
-                      aria-hidden="true"
-                    />
-                    <span className="text-xs font-semibold">{tech.name}</span>
-                  </div>
-                );
-              })}
+          {/* BOTTOM ARCHITECTURAL STATUS & LEGAL BAR */}
+          <div className="pt-6 border-t border-[#1A1A1A]/15 flex flex-col md:flex-row items-center justify-between gap-4 text-xs">
+            {/* Brand & Live Location Telemetry */}
+            <div className="flex flex-wrap items-center justify-center md:justify-start gap-3">
+              <div className="inline-flex items-center gap-2 font-bold text-[#1A1A1A]">
+                <span className="w-2.5 h-2.5 rounded-xs bg-[#F98B1D]" />
+                <span>SYNCXEL STUDIO</span>
+              </div>
+              <span className="text-[#1A1A1A]/30">|</span>
+              <span className="font-mono text-[11px] font-medium text-[#1A1A1A]/75">
+                KANDY, LK • {lkTime}
+              </span>
             </div>
-          </motion.div>
 
-          {/* BOTTOM LEGAL MODAL TRIGGERS & BACK-TO-TOP BAR */}
-          <div className="flex flex-col items-center justify-between gap-4 py-6 sm:flex-row">
-            <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs font-semibold text-[#1A1A1A]/75">
+            {/* Real-World Legal Modal Triggers */}
+            <div className="flex flex-wrap items-center justify-center gap-2">
               <button
                 type="button"
                 onClick={() => openLegal("terms")}
-                className="transition-colors hover:text-[#F98B1D] cursor-pointer">
-                Terms of Service
+                className="inline-flex items-center gap-1.5 rounded-lg border border-[#1A1A1A]/14 bg-[#F3F1ED] hover:bg-[#1A1A1A] hover:text-white px-3 py-1.5 font-mono text-[10px] font-bold uppercase tracking-wider transition-colors cursor-pointer">
+                <LuShieldCheck className="w-3.5 h-3.5 text-[#F98B1D]" />
+                <span>TERMS [6]</span>
               </button>
+
               <button
                 type="button"
                 onClick={() => openLegal("licenses")}
-                className="transition-colors hover:text-[#F98B1D] cursor-pointer">
-                Licenses &amp; Refunds
+                className="rounded-lg border border-[#1A1A1A]/14 bg-[#F3F1ED] hover:bg-[#1A1A1A] hover:text-white px-3 py-1.5 font-mono text-[10px] font-bold uppercase tracking-wider transition-colors cursor-pointer">
+                LICENSES &amp; REFUNDS
               </button>
+
               <button
                 type="button"
                 onClick={() => openLegal("privacy")}
-                className="transition-colors hover:text-[#F98B1D] cursor-pointer">
-                Privacy Policy
+                className="rounded-lg border border-[#1A1A1A]/14 bg-[#F3F1ED] hover:bg-[#1A1A1A] hover:text-white px-3 py-1.5 font-mono text-[10px] font-bold uppercase tracking-wider transition-colors cursor-pointer">
+                PRIVACY
               </button>
             </div>
 
-            <p className="text-center text-xs text-[#1A1A1A]/65">
-              Copyright © {new Date().getFullYear()}{" "}
-              <span className="font-bold text-[#1A1A1A]">Syncxel Studio</span>.
-              All rights reserved.
-            </p>
-
-            <button
-              type="button"
-              onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-              className="group inline-flex items-center gap-1.5 rounded-xl border border-[#1A1A1A]/12 bg-[#ECEAE7] px-3.5 py-2 font-pixel text-[10px] uppercase tracking-wider text-[#1A1A1A] transition-colors hover:border-[#1A1A1A] hover:bg-[#1A1A1A] hover:text-white cursor-pointer">
-              <span>TOP</span>
-              <LuArrowUp className="h-3.5 w-3.5 text-[#F98B1D] transition-transform group-hover:-translate-y-0.5" />
-            </button>
-          </div>
-
-          {/* SUBTLE ARCHITECTURAL PIXEL WATERMARK */}
-          <div className="relative overflow-hidden pb-6 pt-2">
-            <p
-              aria-hidden="true"
-              className="pointer-events-none select-none text-center font-pixel text-[clamp(2.1rem,8.8vw,7.6rem)] leading-none tracking-tight text-white/85">
-              SYNCXEL STUDIO
+            {/* Copyright */}
+            <p className="font-mono text-[11px] font-medium text-[#1A1A1A]/70">
+              © {new Date().getFullYear()} SYNCXEL STUDIO. ALL RIGHTS RESERVED.
             </p>
           </div>
         </div>
