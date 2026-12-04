@@ -444,6 +444,116 @@
 //   );
 // }
 
+// import React from "react";
+// import { motion, useReducedMotion } from "framer-motion";
+// import {
+//   SiReact,
+//   SiTailwindcss,
+//   SiTypescript,
+//   SiNextdotjs,
+//   SiVite,
+//   SiFramer,
+//   SiFigma,
+//   SiGithub,
+//   SiVercel,
+//   SiHtml5,
+//   SiJavascript,
+// } from "react-icons/si";
+// import { FaCss3Alt } from "react-icons/fa6";
+
+// const technologies = [
+//   { name: "React", category: "UI Library", icon: SiReact },
+//   { name: "Next.js", category: "Framework", icon: SiNextdotjs },
+//   { name: "TypeScript", category: "Language", icon: SiTypescript },
+//   { name: "Tailwind CSS", category: "Styling", icon: SiTailwindcss },
+//   { name: "JavaScript", category: "Language", icon: SiJavascript },
+//   { name: "Framer Motion", category: "Animation", icon: SiFramer },
+//   { name: "Vite", category: "Build Tool", icon: SiVite },
+//   { name: "Figma", category: "Design", icon: SiFigma },
+//   { name: "GitHub", category: "Version Control", icon: SiGithub },
+//   { name: "Vercel", category: "Deployment", icon: SiVercel },
+//   { name: "HTML5", category: "Markup", icon: SiHtml5 },
+//   { name: "CSS3", category: "Styling", icon: FaCss3Alt },
+// ];
+
+// function TechnologyCard({ technology }) {
+//   const Icon = technology.icon;
+
+//   return (
+//     <div className="group flex min-w-[172px] items-center gap-3 rounded-xl border border-white/[0.08] bg-[#0B0B0E] px-3.5 py-2.5 transition-all duration-300 hover:-translate-y-0.5 hover:border-emerald-500/35 hover:bg-[#101015] sm:min-w-[186px]">
+//       <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-white/[0.06] bg-[#070709] text-zinc-400 transition-all duration-300 group-hover:border-emerald-500/30 group-hover:bg-emerald-500/10 group-hover:text-emerald-400">
+//         <Icon aria-hidden="true" focusable="false" className="h-4 w-4" />
+//       </div>
+
+//       <div className="min-w-0">
+//         <p className="truncate font-heading text-xs font-bold text-[#FAFAFA]">
+//           {technology.name}
+//         </p>
+//         <p className="font-mono text-[10px] text-zinc-500">
+//           {technology.category}
+//         </p>
+//       </div>
+//     </div>
+//   );
+// }
+
+// export default function TechStack() {
+//   const shouldReduceMotion = useReducedMotion();
+
+//   return (
+//     <section
+//       aria-label="Technology ecosystem"
+//       className="relative overflow-hidden border-t border-white/[0.06] bg-[#050507] py-12 sm:py-14">
+//       {/* Compact Header */}
+//       <div className="mx-auto mb-6 flex max-w-6xl flex-col gap-2 px-5 sm:flex-row sm:items-end sm:justify-between sm:px-8 lg:px-10">
+//         <div>
+//           <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.2em] text-emerald-400">
+//             // Technology Ecosystem
+//           </span>
+//           <h2 className="mt-1.5 font-heading text-lg font-bold tracking-tight text-[#FAFAFA] sm:text-xl">
+//             Engineered with modern web standards.
+//           </h2>
+//         </div>
+
+//         <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-zinc-500">
+//           Core Studio Stack
+//         </p>
+//       </div>
+
+//       {/* Infinite Marquee Track */}
+//       {shouldReduceMotion ? (
+//         <div className="mx-auto flex max-w-6xl flex-wrap gap-3 px-5 sm:px-8 lg:px-10">
+//           {technologies.map((technology) => (
+//             <TechnologyCard key={technology.name} technology={technology} />
+//           ))}
+//         </div>
+//       ) : (
+//         <div className="relative overflow-hidden">
+//           {/* Smooth Obsidian Edge Fades */}
+//           <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-12 bg-gradient-to-r from-[#050507] to-transparent sm:w-28" />
+//           <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-12 bg-gradient-to-l from-[#050507] to-transparent sm:w-28" />
+
+//           <motion.div
+//             className="flex w-max gap-3 py-2"
+//             animate={{ x: ["0%", "-50%"] }}
+//             transition={{
+//               duration: 42,
+//               ease: "linear",
+//               repeat: Infinity,
+//             }}>
+//             {[...technologies, ...technologies].map((technology, index) => (
+//               <TechnologyCard
+//                 key={`${technology.name}-${index}`}
+//                 technology={technology}
+//               />
+//             ))}
+//           </motion.div>
+//         </div>
+//       )}
+//     </section>
+//   );
+// }
+
 import React from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import {
@@ -453,6 +563,8 @@ import {
   SiNextdotjs,
   SiVite,
   SiFramer,
+  SiSupabase,
+  SiFirebase,
   SiFigma,
   SiGithub,
   SiVercel,
@@ -466,30 +578,32 @@ const technologies = [
   { name: "Next.js", category: "Framework", icon: SiNextdotjs },
   { name: "TypeScript", category: "Language", icon: SiTypescript },
   { name: "Tailwind CSS", category: "Styling", icon: SiTailwindcss },
-  { name: "JavaScript", category: "Language", icon: SiJavascript },
+  { name: "Supabase", category: "Backend & Auth", icon: SiSupabase },
+  { name: "Firebase", category: "Cloud & DB", icon: SiFirebase },
   { name: "Framer Motion", category: "Animation", icon: SiFramer },
-  { name: "Vite", category: "Build Tool", icon: SiVite },
-  { name: "Figma", category: "Design", icon: SiFigma },
+  { name: "JavaScript", category: "ES6+ Core", icon: SiJavascript },
+  { name: "Vite", category: "Build Engine", icon: SiVite },
+  { name: "Figma to Code", category: "UI Conversion", icon: SiFigma },
+  { name: "Vercel", category: "Edge Hosting", icon: SiVercel },
   { name: "GitHub", category: "Version Control", icon: SiGithub },
-  { name: "Vercel", category: "Deployment", icon: SiVercel },
-  { name: "HTML5", category: "Markup", icon: SiHtml5 },
-  { name: "CSS3", category: "Styling", icon: FaCss3Alt },
+  { name: "HTML5", category: "Semantic Markup", icon: SiHtml5 },
+  { name: "CSS3", category: "Modern Layout", icon: FaCss3Alt },
 ];
 
 function TechnologyCard({ technology }) {
   const Icon = technology.icon;
 
   return (
-    <div className="group flex min-w-[172px] items-center gap-3 rounded-xl border border-white/[0.08] bg-[#0B0B0E] px-3.5 py-2.5 transition-all duration-300 hover:-translate-y-0.5 hover:border-emerald-500/35 hover:bg-[#101015] sm:min-w-[186px]">
-      <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-white/[0.06] bg-[#070709] text-zinc-400 transition-all duration-300 group-hover:border-emerald-500/30 group-hover:bg-emerald-500/10 group-hover:text-emerald-400">
+    <div className="group flex min-w-[180px] sm:min-w-[196px] items-center gap-3.5 rounded-xl border border-[#1A1A1A]/10 bg-[#ECEAE7] px-4 py-3 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#F98B1D] hover:bg-white shadow-[0_1px_2px_rgba(26,26,26,0.03)]">
+      <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-[#1A1A1A]/8 bg-[#E4E2DF] text-[#1A1A1A]/80 transition-all duration-200 group-hover:border-[#e27100] group-hover:text-[#1A1A1A] group-hover:bg-[#F98B1D]">
         <Icon aria-hidden="true" focusable="false" className="h-4 w-4" />
       </div>
 
       <div className="min-w-0">
-        <p className="truncate font-heading text-xs font-bold text-[#FAFAFA]">
+        <p className="truncate text-xs font-bold tracking-tight text-[#1A1A1A]">
           {technology.name}
         </p>
-        <p className="font-mono text-[10px] text-zinc-500">
+        <p className="font-mono text-[10px] text-[#1A1A1A]/60">
           {technology.category}
         </p>
       </div>
@@ -503,41 +617,44 @@ export default function TechStack() {
   return (
     <section
       aria-label="Technology ecosystem"
-      className="relative overflow-hidden border-t border-white/[0.06] bg-[#050507] py-12 sm:py-14">
-      {/* Compact Header */}
-      <div className="mx-auto mb-6 flex max-w-6xl flex-col gap-2 px-5 sm:flex-row sm:items-end sm:justify-between sm:px-8 lg:px-10">
+      className="relative overflow-hidden border-t border-[#1A1A1A]/10 bg-[#E4E2DF] py-12 sm:py-16 select-none">
+      {/* Compact Architectural Header */}
+      <div className="mx-auto mb-7 flex max-w-[1440px] flex-col gap-2 px-5 sm:flex-row sm:items-end sm:justify-between sm:px-10 lg:px-14">
         <div>
-          <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.2em] text-emerald-400">
-            // Technology Ecosystem
-          </span>
-          <h2 className="mt-1.5 font-heading text-lg font-bold tracking-tight text-[#FAFAFA] sm:text-xl">
-            Engineered with modern web standards.
+          <div className="inline-flex items-center gap-2">
+            <span className="h-2 w-2 rounded-xs bg-[#F98B1D]" />
+            <span className="font-pixel text-[10px] uppercase tracking-wider text-[#1A1A1A]/75">
+              TECHNOLOGY ECOSYSTEM
+            </span>
+          </div>
+          <h2 className="mt-1.5 text-lg sm:text-xl font-bold tracking-tight text-[#1A1A1A]">
+            Engineered with modern, production-grade web standards.
           </h2>
         </div>
 
-        <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-zinc-500">
-          Core Studio Stack
+        <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-[#1A1A1A]/55">
+          CORE STUDIO STACK // 2026
         </p>
       </div>
 
       {/* Infinite Marquee Track */}
       {shouldReduceMotion ? (
-        <div className="mx-auto flex max-w-6xl flex-wrap gap-3 px-5 sm:px-8 lg:px-10">
+        <div className="mx-auto flex max-w-[1440px] flex-wrap gap-3 px-5 sm:px-10 lg:px-14">
           {technologies.map((technology) => (
             <TechnologyCard key={technology.name} technology={technology} />
           ))}
         </div>
       ) : (
         <div className="relative overflow-hidden">
-          {/* Smooth Obsidian Edge Fades */}
-          <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-12 bg-gradient-to-r from-[#050507] to-transparent sm:w-28" />
-          <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-12 bg-gradient-to-l from-[#050507] to-transparent sm:w-28" />
+          {/* Smooth Warm Stone Edge Fades */}
+          <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-12 bg-gradient-to-r from-[#E4E2DF] to-transparent sm:w-28" />
+          <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-12 bg-gradient-to-l from-[#E4E2DF] to-transparent sm:w-28" />
 
           <motion.div
-            className="flex w-max gap-3 py-2"
+            className="flex w-max gap-3.5 py-1.5"
             animate={{ x: ["0%", "-50%"] }}
             transition={{
-              duration: 42,
+              duration: 45,
               ease: "linear",
               repeat: Infinity,
             }}>

@@ -47,7 +47,7 @@ import DeveloperHub from "../components/home/developerhub/DeveloperHub";
 import AgencyHub from "../components/home/agencyhub/AgencyHub";
 import WhySyncxel from "../components/home/why/WhySyncxel";
 
-import Footer from "../../old version/Footer";
+import Footer from "../components/layout/footer/Footer";
 
 import TechStack from "../components/home/hero/TechStack";
 
