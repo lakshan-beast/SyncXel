@@ -83,19 +83,20 @@ h4,
 }
 
 /* Clean Obsidian Scrollbar */
-
+/* @import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Silkscreen:wght@400;700&display=swap"); */
 @import "tailwindcss";
 
 @theme {
   --color-stone-bg: #e4e2df;
   --color-stone-card: #eceae7;
-  --color-stone-border: #d2cfc9;
+  --color-stone-dock: #d3d0ca;
+  --color-stone-border: #c9c5be;
   --color-charcoal: #1a1a1a;
-  --color-charcoal-soft: #2b2b2b;
   --color-tangerine: #f98b1d;
   --color-tangerine-hover: #e0760c;
-  --font-sans: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
   --font-mono: "JetBrains Mono", monospace;
+  --font-pixel: "Silkscreen", monospace;
 }
 
 @layer base {
@@ -117,6 +118,10 @@ h4,
     background-color: #f98b1d;
     color: #ffffff;
   }
+}
+
+.font-pixel {
+  font-family: var(--font-pixel);
 }
 
 /* Architectural Pixel Grid Watermark Pattern */
