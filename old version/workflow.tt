@@ -1,0 +1,48 @@
+**Option 03** විදිහට **Visual Design Concepts (UI Mockups / Canvases)** එකතු කරන එක නම් සුපිරිම strategy එකක්. හැම design එකකටම සම්පූර්ණ working website එකක් code කර කර ඉන්නේ නැතුව, විවිධ styles වලින් (Minimal Luxury, Bold Streetwear, Modern Clinic, Aesthetic Cafe වගේ) ලස්සන full-page UI images/mockups ටිකක් හදලා showcase එකේ තිබ්බම, client ට *"මට මේ layout එකේ look එක ඕනේ"* කියලා select කරගන්න හරිම ලේසියි.
+
+එතකොට **Syncxel Studio** එකේ client flow එක මේ විදිහට 100% සම්පූර්ණ වෙනවා:
+
+* **Option 01 — Custom Build From Your Vision:** Client ගේම idea එකට, brand colors වලට සහ reference වලට අනුව මුල ඉඳන් හදන එක.
+* **Option 02 — Interactive Live Demos:** දැනටමත් code කරලා තියෙන working demos (LS Fashion, Vesper Fragrance වගේ) test කරලා customize කරගන්න එක.
+* **Option 03 — Visual Concept Gallery:** Code කරන්න කලින් UI mockup images බලලා කැමති design style එකක් තෝරගෙන build කරගන්න එක.
+
+---
+
+## Project එකක් 100% Paid වුණාට පස්සේ Handover කරන Real-World විදිහ
+
+Client කෙනෙක් ඉතිරි 50% ගෙවලා project එක 100% complete වුණාම, පස්සේ කිසිම ප්‍රශ්නයක් නොඑන්න account ownership, database roles, සහ code handover එක කරන්න ඕනේ හරිම පිළිවෙළ මෙන්න:
+
+### 1. Source Code එක Client ට දෙන්න ඕනෙද?
+
+* **Standard Custom Website එකකදී:** ඔව්, client 100% ගෙව්වට පස්සේ ඒ website එකේ code එක එයාලට අයිතියි. හැබැයි ඔයාගේ master reusable template folder එක පිටින්ම දෙන්නේ නැතුව, ඒ client ගේ site එකට අදාළ **clean production repository** එකක් GitHub එකේ හදලා එයාලගේ GitHub account එකට transfer කරන්න (හෝ clean `.zip` file එකක් දෙන්න — `.env` secret keys නැතුව).
+* **Technical නොවන Small Business Owners ලට (උදා: FB/IG Fashion Pages):** ගොඩක් clothing page owners ලට GitHub හෝ code ගැන දැනුමක් නැහැ. ඒ වෙලාවට code `.zip` එකක් දෙනවට වඩා, **එයාලගේම business email එකෙන් හදපු Vercel account එකකට** project එක deploy කරලා, ඒ Vercel account එකේ login details client ට භාර දෙන එක තමයි practical ම විදිහ.
+
+### 2. Supabase / Firebase Setup සහ Admin Roles හදන විදිහ
+
+කවදාවත් client කෙනෙක්ගේ live production site එකක් **ඔයාගේ personal Supabase හෝ Firebase account එක ඇතුළේ run කරන්න එපා** — මොකද free tier bandwidth/database limits ඉක්මනට පිරෙන්න පුළුවන් වගේම, යම් ප්‍රශ්නයක් ආවොත් වගකීම ඔයාගේ personal account එකට එන නිසා.
+
+* **Separate Project & Account:** Client ගේ business email එකෙන් අලුත් Supabase (හෝ Firebase) project එකක් හදලා database එක connect කරන්න.
+* **Admin Role & Security (RLS):**
+* Shop owner ට code වෙනස් කරන්නේ නැතුව products දාන්න, prices මාරු කරන්න, සහ `In Stock / Out of Stock` mark කරන්න පුළුවන් වෙන්න සරල **`/admin` dashboard** එකක් හදන්න.
+* Supabase වල නම් **Authentication** enable කරලා, shop owner ගේ email/password එකට `admin` role එක දෙන්න.
+* අනිවාර්යයෙන්ම **Row Level Security (RLS)** on කරන්න — එතකොට website එකට එන සාමාන්‍ය customers ලට products බලන්න (`SELECT`) විතරයි පුළුවන්; products add/edit/delete කරන්න පුළුවන් `admin` login වුණු shop owner ට විතරයි.
+
+
+
+### 3. Domain, Hosting & Environment Variables (`.env`)
+
+* **Domain Ownership:** `.com` හෝ `.lk` domain එක ගන්නකොට client ගේ නමින් සහ email එකෙන් (Spaceship, Namecheap, හෝ LK Domain Registry) register කරලා දෙන්න. එතකොට ඊළඟ අවුරුද්දේ domain renewal bill එක කෙලින්ම client ට යනවා.
+* **Vercel Account Isolation:** Client ගේ Vercel account එකෙන්ම project එක live කරන්න. ඒකේ **Settings → Environment Variables** ඇතුළට `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`, වගේ keys දාන්න (කවදාවත් frontend code එක ඇතුළේ API keys hardcode කරන්න එපා).
+
+### 4. Client ට භාර දෙන "Handover Kit" එක
+
+Project එක ඉවර වුණාම WhatsApp හෝ Email එකෙන් පොඩි PDF / Google Doc එකක් විදිහට මේ ටික එකට දාලා යවන්න:
+
+1. **Live Links:** Website URL එක සහ Admin Panel URL එක (`[yourdomain.com/admin](https://yourdomain.com/admin)`).
+2. **Account Credentials:** Admin Dashboard, Vercel, Supabase/Firebase, සහ Domain account වල email/passwords (පස්සේ password මාරු කරගන්න කියලා note එකක් එක්ක).
+3. **3-Minute Tutorial Video:** Admin panel එකෙන් අලුත් product එකක් දාන විදිහ, image upload කරන විදිහ, සහ WhatsApp orders handle කරන විදිහ පෙන්නලා phone එකෙන් හෝ laptop එකෙන් record කරපු කෙටි screen-record video එකක්.
+4. **Support & Maintenance Note:** Launch දවසේ ඉඳන් දවස් 14–30ක් free bug-fix support තියෙන බවත්, ඊට පස්සේ අලුත් features හෝ seasonal banners හදන්න ඕන නම් වෙනම update fee එකකට කරගන්න පුළුවන් බවත් සඳහන් කරන්න.
+
+---
+
+දැන් අපිට **Syncxel Studio** website එකේ අලුත් **Warm Stone + Charcoal + Tangerine** design system එකට code migration එක පටන් ගන්න පුළුවන් — ඔයාගේ දැනට තියෙන Syncxel project එකේ `src/` folder structure එකයි `package.json` එකයි මෙතනට paste කරන්නද?
