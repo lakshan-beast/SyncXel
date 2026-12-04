@@ -1028,7 +1028,8 @@ export default function Footer() {
   return (
     <footer
       id="footer"
-      className="relative overflow-hidden border-t border-white/0 bg-[#050507] text-[#FAFAFA] ">
+      className="relative overflow-hidden border-t border-white/0 bg-[#060D20] text-[#DCEBFF] ">
+      {/* className="relative overflow-hidden border-t border-white/0 bg-[#050507] text-[#FAFAFA] "> */}
       {/* Top 1px Specular Emerald Highlight */}
       <div
         aria-hidden="true"
@@ -1133,7 +1134,7 @@ export default function Footer() {
             <Link to="/" className="group inline-flex items-center gap-3">
               <div className="flex h-10 w-10 items-center justify-center overflow-hidden rounded-xl border border-emerald-500/25 bg-[#121215] p-0.5 transition-colors group-hover:border-emerald-400/50">
                 <img
-                  src="/logo-s.webp"
+                  src="/logo-n.webp"
                   alt="Syncxel Studio"
                   className="h-full w-full rounded-[9px] object-cover"
                 />
@@ -1143,7 +1144,7 @@ export default function Footer() {
                 <span className="font-heading text-2xl font-bold tracking-tight text-[#FAFAFA]">
                   Syncxel
                 </span>
-                <span className="font-mono text-[10px] font-medium uppercase tracking-[0.16em] text-emerald-400">
+                <span className="font-mono text-[10px] font-medium uppercase tracking-[0.16em] text-[#FF5C7A]">
                   Studio
                 </span>
               </div>

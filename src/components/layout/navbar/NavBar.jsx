@@ -840,7 +840,7 @@ export default function Navbar() {
             <div className="relative flex h-9 w-9 items-center justify-center overflow-hidden rounded-xl border border-emerald-500/30 bg-[#121216] transition-colors group-hover:border-emerald-400/60 ">
               {!logoError ? (
                 <img
-                  src="/logo-s.webp"
+                  src="/logo-n.webp"
                   alt="Syncxel Studio"
                   onError={() => setLogoError(true)}
                   className="h-full w-full object-cover"
