@@ -7,7 +7,7 @@ import {
   LuScale,
   LuBadgeCheck,
 } from "react-icons/lu";
-import { LEGAL_POLICIES, STUDIO_CONFIG } from "../../../data/siteData";
+import { LEGAL_POLICIES, STUDIO_CONFIG } from "../../data/siteData";
 
 const TABS = [
   { id: "terms", label: "Terms of Service", icon: LuFileText },

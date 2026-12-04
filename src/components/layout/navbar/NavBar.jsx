@@ -117,48 +117,52 @@ const NavBar = () => {
         }`}>
         <div className="max-w-full mx-auto px-5 sm:px-10 lg:px-14 flex items-start justify-between">
           {/* TOP-LEFT: Syncxel Dual-Block Brand Lockup */}
-          <Link
-            to="/"
-            className="group inline-flex items-center gap-3 select-none focus:outline-none"
-            aria-label="Syncxel Studio Home">
-            {/* Interlocking Dual-Block Diamond Mark */}
-            <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#ECEAE7] border border-[#1A1A1A]/10 flex items-center justify-center shadow-xs transition-transform duration-200 group-hover:scale-105">
-              <svg
-                viewBox="0 0 44 30"
-                className="w-6 h-4.5"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg">
-                {/* Left Charcoal Diamond */}
-                <path
-                  d="M15 3L27 15L15 27L3 15L15 3Z"
-                  stroke="#1A1A1A"
-                  strokeWidth="4.2"
-                />
-                {/* Right Tangerine Diamond */}
-                <path
-                  d="M29 3L41 15L29 27L17 15L29 3Z"
-                  stroke="#F98B1D"
-                  strokeWidth="4.2"
-                />
-                {/* Interlock Overlap Cut */}
-                <path d="M21 9L27 15" stroke="#1A1A1A" strokeWidth="4.4" />
-              </svg>
-            </div>
+          <div>
+            <Link
+              to="/"
+              className="group inline-flex items-center gap-3 select-none focus:outline-none"
+              aria-label="Syncxel Studio Home">
+              {/* Interlocking Dual-Block Diamond Mark */}
+              <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#ECEAE7] border border-[#1A1A1A]/10 flex items-center justify-center shadow-xs transition-transform duration-200 group-hover:scale-105">
+                <svg
+                  viewBox="0 0 44 30"
+                  className="w-6 h-4.5"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg">
+                  {/* Left Charcoal Diamond */}
+                  <path
+                    d="M15 3L27 15L15 27L3 15L15 3Z"
+                    stroke="#1A1A1A"
+                    strokeWidth="4.2"
+                  />
+                  {/* Right Tangerine Diamond */}
+                  <path
+                    d="M29 3L41 15L29 27L17 15L29 3Z"
+                    stroke="#F98B1D"
+                    strokeWidth="4.2"
+                  />
+                  {/* Interlock Overlap Cut */}
+                  <path d="M21 9L27 15" stroke="#1A1A1A" strokeWidth="4.4" />
+                </svg>
+              </div>
 
-            <div className="flex items-baseline gap-2">
-              <span className="text-lg sm:text-xl font-bold tracking-tight text-[#1A1A1A]">
-                Syncxel
-              </span>
-              <span className="font-pixel text-[10px] tracking-wider uppercase px-1.5 py-0.5 rounded bg-[#1A1A1A] text-[#E4E2DF]">
-                STUDIO
-              </span>
-            </div>
-          </Link>
+              <div className="flex items-baseline gap-2">
+                <span className="text-lg sm:text-xl font-bold tracking-tight text-[#1A1A1A]">
+                  Syncxel
+                </span>
+                <span className="font-pixel text-[10px] tracking-wider uppercase px-1.5 py-0.5 rounded bg-[#1A1A1A] text-[#E4E2DF]">
+                  STUDIO
+                </span>
+              </div>
+            </Link>
+            
+            <GitHubStarButton className="h-11 shrink-0 self-start sm:self-auto" />
+          </div>
 
           {/* TOP-RIGHT: Reference-Exact Stacked Control Dock + Expandable Quick Pill */}
           <div className="flex items-start gap-2.5">
             {/* Live GitHub Stars Pill */}
-            <GitHubStarButton className="hidden sm:inline-flex h-11 sm:h-12" />
+
             {/* Expandable Desktop Quick-Nav Pill (Triggered by bottom « button) */}
             <AnimatePresence>
               {quickNavOpen && (

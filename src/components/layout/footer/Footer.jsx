@@ -1698,7 +1698,7 @@ import {
 } from "react-icons/lu";
 import { FaWhatsapp, FaTelegram, FaGithub } from "react-icons/fa6";
 import { STUDIO_CONFIG, getWhatsAppLink } from "../../../data/siteData";
-import LegalModal from "./LegalModal";
+import LegalModal from "../../home/LegalModal";
 
 const STUDIO_NAV = [
   { code: "01", label: "Home", path: "/" },
