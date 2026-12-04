@@ -1881,27 +1881,23 @@
 //   );
 // }
 
-
-
-
 import React from "react";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { LuChevronsRight, LuMouse } from "react-icons/lu";
-import hero3dImg from "../../../../public/hero-3d.png";
+import hero3dImg from "/public/hero-3d.png";
 import { getWhatsAppLink } from "../../../data/siteData";
 import GitHubStarButton from "../../common/GitHubStarButton";
 
 const Hero = () => {
   const quoteWhatsAppUrl = getWhatsAppLink(
-    "Hi Syncxel Studio! I visited your website and would like to discuss a project / get a free quote."
+    "Hi Syncxel Studio! I visited your website and would like to discuss a project / get a free quote.",
   );
 
   return (
     <section
       id="hero"
-      className="relative min-h-screen w-full overflow-hidden bg-[#E4E2DF] text-[#1A1A1A] flex flex-col justify-between pt-24 pb-20 md:pt-28 md:pb-16 px-5 sm:px-10 lg:px-14 select-none"
-    >
+      className="relative min-h-screen w-full overflow-hidden bg-[#E4E2DF] text-[#1A1A1A] flex flex-col justify-between pt-24 pb-20 md:pt-28 md:pb-16 px-5 sm:px-10 lg:px-14 select-none">
       {/* Subtle Architectural Corner Pixel Blocks (Background Texture) */}
       <div className="pointer-events-none absolute inset-0 overflow-hidden opacity-45">
         <div className="absolute top-16 left-8 grid grid-cols-3 gap-1">
@@ -1922,15 +1918,13 @@ const Hero = () => {
       {/* LAYER 1: Giant White Pixel-Block Watermark Typography ("Syncxel" & "Studio") */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 z-0 flex flex-col justify-between max-w-[1440px] mx-auto px-4 sm:px-10 py-28 md:py-24"
-      >
+        className="pointer-events-none absolute inset-0 z-0 flex flex-col justify-between max-w-[1440px] mx-auto px-4 sm:px-10 py-28 md:py-24">
         {/* Left-Center "Syncxel" */}
         <motion.div
           initial={{ opacity: 0, x: -24 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.7, ease: "easeOut" }}
-          className="mt-24 sm:mt-28 md:mt-32"
-        >
+          className="mt-24 sm:mt-28 md:mt-32">
           <span className="font-pixel text-[3.5rem] sm:text-[5.5rem] md:text-[7.5rem] lg:text-[9.5rem] leading-none tracking-tight text-white/95 block">
             Syncxel
           </span>
@@ -1941,8 +1935,7 @@ const Hero = () => {
           initial={{ opacity: 0, x: 24 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.7, delay: 0.1, ease: "easeOut" }}
-          className="self-end mb-8 sm:mb-6 md:mb-4"
-        >
+          className="self-end mb-8 sm:mb-6 md:mb-4">
           <span className="font-pixel text-[3.2rem] sm:text-[5rem] md:text-[7rem] lg:text-[8.8rem] leading-none tracking-tight text-white/95 block">
             Studio
           </span>
@@ -1955,8 +1948,7 @@ const Hero = () => {
           initial={{ opacity: 0, scale: 0.94, y: 18 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-          className="relative w-[96vw] sm:w-[82vw] md:w-[72vw] lg:w-[74vw] max-w-[1440px] flex items-center justify-start"
-        >
+          className="relative w-[96vw] sm:w-[82vw] md:w-[72vw] lg:w-[74vw] max-w-[1040px] flex items-center justify-center">
           {/* Floating subtle idle motion */}
           {/* <motion.img
             src={hero3dImg}
@@ -1971,16 +1963,16 @@ const Hero = () => {
           /> */}
 
           <motion.img
-  src={hero3dImg}
-  alt="Syncxel Studio 3D Web Engineering & React UI Components"
-  animate={{ y: [0, -8, 0] }}
-  transition={{
-    duration: 5.5,
-    repeat: Infinity,
-    ease: "easeInOut",
-  }}
-  className="w-[88%] sm:w-[78%] md:w-[72%] max-w-[660px] h-auto object-contain mix-blend-multiply [mask-image:radial-gradient(ellipse_68%_68%_at_50%_50%,black_62%,transparent_98%)]"
-/>
+            src={hero3dImg}
+            alt="Syncxel Studio 3D Web Engineering & React UI Components"
+            animate={{ y: [0, -8, 0] }}
+            transition={{
+              duration: 5.5,
+              repeat: Infinity,
+              ease: "easeInOut",
+            }}
+            className="w-[98%] sm:w-[88%] md:w-[92%] max-w-[1260px] h-auto object-contain mix-blend-multiply [mask-image:radial-gradient(ellipse_68%_68%_at_50%_50%,black_62%,transparent_98%)]"
+          />
         </motion.div>
       </div>
 
@@ -1993,8 +1985,7 @@ const Hero = () => {
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            className="space-y-1 sm:space-y-1.5"
-          >
+            className="space-y-1 sm:space-y-1.5">
             <div className="flex items-center gap-4 sm:gap-7">
               <span className="font-mono text-xs sm:text-sm tracking-[0.2em] text-[#1A1A1A]/75 shrink-0">
                 ( 1 / 5 )
@@ -2022,13 +2013,11 @@ const Hero = () => {
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.15 }}
-            className="hidden sm:flex flex-col items-center md:items-end self-end md:self-start md:mr-12 lg:mr-24"
-          >
+            className="hidden sm:flex flex-col items-center md:items-end self-end md:self-start md:mr-12 lg:mr-24">
             {/* Architectural 5-Block Pixel Cross */}
             <div
               aria-hidden="true"
-              className="grid grid-cols-3 gap-0.5 mb-2 self-center"
-            >
+              className="grid grid-cols-3 gap-0.5 mb-2 self-center">
               <span className="w-2.5 h-2.5 bg-transparent" />
               <span className="w-2.5 h-2.5 bg-[#C5C2BC]" />
               <span className="w-2.5 h-2.5 bg-transparent" />
@@ -2056,8 +2045,7 @@ const Hero = () => {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.7, delay: 0.25 }}
-          className="hidden md:block self-end max-w-[230px] mr-4 lg:mr-10 my-auto"
-        >
+          className="hidden md:block self-end max-w-[230px] mr-4 lg:mr-10 my-auto">
           <p className="text-xs lg:text-[13px] leading-relaxed text-[#1A1A1A]/80 font-medium">
             From idea to scalable product — we build with precision.
           </p>
@@ -2068,12 +2056,11 @@ const Hero = () => {
           initial={{ opacity: 0, y: 18 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="max-w-md space-y-4 pt-44 sm:pt-52 md:pt-0"
-        >
+          className="max-w-md space-y-4 pt-44 sm:pt-52 md:pt-0">
           <GitHubStarButton className="h-11 shrink-0 self-start sm:self-auto" />
           <p className="text-xs sm:text-sm leading-relaxed text-[#1A1A1A]/80 max-w-[340px]">
-            We design high-converting websites for brands &amp; craft
-            copy-paste React UI systems for developers.
+            We design high-converting websites for brands &amp; craft copy-paste
+            React UI systems for developers.
           </p>
 
           <div className="flex flex-wrap items-center gap-3">
@@ -2082,8 +2069,7 @@ const Hero = () => {
               href={quoteWhatsAppUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex items-center gap-3.5 bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-pixel text-[11px] sm:text-xs tracking-wider uppercase rounded-lg pl-4 pr-1.5 py-1.5 transition-all duration-200 shadow-sm cursor-pointer"
-            >
+              className="group inline-flex items-center gap-3.5 bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-pixel text-[11px] sm:text-xs tracking-wider uppercase rounded-lg pl-4 pr-1.5 py-1.5 transition-all duration-200 shadow-sm cursor-pointer">
               <span>GET A QUOTE</span>
               <span className="w-7 h-7 rounded-[6px] bg-white flex items-center justify-center text-[#1A1A1A] transition-transform duration-200 group-hover:translate-x-0.5">
                 <LuChevronsRight className="w-4 h-4" />
@@ -2093,8 +2079,7 @@ const Hero = () => {
             {/* Secondary Stone Button */}
             <Link
               to="/components"
-              className="inline-flex items-center justify-center bg-[#CBC8C2] hover:bg-[#BEB9B2] text-[#1A1A1A] font-pixel text-[11px] sm:text-xs tracking-wider uppercase rounded-lg px-5 py-3 transition-colors duration-200"
-            >
+              className="inline-flex items-center justify-center bg-[#CBC8C2] hover:bg-[#BEB9B2] text-[#1A1A1A] font-pixel text-[11px] sm:text-xs tracking-wider uppercase rounded-lg px-5 py-3 transition-colors duration-200">
               EXPLORE DEVHUB
             </Link>
           </div>
