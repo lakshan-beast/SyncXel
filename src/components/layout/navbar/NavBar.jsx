@@ -9,7 +9,7 @@ import {
   LuLayoutGrid,
   LuBriefcase,
   LuLayers,
-//   LuCode,
+  //   LuCode,
   LuPackage,
   LuLayoutTemplate,
   LuBookOpen,
@@ -19,6 +19,8 @@ import {
 import { LuCode } from "react-icons/lu";
 import { FaWhatsapp, FaTelegram } from "react-icons/fa6";
 import { STUDIO_CONFIG, getWhatsAppLink } from "../../../data/siteData";
+
+import GitHubStarButton from "../../common/GitHubStarButton";
 
 const STUDIO_LINKS = [
   { label: "Home", path: "/", icon: LuLayoutGrid },
@@ -155,6 +157,8 @@ const NavBar = () => {
 
           {/* TOP-RIGHT: Reference-Exact Stacked Control Dock + Expandable Quick Pill */}
           <div className="flex items-start gap-2.5">
+            {/* Live GitHub Stars Pill */}
+            <GitHubStarButton className="hidden sm:inline-flex h-11 sm:h-12" />
             {/* Expandable Desktop Quick-Nav Pill (Triggered by bottom « button) */}
             <AnimatePresence>
               {quickNavOpen && (
