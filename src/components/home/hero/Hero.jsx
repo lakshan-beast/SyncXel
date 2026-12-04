@@ -1888,7 +1888,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { LuChevronsRight, LuMouse } from "react-icons/lu";
-import hero3dImg from "../../../../public/bg.webp";
+import hero3dImg from "../../../../public/hero-3d.png";
 import { getWhatsAppLink } from "../../../data/siteData";
 import GitHubStarButton from "../../common/GitHubStarButton";
 
@@ -1955,10 +1955,10 @@ const Hero = () => {
           initial={{ opacity: 0, scale: 0.94, y: 18 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-          className="relative w-[120vw] sm:w-[82vw] md:w-[72vw] lg:w-[74vw] max-w-[1440px] flex items-center justify-start"
+          className="relative w-[96vw] sm:w-[82vw] md:w-[72vw] lg:w-[74vw] max-w-[1440px] flex items-center justify-start"
         >
           {/* Floating subtle idle motion */}
-          <motion.img
+          {/* <motion.img
             src={hero3dImg}
             alt="Syncxel Studio 3D Web Engineering & React UI Components"
             animate={{ y: [0, -18, 0] }}
@@ -1968,7 +1968,19 @@ const Hero = () => {
               ease: "easeInOut",
             }}
             className="w-full h-auto object-contain mix-blend-multiply -translate-x-[20%] md:-translate-x-[10%] [mask-image:radial-gradient(ellipse_56%_60%_at_60%_50%,black_58%,transparent_98%)]"
-          />
+          /> */}
+
+          <motion.img
+  src={hero3dImg}
+  alt="Syncxel Studio 3D Web Engineering & React UI Components"
+  animate={{ y: [0, -8, 0] }}
+  transition={{
+    duration: 5.5,
+    repeat: Infinity,
+    ease: "easeInOut",
+  }}
+  className="w-[88%] sm:w-[78%] md:w-[72%] max-w-[660px] h-auto object-contain mix-blend-multiply [mask-image:radial-gradient(ellipse_68%_68%_at_50%_50%,black_62%,transparent_98%)]"
+/>
         </motion.div>
       </div>
 

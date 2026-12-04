@@ -43,13 +43,12 @@ import React from "react";
 import SEO from "../components/common/SEO";
 
 import HeroSection from "../components/home/hero/Hero";
+import TechStack from "../components/home/hero/TechStack";
 import DeveloperHub from "../components/home/developerhub/DeveloperHub";
 import AgencyHub from "../components/home/agencyhub/AgencyHub";
 import WhySyncxel from "../components/home/why/WhySyncxel";
 
 import Footer from "../components/layout/footer/Footer";
-
-import TechStack from "../components/home/hero/TechStack";
 
 export default function HomePage() {
   return (
@@ -60,11 +59,11 @@ export default function HomePage() {
         path="/"
       />
 
-      <main className="min-h-screen overflow-hidden bg-[#050507] text-[#FAFAFA]">
+      <main className="min-h-screen overflow-hidden">
         <HeroSection />
         <TechStack />
-        <DeveloperHub />
         <AgencyHub />
+        <DeveloperHub />
         <WhySyncxel />
         <Footer />
       </main>
