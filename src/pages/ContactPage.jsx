@@ -1,7 +1,10 @@
 import React from "react";
 import SEO from "../components/common/SEO";
-import ContactSection from "../components/home/contact/ContactSection";
-import TeamSection from "../components/home/team/TeamSection";
+
+import ContactHeader from "../components/pages/contact/ContactHeader";
+import DirectChannels from "../components/pages/contact/DirectChannels";
+import ProjectBriefForm from "../components/pages/contact/ProjectBriefForm";
+import FounderSection from "../components/pages/contact/FounderSection";
 
 export default function ContactPage() {
   return (
@@ -12,9 +15,23 @@ export default function ContactPage() {
         path="/contact"
       />
 
-      <main className="min-h-screen overflow-hidden bg-[#050507] text-[#FAFAFA]">
-        <ContactSection />
-        <TeamSection />
+      <main className="min-h-screen w-full bg-[#E4E2DF] text-[#1A1A1A]">
+        <ContactHeader />
+
+        {/* Main Split Grid: Smart Brief Form (Left) + 1-Tap Zero-Typing Channels (Right) */}
+        <section className="max-w-[1440px] mx-auto py-14 sm:py-20 px-5 sm:px-10 lg:px-14">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <div className="lg:col-span-7">
+              <ProjectBriefForm />
+            </div>
+            <div className="lg:col-span-5">
+              <DirectChannels />
+            </div>
+          </div>
+        </section>
+
+        {/* Founder Profile + LinkedIn Recommendations + Commented Future Team */}
+        <FounderSection />
       </main>
     </>
   );

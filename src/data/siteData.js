@@ -17,7 +17,6 @@ export const getTelegramLink = (message) => {
   return `https://wa.me/${STUDIO_CONFIG.telegramNumber}?text=${encodeURIComponent(message)}`;
 };
 
-
 // Client Engagement Options (Prices නැතුව — Client Idea First + Live Demos + Visual Concepts)
 export const ENGAGEMENT_OPTIONS = [
   {
@@ -133,3 +132,27 @@ export const LEGAL_POLICIES = {
     },
   ],
 };
+
+// STUDIO_CONFIG ඇතුළට මේ line එක එකතු කරන්න:
+// linkedinUrl: "https://www.linkedin.com/in/your-linkedin-handle",
+
+export const LINKEDIN_RECOMMENDATIONS = [
+  {
+    id: "rec-01",
+    name: "Japanese Language Instructor",
+    role: "Commissioned Client • JFT-Basic Practice Platform",
+    date: "November 2026",
+    quote:
+      "Lakshan delivered a fast, well-structured exam practice platform on time. Communication was clear throughout the sprint, and our students found the interface effortless to use.",
+    verifiedOnLinkedIn: true,
+  },
+  {
+    id: "rec-02",
+    name: "Hospitality & Mixology Professional",
+    role: "Commissioned Client • Personal Portfolio Website",
+    date: "October 2026",
+    quote:
+      "Clean design, smooth animations, and great attention to detail. He understood my brand direction quickly and handled everything from layout to live deployment.",
+    verifiedOnLinkedIn: true,
+  },
+];
