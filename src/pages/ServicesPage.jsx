@@ -37,9 +37,9 @@ import React from "react";
 import SEO from "../components/common/SEO";
 
 import ServicesHeader from "../components/pages/services/ServicesHeader";
-import OurExpertise from "../components/pages/services/OurExpertise";
-import ServicesProcess from "../components/pages/services/ServicesProcess";
-import EngagementModels from "../components/pages/services/EngagementModels";
+import EngagementOptions from "../components/pages/services/EngagementOptions";
+import TargetNiches from "../components/pages/services/TargetNiches";
+import SprintTimeline from "../components/pages/services/SprintTimeline";
 import ServicesFAQ from "../components/pages/services/ServicesFAQ";
 
 export default function ServicesPage() {
@@ -51,11 +51,11 @@ export default function ServicesPage() {
         path="/services"
       />
 
-      <main className="min-h-screen overflow-hidden bg-[#050507] text-[#FAFAFA]">
+      <main className="min-h-screen w-full bg-[#E4E2DF] text-[#1A1A1A]">
         <ServicesHeader />
-        <OurExpertise />
-        <ServicesProcess />
-        <EngagementModels />
+        <EngagementOptions />
+        <TargetNiches />
+        <SprintTimeline />
         <ServicesFAQ />
       </main>
     </>
