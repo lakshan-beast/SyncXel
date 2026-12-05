@@ -147,16 +147,112 @@
 //   );
 // }
 
+// import React, { Suspense, lazy, useEffect } from "react";
+// import {
+//   BrowserRouter as Router,
+//   Routes,
+//   Route,
+//   useLocation,
+// } from "react-router-dom";
+
+// import Navbar from "./components/layout/navbar/NavBar";
+// import ScrollToTop from "./components/common/ScrollTop";
+
+// // Lazy-loaded pages
+// const Home = lazy(() => import("./pages/HomePage"));
+// const AllComponents = lazy(() => import("./pages/ComponentsPage"));
+// const Contact = lazy(() => import("./pages/ContactPage"));
+// const AllDocumentation = lazy(() => import("./pages/DocsPage"));
+// const AllTemplates = lazy(() => import("./pages/AllTemplatesPage"));
+// const AllUI = lazy(() => import("./pages/AllUIPage"));
+// const Legal = lazy(() => import("./pages/LegalPage"));
+// const Services = lazy(() => import("./pages/ServicesPage"));
+
+// const ProjectsPage = lazy(() => import("./pages/ProjectsPage"));
+// const CaseStudyPage = lazy(
+//   () => import("./components/pages/projects/CaseStudyDrawer"),
+// );
+
+// import GeometricSquareLoader from "./components/common/GeometricSquareLoader";
+
+// function AppLayout() {
+//   const location = useLocation();
+
+//   // Handle URL hash scrolling
+//   useEffect(() => {
+//     if (!location.hash) return;
+
+//     const sectionId = location.hash.substring(1);
+
+//     const frame = requestAnimationFrame(() => {
+//       document.getElementById(sectionId)?.scrollIntoView({
+//         behavior: "smooth",
+//         block: "start",
+//       });
+//     });
+
+//     return () => cancelAnimationFrame(frame);
+//   }, [location.pathname, location.hash]);
+
+//   return (
+//     <div className="relative z-10 flex min-h-screen flex-col">
+//       <Navbar />
+
+//       <main className="grow pt-0">
+//         <Suspense
+//           fallback={
+//             <div className="flex min-h-dvh flex-col items-center justify-center gap-4 bg-white dark:bg-slate-950">
+//               <GeometricSquareLoader />
+//             </div>
+//           }>
+//           <Routes>
+//             <Route path="/" element={<Home />} />
+//             <Route path="/components" element={<AllComponents />} />
+//             <Route path="/docs" element={<AllDocumentation />} />
+//             <Route path="/templates" element={<AllTemplates />} />
+//             <Route path="/ui-packs" element={<AllUI />} />
+//             <Route path="/legal" element={<Legal />} />
+//             <Route path="/services" element={<Services />} />
+//             <Route path="/contact" element={<Contact />} />
+
+//             <Route path="/projects" element={<ProjectsPage />} />
+//             <Route path="/projects/:projectId" element={<CaseStudyPage />} />
+//           </Routes>
+//         </Suspense>
+//       </main>
+
+//       <ScrollToTop />
+//     </div>
+//   );
+// }
+
+// export default function App() {
+//   return (
+//     <Router>
+//       <AppLayout />
+//     </Router>
+//   );
+// }
+
+
+
+
+
+
 import React, { Suspense, lazy, useEffect } from "react";
 import {
   BrowserRouter as Router,
   Routes,
   Route,
+  Navigate,
   useLocation,
 } from "react-router-dom";
 
 import Navbar from "./components/layout/navbar/NavBar";
+// import Footer from "./components/layout/footer/Footer";
 import ScrollToTop from "./components/common/ScrollTop";
+import PageSkeletonLoader from "./components/common/PageSkeletonLoader";
+import ConnectionLostGuard from "./components/common/ConnectionLostGuard";
 
 // Lazy-loaded pages
 const Home = lazy(() => import("./pages/HomePage"));
@@ -167,13 +263,8 @@ const AllTemplates = lazy(() => import("./pages/AllTemplatesPage"));
 const AllUI = lazy(() => import("./pages/AllUIPage"));
 const Legal = lazy(() => import("./pages/LegalPage"));
 const Services = lazy(() => import("./pages/ServicesPage"));
-
 const ProjectsPage = lazy(() => import("./pages/ProjectsPage"));
-const CaseStudyPage = lazy(
-  () => import("./components/pages/projects/CaseStudyDrawer"),
-);
-
-import GeometricSquareLoader from "./components/common/GeometricSquareLoader";
+const NotFoundPage = lazy(() => import("./pages/NotFoundPage"));
 
 function AppLayout() {
   const location = useLocation();
@@ -195,16 +286,16 @@ function AppLayout() {
   }, [location.pathname, location.hash]);
 
   return (
-    <div className="relative z-10 flex min-h-screen flex-col">
+    <div className="relative z-10 flex min-h-screen flex-col bg-[#E4E2DF] text-[#1A1A1A]">
+      {/* Real-time Offline / Connection Lost Monitor */}
+      <ConnectionLostGuard />
+
+      {/* Top Architectural Navigation */}
       <Navbar />
 
+      {/* Main Route Viewport with Facebook-Style Skeleton Fallback */}
       <main className="grow pt-0">
-        <Suspense
-          fallback={
-            <div className="flex min-h-dvh flex-col items-center justify-center gap-4 bg-white dark:bg-slate-950">
-              <GeometricSquareLoader />
-            </div>
-          }>
+        <Suspense fallback={<PageSkeletonLoader />}>
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/components" element={<AllComponents />} />
@@ -214,12 +305,20 @@ function AppLayout() {
             <Route path="/legal" element={<Legal />} />
             <Route path="/services" element={<Services />} />
             <Route path="/contact" element={<Contact />} />
-
             <Route path="/projects" element={<ProjectsPage />} />
-            <Route path="/projects/:projectId" element={<CaseStudyPage />} />
+            <Route
+              path="/projects/:projectId"
+              element={<Navigate to="/projects" replace />}
+            />
+
+            {/* 404 Catch-All Route */}
+            <Route path="*" element={<NotFoundPage />} />
           </Routes>
         </Suspense>
       </main>
+
+      {/* Architectural Studio Footer */}
+      {/* <Footer /> */}
 
       <ScrollToTop />
     </div>
@@ -233,6 +332,22 @@ export default function App() {
     </Router>
   );
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 // import { useState } from "react";
 // import { motion, AnimatePresence } from "framer-motion";
