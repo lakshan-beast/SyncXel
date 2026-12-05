@@ -328,14 +328,14 @@ export default function AgencyHub() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.15 }}
                 transition={{ duration: 0.45, delay: idx * 0.08 }}
-                className={`rounded-2xl border p-6 sm:p-8 flex flex-col justify-between transition-all duration-200 ${
+                className={`rounded-3xl border p-8 flex flex-col justify-between transition-all duration-200 ${
                   isPrimary
                     ? "bg-[#1A1A1A] text-white border-[#1A1A1A] shadow-lg"
-                    : "bg-[#F3F1ED] text-[#1A1A1A] border-[#1A1A1A]/12 hover:border-[#F98B1D] shadow-[0_2px_10px_rgba(26,26,26,0.03)]"
+                    : "bg-[#F3F1ED] text-[#1A1A1A] border-[#1A1A1A]/12 hover:border-[#F98B1D]/50 shadow-[0_2px_10px_rgba(26,26,26,0.03)]"
                 }`}>
                 <div>
                   {/* Top Step & Badge Row */}
-                  <div className="flex items-center justify-between gap-2 mb-6">
+                  <div className="flex items-center justify-between gap-2 mb-8">
                     <span
                       className={`font-pixel text-[10px] tracking-wider uppercase ${
                         isPrimary ? "text-[#F98B1D]" : "text-[#1A1A1A]/65"
@@ -401,16 +401,16 @@ export default function AgencyHub() {
                       href={actionHref}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="group w-full inline-flex items-center justify-between rounded-xl bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-pixel text-[11px] uppercase tracking-wider pl-4 pr-1.5 py-1.5 transition-colors">
+                      className="group w-full inline-flex items-center justify-between rounded-3xl bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-pixel text-[11px] uppercase tracking-wider pl-6 pr-1.5 py-1.5 transition-colors duration-150">
                       <span>{option.ctaText}</span>
-                      <span className="w-8 h-8 rounded-lg bg-white flex items-center justify-center text-[#1A1A1A] transition-transform group-hover:translate-x-0.5">
+                      <span className="w-8 h-8 rounded-3xl bg-white flex items-center justify-center text-[#1A1A1A] transition-transform group-hover:translate-x-0.5">
                         <LuChevronsRight className="w-4 h-4" />
                       </span>
                     </a>
                   ) : (
                     <Link
                       to={actionHref}
-                      className="group w-full inline-flex items-center justify-between rounded-xl border border-[#1A1A1A]/15 bg-[#E4E2DF] hover:bg-[#1A1A1A] hover:text-white text-[#1A1A1A] font-pixel text-[11px] uppercase tracking-wider px-4 py-3 transition-colors">
+                      className="group w-full inline-flex items-center justify-between rounded-3xl border border-[#1A1A1A]/15 bg-[#E4E2DF] hover:bg-[#1A1A1A] hover:text-white text-[#1A1A1A] text-[11px] uppercase tracking-wider px-6 py-3 transition-colors duration-150">
                       <span>{option.ctaText}</span>
                       <LuArrowUpRight className="w-4 h-4 text-[#F98B1D] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                     </Link>

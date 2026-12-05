@@ -1918,7 +1918,7 @@ const Hero = () => {
       {/* LAYER 1: Giant White Pixel-Block Watermark Typography ("Syncxel" & "Studio") */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 z-0 flex flex-col justify-between max-w-[1440px] mx-auto px-4 sm:px-10 py-28 md:py-24">
+        className="pointer-events-none absolute inset-0 z-0 flex flex-col justify-between max-w-[1540px] mx-auto px-4 sm:px-10 pt-24 pb-60 md:py-34">
         {/* Left-Center "Syncxel" */}
         <motion.div
           initial={{ opacity: 0, x: -24 }}
@@ -1948,7 +1948,7 @@ const Hero = () => {
           initial={{ opacity: 0, scale: 0.94, y: 18 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
           transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
-          className="relative w-[96vw] sm:w-[82vw] md:w-[72vw] lg:w-[74vw] max-w-[1040px] flex items-center justify-center">
+          className="relative w-[120vw] sm:w-[82vw] md:w-[72vw] lg:w-[74vw] max-w-[1040px] flex items-center justify-center">
           {/* Floating subtle idle motion */}
           {/* <motion.img
             src={hero3dImg}
@@ -1965,7 +1965,7 @@ const Hero = () => {
           <motion.img
             src={hero3dImg}
             alt="Syncxel Studio 3D Web Engineering & React UI Components"
-            animate={{ y: [0, -18, 0] }}
+            animate={{ y: [0, -28, 0] }}
             transition={{
               duration: 5.5,
               repeat: Infinity,
@@ -2069,9 +2069,9 @@ const Hero = () => {
               href={quoteWhatsAppUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex items-center gap-3.5 bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-pixel text-[11px] sm:text-xs tracking-wider uppercase rounded-lg pl-4 pr-1.5 py-1.5 transition-all duration-200 shadow-sm cursor-pointer">
+              className="group inline-flex items-center gap-5 bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-pixe text-[11px] sm:text-xs tracking-wider uppercase rounded-3xl pl-4 pr-1.5 py-2 transition-all duration-200 shadow-sm cursor-pointer">
               <span>GET A QUOTE</span>
-              <span className="w-7 h-7 rounded-[6px] bg-white flex items-center justify-center text-[#1A1A1A] transition-transform duration-200 group-hover:translate-x-0.5">
+              <span className="w-7 h-7 rounded-3xl bg-white flex items-center justify-center text-[#1A1A1A] transition-transform duration-200 group-hover:translate-x-0.5">
                 <LuChevronsRight className="w-4 h-4" />
               </span>
             </a>
@@ -2079,7 +2079,7 @@ const Hero = () => {
             {/* Secondary Stone Button */}
             <Link
               to="/components"
-              className="inline-flex items-center justify-center bg-[#CBC8C2] hover:bg-[#BEB9B2] text-[#1A1A1A] font-pixel text-[11px] sm:text-xs tracking-wider uppercase rounded-lg px-5 py-3 transition-colors duration-200">
+              className="inline-flex items-center justify-center bg-[#CBC8C2] hover:bg-[#BEB9B2] text-[#1A1A1A] font-pixel text-[11px] sm:text-xs tracking-wider uppercase rounded-3xl px-6 py-3 transition-colors duration-200">
               EXPLORE DEVHUB
             </Link>
           </div>
@@ -2100,7 +2100,7 @@ const Hero = () => {
           />
 
           <LuMouse className="w-3.5 h-3.5 text-[#1A1A1A]/75 animate-bounce" />
-          <span className="font-pixel text-[9px] sm:text-[10px] leading-[1.25] tracking-wider text-center text-[#1A1A1A]/80">
+          <span className="text-[9px] sm:text-[10px] leading-[1.25] tracking-wider text-center text-[#1A1A1A]/80">
             Scroll to
             <br />
             explore more

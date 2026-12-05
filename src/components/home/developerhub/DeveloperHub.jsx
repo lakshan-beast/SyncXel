@@ -468,7 +468,7 @@ export default function DeveloperHub() {
                 transition={{ duration: 0.4, delay: idx * 0.06 }}>
                 <Link
                   to={mod.path}
-                  className="group h-full rounded-2xl border border-[#1A1A1A]/12 bg-[#F3F1ED] hover:bg-white hover:border-[#F98B1D] p-6 sm:p-8 flex flex-col justify-between transition-all duration-200 shadow-[0_2px_10px_rgba(26,26,26,0.03)]">
+                  className="group h-full rounded-2xl border border-[#1A1A1A]/12 bg-[#F3F1ED] hover:bg-white hover:border-[#F98B1D]/50 p-8 flex flex-col justify-between transition-all duration-200 shadow-[0_2px_10px_rgba(26,26,26,0.03)]">
                   <div>
                     <div className="flex items-center justify-between gap-3 mb-5">
                       <div className="flex items-center gap-3">
@@ -481,7 +481,7 @@ export default function DeveloperHub() {
                       </div>
 
                       <span
-                        className={`rounded-lg px-2.5 py-1 font-pixel text-[9px] uppercase tracking-wider ${
+                        className={`rounded-lg px-3.5 py-1 font-pixel text-[9px] uppercase tracking-wider ${
                           mod.badge === "COMING SOON"
                             ? "bg-[#E4E2DF] text-[#1A1A1A]/70"
                             : "bg-[#F98B1D]/20 text-[#1A1A1A]"
@@ -494,7 +494,7 @@ export default function DeveloperHub() {
                       {mod.title}
                     </h3>
 
-                    <p className="mt-2.5 text-xs sm:text-sm leading-relaxed text-[#1A1A1A]/75">
+                    <p className="mt-2.5 px-3 text-xs sm:text-sm leading-relaxed text-[#1A1A1A]/75">
                       {mod.description}
                     </p>
                   </div>

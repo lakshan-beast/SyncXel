@@ -115,7 +115,7 @@ const NavBar = () => {
             ? "py-3.5 bg-[#E4E2DF]/85 backdrop-blur-md border-b border-[#1A1A1A]/8"
             : "py-6 sm:py-7 bg-transparent"
         }`}>
-        <div className="max-w-7xl mx-auto px-5 sm:px-10 lg:px-14 flex items-start justify-between">
+        <div className="max-w-full mx-auto px-5 sm:px-10 lg:px-14 flex items-start justify-between">
           {/* TOP-LEFT: Syncxel Dual-Block Brand Lockup */}
           <div className="flex gap-3 ">
             <div className="flex gap-3">
@@ -148,7 +148,7 @@ const NavBar = () => {
                 </div>
 
                 <div className="flex items-baseline gap-2">
-                  <span className="text-lg sm:text-xl font-bold tracking-tight text-[#1A1A1A]">
+                  <span className="text-lg sm:text-xl font-bold tracking-tight text-[#1A1A1A] uppercase">
                     Syncxel
                   </span>
                   <span className="font-pixel text-[10px] tracking-wider uppercase px-1.5 py-0.5 rounded bg-[#1A1A1A] text-[#E4E2DF]">
@@ -361,7 +361,7 @@ const NavBar = () => {
               </div>
 
               {/* Drawer Footer: Direct WhatsApp & Telegram Channels */}
-              <div className="p-6 sm:p-7 bg-[#DCD9D3] border-t border-[#1A1A1A]/10 space-y-3">
+              <div className="p-6 sm:p-7 bg-[#DCD9D3] border-t border-[#1A1A1A]/10 space-y-3 rounded-t-2xl">
                 <p className="text-xs text-[#1A1A1A]/75 font-medium">
                   Start a project or request a custom storefront demo:
                 </p>

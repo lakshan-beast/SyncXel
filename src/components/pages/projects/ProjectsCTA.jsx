@@ -139,28 +139,28 @@ export default function ProjectsCTA() {
               Have a completely different layout or brand idea in mind?
             </h2>
 
-            <p className="text-xs sm:text-sm leading-relaxed text-[#E4E2DF]/75">
+            <p className="text-xs sm:text-sm leading-relaxed text-[#E4E2DF]/75 px-2">
               Demos and concepts are just starting points. Share your brand
               colors, reference links, or product catalog—and we will engineer a
               bespoke website tailored strictly to your business.
             </p>
           </div>
 
-          <div className="flex flex-wrap items-center gap-3 shrink-0">
+          <div className="flex flex-wrap items-center gap-3 shrink-0 max-w-full">
             <a
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex items-center gap-3.5 rounded-xl bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-pixel text-[11px] uppercase tracking-wider pl-4 pr-1.5 py-1.5 transition-colors">
+              className="group inline-flex items-center gap-4.5 rounded-xl bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-pixel text-[11px] uppercase tracking-wider pl-4 pr-1.5 py-1.5 transition-colors">
               <span>PITCH YOUR IDEA</span>
-              <span className="w-8 h-8 rounded-lg bg-white flex items-center justify-center text-[#1A1A1A] transition-transform group-hover:translate-x-0.5">
+              <span className="w-8 h-8 rounded-r-lg rounded-l-sm bg-white flex items-center justify-center text-[#1A1A1A] transition-transform group-hover:translate-x-0.5">
                 <LuChevronsRight className="w-4 h-4" />
               </span>
             </a>
 
             <Link
               to="/services"
-              className="inline-flex items-center justify-center rounded-xl border border-white/15 bg-white/[0.07] hover:bg-white/[0.14] px-5 py-3.5 font-pixel text-[11px] uppercase tracking-wider text-white transition-colors">
+              className="inline-flex items-center justify-center rounded-xl border border-white/15 bg-white/[0.07] hover:bg-white/[0.14] px-6 py-3.5 font-pixel text-[11px] uppercase tracking-wider text-white transition-colors">
               VIEW 10-DAY SPRINT
             </Link>
           </div>

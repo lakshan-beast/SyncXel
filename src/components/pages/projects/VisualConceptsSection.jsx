@@ -107,14 +107,14 @@ export default function VisualConceptsSection() {
                 <button
                   type="button"
                   onClick={() => setSelectedConcept(concept)}
-                  className="relative w-full aspect-[16/10] overflow-hidden border-b border-[#1A1A1A]/10 block text-left cursor-pointer">
+                  className="relative w-full aspect-square overflow-hidden border-b border-[#1A1A1A]/10 block text-left cursor-pointer">
                   <ConceptPreviewFrame
                     concept={concept}
                     failedImg={Boolean(failedImages[concept.id])}
                     onImgError={() => markImgFailed(concept.id)}
                   />
 
-                  <span className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 rounded-lg bg-[#1A1A1A]/90 text-white px-3 py-1.5 font-pixel text-[9px] uppercase tracking-wider opacity-95 group-hover:bg-[#F98B1D] group-hover:text-[#1A1A1A] transition-colors">
+                  <span className="absolute bottom-3 right-3 inline-flex items-center gap-2.5 rounded-3xl text-[#1A1A1A]/90 bg-white px-4 py-1.5 text-[9px] uppercase tracking-wider opacity-95 group-hover:bg-[#F98B1D] group-hover:text-[#1A1A1A] transition-colors">
                     <LuEye className="w-3.5 h-3.5" />
                     <span>PREVIEW</span>
                   </span>
@@ -122,7 +122,7 @@ export default function VisualConceptsSection() {
 
                 {/* Card Copy */}
                 <div className="p-6">
-                  <div className="flex items-center justify-between gap-2 mb-2">
+                  <div className="flex items-center justify-between gap-2 mb-4">
                     <span className="font-mono text-[10px] font-bold text-[#F98B1D]">
                       {concept.code}
                     </span>
@@ -195,7 +195,7 @@ export default function VisualConceptsSection() {
                 </button>
               </div>
 
-              <div className="aspect-[16/9] w-full bg-[#1A1A1A]">
+              <div className="aspect-square w-full bg-[#1A1A1A]">
                 <ConceptPreviewFrame
                   concept={selectedConcept}
                   failedImg={Boolean(failedImages[selectedConcept.id])}
@@ -213,7 +213,7 @@ export default function VisualConceptsSection() {
                     selectedConcept.title,
                   )}`}
                   onClick={() => setSelectedConcept(null)}
-                  className="group shrink-0 inline-flex items-center gap-3 rounded-xl bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-pixel text-[10px] uppercase tracking-wider pl-4 pr-1.5 py-1.5 transition-colors">
+                  className="group shrink-0 inline-flex items-center justify-between gap-3 rounded-xl bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-pixel text-[10px] uppercase tracking-wider pl-4 pr-1.5 py-1.5 transition-colors">
                   <span>BUILD THIS STYLE</span>
                   <span className="w-7 h-7 rounded-lg bg-white flex items-center justify-center text-[#1A1A1A]">
                     <LuChevronsRight className="w-4 h-4" />
