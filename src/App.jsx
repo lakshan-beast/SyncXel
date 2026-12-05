@@ -170,7 +170,7 @@ const Services = lazy(() => import("./pages/ServicesPage"));
 
 const ProjectsPage = lazy(() => import("./pages/ProjectsPage"));
 const CaseStudyPage = lazy(
-  () => import("./components/pages/projects/CaseStudyPage"),
+  () => import("./components/pages/projects/CaseStudyDrawer"),
 );
 
 import GeometricSquareLoader from "./components/common/GeometricSquareLoader";

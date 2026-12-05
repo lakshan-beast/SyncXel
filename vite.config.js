@@ -34,7 +34,7 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import { visualizer } from "rollup-plugin-visualizer";
-import { projects } from "./src/data/projectsData.js";
+import { PROJECTS_DATA } from "./src/data/projectsData.js";
 
 const SITE_URL = "https://syncxel.vercel.app";
 
@@ -54,7 +54,7 @@ function sitemapPlugin() {
     name: "syncxel-sitemap",
 
     generateBundle() {
-      const projectRoutes = projects
+      const projectRoutes = PROJECTS_DATA
         .filter((project) => project.status === "public" && project.caseStudy)
         .map((project) => `/projects/${project.id}`);
 

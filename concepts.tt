@@ -1,0 +1,68 @@
+Home page එකේ foundation එක සුපිරියටම වැටිලා තියෙන නිසා, ඉතිරි pages ටිකත් ඒ **Warm Stone (`#E4E2DF`) + Ivory Card (`#F3F1ED`) + Charcoal (`#1A1A1A`) + Tangerine (`#F98B1D`)** architectural system එකෙන්ම හදමු.
+
+අවුරුදු 1–2ක් කිසිම අවුලක් නැතුව run වෙන්න නම්, හැම page එකකටම එකම layout rhythm එකක් — **Stepped Architectural Header → Tactile Bento Cards → Clear Action Trigger** — පාවිච්චි කරන ගමන්, Business clients ලටයි Developers ලටයි වෙන වෙනම features ටික පිළිවෙළට හදන්න ඕනේ.
+
+---
+
+### 1. Business Studio Pages (Clients ලා Convert කරගන්න Pages 3)
+
+#### A. Services Page (`/services`) — *"How We Work"*
+
+Prices කෙලින්ම දාන්නේ නැතුව, client ට විශ්වාසය ඇති වෙලා ඔයාට message එකක් දාන්න හිතෙන විදිහට මේ sections 4 දාමු:
+
+* **3 Engagement Options (Expanded):** Home page එකේ තිබුණු **Option 01 (Custom Build From Your Vision)**, **Option 02 (Customize a Launch-Ready Demo)**, සහ **Option 03 (Pick From Visual Concept Gallery)** විස්තරාත්මකව.
+* **3 Core Target Niches:**
+1. *Fashion & Clothing Boutiques* (Color swatches, size matrices, product code search, WhatsApp order summary).
+2. *Specialty Retail & D2C Brands* (Perfumes, cosmetics, lifestyle products — clean product showcases & cart flow).
+3. *Personal Brands & Service Professionals* (Photographers, tutors, salons — portfolio + direct booking/inquiry flow).
+
+
+* **Interactive 10-Day Solo Sprint Timeline:** Day 1 (*Discovery & 50% Advance*) ඉඳන් Day 7 (*Staging Preview Link*) හරහා Day 10 (*Final Balance, Custom Domain & 3-Min Admin Tutorial Video*) වෙනකම් වැඩේ වෙන විදිහ පෙන්නන visual timeline එකක්.
+* **Client Terms & FAQ Accordion:** 50% advance එක, 2 free revisions, domain/hosting ownership, සහ 14–30 days bug-fix support ගැන client ට තියෙන ප්‍රශ්න ටික කලින්ම clear කරන කොටස.
+
+#### B. Work, Live Demos & Concepts Page (`/projects`) — *"Proof of Work"*
+
+මේක තමයි client කෙනෙක්ට WhatsApp/FB DM එකකින් යවන්න පුළුවන් වැදගත්ම link එක. මේකේ **Filter Tabs 4ක්** හදමු:
+
+* **Tab 1 — Live Demos (`Option 02`):** **LS Fashion** සහ **Vesper Fragrance** වගේ live test කරන්න පුළුවන් stores. හැම card එකකම buttons 2ක් තියෙනවා: **`Open Live Demo ↗`** (අලුත් tab එකකින් store එක open වෙන්න) සහ **`Customize This Demo`** (කෙලින්ම ඒ demo එකේ නම pre-fill වෙලා Quote/WhatsApp එකට යන්න).
+* **Tab 2 — Client & Real-World Projects:** ඔයා දැනටමත් හදපු **Photography Portfolio**, **JFT Japanese Reading Exam CBT App**, **Hospitality/Bartender Portfolio**, සහ **Unseen Tapro / Educa LMS** වගේ real builds showcase කරන්න.
+* **Tab 3 — Visual Concept Gallery (`Option 03`):** Code කරන්නේ නැතුව UI mockup images විදිහට හදපු design concepts (Streetwear Store, Aesthetic Cafe, Modern Salon/Clinic වගේ). Image එක click කළාම **Full-Screen Lightbox Preview** එකක් open වෙලා **`Build This Design Style`** button එක පෙන්නනවා.
+
+#### C. Contact & Smart Quote Page (`/contact`) — *"Zero-Friction Lead Capture"*
+
+* **URL Query Auto-Fill (`?option=demo&ref=LS-Fashion`):** Client කෙනෙක් Services හෝ Work page එකේ *"Customize LS Fashion Demo"* click කරලා මෙතනට ආවොත්, form එකේ Project Type එකයි Reference එකයි **auto-select** වෙලා තියෙනවා.
+* **Dual-Channel Instant Send:** Client form එක පුරවලා **`Send via WhatsApp`** click කළොත් ඔයාගේ WhatsApp එකට පිළිවෙළට format වුණු project brief එකක් open වෙනවා; **`Send via Telegram`** හෝ **`Send Email`** options ත් ඒ ළඟින්ම තියෙනවා.
+
+---
+
+### 2. DevHub Pages (Developers ලට සහ Passive Income එකට Pages 4)
+
+#### D. Free Components Vault (`/components`)
+
+* ඔයාගේ `src/data/free/freeIndex.js` සහ `src/library/free/` data එක කෙලින්ම connect කරලා හදමු.
+* **Features:** Category filter pills (`Buttons`, `Loaders`, `Cards`, `Avatars`, `Toggles`, `Checkboxes`, `Inputs`, `Badges`), live search bar, **`Preview` / `Code` switcher**, **1-Click Copy Code button**, සහ header එකේ **`GitHubStarButton`**.
+* **Lag-Free Optimization:** එකපාර components 100ම render නොකර category එකෙන් category එකට (හෝ pagination වලින්) render කරමු — එතකොට page එක කිසිම lag එකක් නැතුව instant load වෙනවා.
+
+#### E. Pro UI Packs Store (`/ui-packs`)
+
+* ඔයා හදපු **8 Pro UI Packs** (`Navbars`, `Heroes`, `Auth`, `Features`, `Pricing`, `Testimonials`, `FAQs`, `Footers`) සහ 1080×1080 square cover images ටික showcase කරන page එක.
+* **Features:** Pack එක ඇතුළේ තියෙන sections ගාණ, Tailwind CSS v4 + Framer Motion compatibility badges, Commercial License badge, **`Live Preview`** link එක, සහ කෙලින්ම **`Buy on Lemon Squeezy`** checkout button එක.
+
+#### F. Website Templates (`/templates`)
+
+* **DevSync AI** (SaaS waitlist template) සහ අනාගතයේ දාන full starter templates විකුණන page එක — **`Live Demo`** + **`Get Template (Lemon Squeezy)`** buttons එක්ක.
+
+#### G. Engineering Docs (`/docs`)
+
+* NavBar එකේ `SOON` badge එක දාලා තියෙන නිසා, පරණ `DocsPage.jsx` එකේ තිබුණු complex dynamic routing අයින් කරලා, **Clean Architectural Roadmap + Quick Setup Guide** (React + Vite + Tailwind v4 + Framer Motion install commands & folder structure) තියෙන lightweight page එකක් හදමු.
+
+---
+
+### Build Order (පිළිවෙළ)
+
+1. **`ServicesPage.jsx`** *(Engagement Options 3 + 3 Target Niches + 10-Day Sprint Timeline + Client FAQs)*
+2. **`ProjectsPage.jsx`** *(Live Demos + Client Work + Option 03 Visual Concepts Lightbox)*
+3. **`ContactPage.jsx`** *(Smart Pre-filled Quote Form + WhatsApp/Telegram Instant Builder)*
+4. **DevHub Pages (`ComponentsPage.jsx`, `UiPacksPage.jsx`, `TemplatesPage.jsx`, `DocsPage.jsx`)**
+
+අපි මුලින්ම **`ServicesPage.jsx`** එක code කරලා හදමුද මචං?
