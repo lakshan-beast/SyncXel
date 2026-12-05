@@ -1849,10 +1849,10 @@ export default function Footer() {
               </div>
 
               {/* Bottom CTA + Direct Channel Bar */}
-              <div className="mt-9 pt-6 border-t border-[#1A1A1A]/10 flex flex-wrap items-center justify-between gap-4">
+              <div className="mt-9 pt-6 border-t border-[#1A1A1A]/10 flex flex-wrap items-center justify-between gap-2 ">
                 <Link
                   to="/contact"
-                  className="group inline-flex items-center gap-3.5 bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-pixel text-[11px] sm:text-xs tracking-wider uppercase rounded-xl pl-4 pr-1.5 py-1.5 transition-all duration-200 shadow-xs">
+                  className="group inline-flex items-center gap-5 justify-between bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-pixel text-[11px] sm:text-xs tracking-wider uppercase rounded-xl pl-4 pr-1.5 py-1.5 transition-all duration-200 shadow-xs">
                   <span>START PROJECT</span>
                   <span className="w-8 h-8 rounded-lg bg-white flex items-center justify-center text-[#1A1A1A] transition-transform duration-200 group-hover:translate-x-0.5">
                     <LuChevronsRight className="w-4 h-4" />
@@ -1985,7 +1985,7 @@ export default function Footer() {
             {/* Brand & Live Location Telemetry */}
             <div className="flex flex-wrap items-center justify-center md:justify-start gap-3">
               <div className="inline-flex items-center gap-2 font-bold text-[#1A1A1A]">
-                <span className="w-2.5 h-2.5 rounded-xs bg-[#F98B1D]" />
+                <span className="w-2.5 h-2.5 rounded-3xl bg-[#F98B1D] animate-ping" />
                 <span>SYNCXEL STUDIO</span>
               </div>
               <span className="text-[#1A1A1A]/30">|</span>
@@ -2020,7 +2020,7 @@ export default function Footer() {
             </div>
 
             {/* Copyright */}
-            <p className="font-mono text-[11px] font-medium text-[#1A1A1A]/70">
+            <p className="font-mono text-[11px] font-medium text-[#1A1A1A]/70 text-center">
               © {new Date().getFullYear()} SYNCXEL STUDIO. ALL RIGHTS RESERVED.
             </p>
           </div>

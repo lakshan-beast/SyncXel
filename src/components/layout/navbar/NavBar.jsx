@@ -118,7 +118,7 @@ const NavBar = () => {
         <div className="max-w-full mx-auto px-5 sm:px-10 lg:px-14 flex items-start justify-between">
           {/* TOP-LEFT: Syncxel Dual-Block Brand Lockup */}
           <div className="flex gap-3 ">
-            <div className="flex gap-3">
+            <div className="flex gap-2">
               <Link
                 to="/"
                 className="group inline-flex items-center gap-3 select-none focus:outline-none"
