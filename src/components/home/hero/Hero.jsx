@@ -1885,7 +1885,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { LuChevronsRight, LuMouse } from "react-icons/lu";
-import hero3dImg from "/public/hero-3d.png";
+import hero3dImg from "/hero-3d.png";
 import { getWhatsAppLink } from "../../../data/siteData";
 import GitHubStarButton from "../../common/GitHubStarButton";
 
