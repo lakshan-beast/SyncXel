@@ -127,159 +127,313 @@
 //   );
 // }
 
+// import React from "react";
+// import { motion, useReducedMotion } from "framer-motion";
+// import { Link } from "react-router-dom";
+// import {
+//   HiArrowUpRight,
+//   HiOutlineLockClosed,
+//   HiOutlineBookOpen,
+// } from "react-icons/hi2";
+
+// const categoryStyles = {
+//   "Client Projects": "border-emerald-500/30 bg-emerald-500/15 text-emerald-300",
+//   "Concept Projects": "border-amber-500/30 bg-amber-500/15 text-amber-300",
+//   "Personal Projects": "border-teal-500/30 bg-teal-500/15 text-teal-300",
+// };
+
+// export default function ProjectCard({ project, index = 0 }) {
+//   const shouldReduceMotion = useReducedMotion();
+//   const previewImage = project.image || project.previewImg;
+//   const hasCaseStudy =
+//     Boolean(project.caseStudy) || project.category === "Personal Projects";
+
+//   return (
+//     <motion.article
+//       initial={shouldReduceMotion ? false : { opacity: 0, y: 22 }}
+//       whileInView={{ opacity: 1, y: 0 }}
+//       viewport={{ once: true, amount: 0.15 }}
+//       transition={{
+//         duration: 0.45,
+//         delay: shouldReduceMotion ? 0 : (index % 2) * 0.08,
+//       }}
+//       className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-white/[0.09] bg-[#0B0B0E] p-5 transition-all duration-300 hover:-translate-y-1 hover:border-emerald-500/40 hover:shadow-[0_24px_60px_-20px_rgba(0,0,0,0.9)] sm:p-6">
+//       {/* Top 1px Specular Highlight */}
+//       <div
+//         aria-hidden="true"
+//         className="pointer-events-none absolute inset-x-10 top-0 h-px bg-gradient-to-r from-transparent via-emerald-400/50 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+//       />
+
+//       {/* Project Visual Preview */}
+//       <div className="relative aspect-[16/9] w-full overflow-hidden rounded-xl border border-white/[0.08] bg-[#070709]">
+//         {previewImage ? (
+//           <img
+//             src={previewImage}
+//             alt={project.title}
+//             loading="lazy"
+//             className="h-full w-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.04]"
+//           />
+//         ) : (
+//           <div className="relative flex h-full w-full items-center justify-center">
+//             {/* Architectural Grid */}
+//             <div
+//               aria-hidden="true"
+//               className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:24px_24px]"
+//             />
+//             <div
+//               aria-hidden="true"
+//               className="pointer-events-none absolute h-36 w-36 rounded-full bg-emerald-500/15 blur-2xl transition-opacity duration-300 group-hover:opacity-100"
+//             />
+
+//             {/* Monogram Emblem */}
+//             <div className="relative flex h-16 w-16 items-center justify-center rounded-2xl border border-emerald-500/25 bg-[#0D0D12] font-heading text-2xl font-bold text-emerald-400 shadow-[0_0_30px_-5px_rgba(16,185,129,0.35)] transition-transform duration-300 group-hover:scale-105">
+//               {project.title?.charAt(0)}
+//             </div>
+//           </div>
+//         )}
+
+//         <div className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#0B0B0E]/75 to-transparent" />
+
+//         {/* Category Badge */}
+//         <div className="absolute left-3.5 top-3.5">
+//           <span
+//             className={`rounded-full border px-3 py-1 font-mono text-[10px] font-semibold backdrop-blur-md ${
+//               categoryStyles[project.category] ||
+//               "border-white/10 bg-[#050507]/80 text-zinc-300"
+//             }`}>
+//             {project.category}
+//           </span>
+//         </div>
+
+//         {/* Status Badges */}
+//         {project.status === "private" && (
+//           <div className="absolute right-3.5 top-3.5 flex items-center gap-1.5 rounded-full border border-white/10 bg-[#050507]/85 px-3 py-1 font-mono text-[10px] font-medium text-zinc-300 backdrop-blur-md">
+//             <HiOutlineLockClosed className="h-3 w-3 text-zinc-400" />
+//             Private
+//           </div>
+//         )}
+
+//         {project.status === "concept" && (
+//           <div className="absolute right-3.5 top-3.5 rounded-full border border-amber-500/30 bg-[#050507]/85 px-3 py-1 font-mono text-[10px] font-semibold text-amber-300 backdrop-blur-md">
+//             Concept
+//           </div>
+//         )}
+//       </div>
+
+//       {/* Content */}
+//       <div className="flex flex-1 flex-col pt-5">
+//         <div>
+//           <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-emerald-400">
+//             {project.subtitle}
+//           </p>
+
+//           <h3 className="mt-1.5 font-heading text-xl font-bold tracking-tight text-[#FAFAFA] transition-colors group-hover:text-emerald-300 sm:text-2xl">
+//             {project.title}
+//           </h3>
+//         </div>
+
+//         <p className="mt-2.5 flex-1 text-xs leading-relaxed text-[#A1A1AA] sm:text-sm">
+//           {project.description}
+//         </p>
+
+//         {/* Tech Stack */}
+//         {Array.isArray(project.stack) && project.stack.length > 0 && (
+//           <div className="mt-5 flex flex-wrap gap-1.5">
+//             {project.stack.map((tech) => (
+//               <span
+//                 key={tech}
+//                 className="rounded-lg border border-white/[0.07] bg-[#070709] px-2.5 py-1 font-mono text-[10px] font-medium text-zinc-300">
+//                 {tech}
+//               </span>
+//             ))}
+//           </div>
+//         )}
+
+//         {/* Footer Actions */}
+//         <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-white/[0.08] pt-4">
+//           <div className="flex flex-wrap items-center gap-2.5">
+//             {project.liveUrl && (
+//               <a
+//                 href={project.liveUrl}
+//                 target="_blank"
+//                 rel="noopener noreferrer"
+//                 className="group/btn inline-flex items-center gap-1.5 text-xs font-bold text-emerald-400 transition-colors hover:text-emerald-300">
+//                 <span>View Project</span>
+//                 <HiArrowUpRight className="h-4 w-4 transition-transform group-hover/btn:-translate-y-0.5 group-hover/btn:translate-x-0.5" />
+//               </a>
+//             )}
+
+//             {project.status === "private" && !project.liveUrl && (
+//               <span className="inline-flex items-center gap-1.5 font-mono text-xs text-zinc-500">
+//                 <HiOutlineLockClosed className="h-3.5 w-3.5" />
+//                 Client Confidential
+//               </span>
+//             )}
+//           </div>
+
+//           {hasCaseStudy && (
+//             <Link
+//               to={`/projects/${project.id}`}
+//               className="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-[#070709] px-3.5 py-2 text-xs font-semibold text-zinc-200 transition-colors hover:border-emerald-500/40 hover:text-emerald-300">
+//               <HiOutlineBookOpen className="h-3.5 w-3.5 text-emerald-400" />
+//               Case Study
+//             </Link>
+//           )}
+//         </div>
+//       </div>
+//     </motion.article>
+//   );
+// }
+
+
+
 import React from "react";
-import { motion, useReducedMotion } from "framer-motion";
 import { Link } from "react-router-dom";
+import { motion } from "framer-motion";
 import {
-  HiArrowUpRight,
-  HiOutlineLockClosed,
-  HiOutlineBookOpen,
-} from "react-icons/hi2";
+  LuArrowUpRight,
+  LuBadgeCheck,
+  LuFileText,
+  LuChevronsRight,
+  LuClock,
+  LuLock,
+} from "react-icons/lu";
 
-const categoryStyles = {
-  "Client Projects": "border-emerald-500/30 bg-emerald-500/15 text-emerald-300",
-  "Concept Projects": "border-amber-500/30 bg-amber-500/15 text-amber-300",
-  "Personal Projects": "border-teal-500/30 bg-teal-500/15 text-teal-300",
-};
-
-export default function ProjectCard({ project, index = 0 }) {
-  const shouldReduceMotion = useReducedMotion();
-  const previewImage = project.image || project.previewImg;
-  const hasCaseStudy =
-    Boolean(project.caseStudy) || project.category === "Personal Projects";
+export default function ProjectCard({ project, index, onOpenCaseStudy }) {
+  const hasLiveUrl = Boolean(project.liveUrl && project.liveUrl.trim());
 
   return (
     <motion.article
-      initial={shouldReduceMotion ? false : { opacity: 0, y: 22 }}
+      initial={{ opacity: 0, y: 16 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.15 }}
-      transition={{
-        duration: 0.45,
-        delay: shouldReduceMotion ? 0 : (index % 2) * 0.08,
-      }}
-      className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-white/[0.09] bg-[#0B0B0E] p-5 transition-all duration-300 hover:-translate-y-1 hover:border-emerald-500/40 hover:shadow-[0_24px_60px_-20px_rgba(0,0,0,0.9)] sm:p-6">
-      {/* Top 1px Specular Highlight */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-x-10 top-0 h-px bg-gradient-to-r from-transparent via-emerald-400/50 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"
-      />
+      viewport={{ once: true, amount: 0.12 }}
+      transition={{ duration: 0.4, delay: (index % 2) * 0.06 }}
+      className={`rounded-2xl border p-6 sm:p-8 flex flex-col justify-between transition-all duration-200 shadow-[0_2px_12px_rgba(26,26,26,0.04)] ${
+        project.isDemo
+          ? "bg-[#F3F1ED] border-[#F98B1D]/60 hover:border-[#F98B1D]"
+          : "bg-[#F3F1ED] border-[#1A1A1A]/12 hover:border-[#1A1A1A]/35"
+      }`}>
+      <div>
+        {/* TOP BADGE ROW */}
+        <div className="flex flex-wrap items-center justify-between gap-2 mb-5">
+          <div className="flex flex-wrap items-center gap-2">
+            {/* Category Pill */}
+            <span
+              className={`rounded-lg px-2.5 py-1 font-pixel text-[9px] uppercase tracking-wider ${
+                project.isDemo
+                  ? "bg-[#F98B1D] text-[#1A1A1A]"
+                  : "bg-[#1A1A1A] text-white"
+              }`}>
+              {project.isDemo ? "LIVE DEMO // OPTION 02" : project.category}
+            </span>
 
-      {/* Project Visual Preview */}
-      <div className="relative aspect-[16/9] w-full overflow-hidden rounded-xl border border-white/[0.08] bg-[#070709]">
-        {previewImage ? (
-          <img
-            src={previewImage}
-            alt={project.title}
-            loading="lazy"
-            className="h-full w-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.04]"
-          />
-        ) : (
-          <div className="relative flex h-full w-full items-center justify-center">
-            {/* Architectural Grid */}
-            <div
-              aria-hidden="true"
-              className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:24px_24px]"
-            />
-            <div
-              aria-hidden="true"
-              className="pointer-events-none absolute h-36 w-36 rounded-full bg-emerald-500/15 blur-2xl transition-opacity duration-300 group-hover:opacity-100"
-            />
-
-            {/* Monogram Emblem */}
-            <div className="relative flex h-16 w-16 items-center justify-center rounded-2xl border border-emerald-500/25 bg-[#0D0D12] font-heading text-2xl font-bold text-emerald-400 shadow-[0_0_30px_-5px_rgba(16,185,129,0.35)] transition-transform duration-300 group-hover:scale-105">
-              {project.title?.charAt(0)}
-            </div>
+            {/* CLIENT APPROVED BADGE */}
+            {project.clientApproved && (
+              <span className="inline-flex items-center gap-1 rounded-lg border border-emerald-700/25 bg-emerald-600/12 px-2.5 py-1 font-mono text-[10px] font-bold uppercase text-emerald-900">
+                <LuBadgeCheck className="w-3.5 h-3.5 text-emerald-700" />
+                CLIENT APPROVED
+              </span>
+            )}
           </div>
-        )}
 
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#0B0B0E]/75 to-transparent" />
-
-        {/* Category Badge */}
-        <div className="absolute left-3.5 top-3.5">
-          <span
-            className={`rounded-full border px-3 py-1 font-mono text-[10px] font-semibold backdrop-blur-md ${
-              categoryStyles[project.category] ||
-              "border-white/10 bg-[#050507]/80 text-zinc-300"
-            }`}>
-            {project.category}
-          </span>
+          {/* Delivery Estimate or Private Build Indicator */}
+          {project.deliveryEstimate ? (
+            <span className="inline-flex items-center gap-1 rounded-lg bg-[#E4E2DF] px-2.5 py-1 font-mono text-[10px] font-bold text-[#1A1A1A]">
+              <LuClock className="w-3 h-3 text-[#F98B1D]" />
+              {project.deliveryEstimate}
+            </span>
+          ) : !hasLiveUrl ? (
+            <span className="inline-flex items-center gap-1 rounded-lg bg-[#E4E2DF] px-2.5 py-1 font-mono text-[10px] font-semibold text-[#1A1A1A]/65">
+              <LuLock className="w-3 h-3" />
+              CLIENT PRIVATE URL
+            </span>
+          ) : null}
         </div>
 
-        {/* Status Badges */}
-        {project.status === "private" && (
-          <div className="absolute right-3.5 top-3.5 flex items-center gap-1.5 rounded-full border border-white/10 bg-[#050507]/85 px-3 py-1 font-mono text-[10px] font-medium text-zinc-300 backdrop-blur-md">
-            <HiOutlineLockClosed className="h-3 w-3 text-zinc-400" />
-            Private
-          </div>
-        )}
-
-        {project.status === "concept" && (
-          <div className="absolute right-3.5 top-3.5 rounded-full border border-amber-500/30 bg-[#050507]/85 px-3 py-1 font-mono text-[10px] font-semibold text-amber-300 backdrop-blur-md">
-            Concept
-          </div>
-        )}
-      </div>
-
-      {/* Content */}
-      <div className="flex flex-1 flex-col pt-5">
+        {/* TITLE & SUBTITLE */}
         <div>
-          <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-emerald-400">
+          <p className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#1A1A1A]/60">
             {project.subtitle}
           </p>
-
-          <h3 className="mt-1.5 font-heading text-xl font-bold tracking-tight text-[#FAFAFA] transition-colors group-hover:text-emerald-300 sm:text-2xl">
+          <h3 className="mt-1 text-xl sm:text-2xl font-bold tracking-tight text-[#1A1A1A]">
             {project.title}
           </h3>
         </div>
 
-        <p className="mt-2.5 flex-1 text-xs leading-relaxed text-[#A1A1AA] sm:text-sm">
+        {/* DESCRIPTION */}
+        <p className="mt-3 text-xs sm:text-sm leading-relaxed text-[#1A1A1A]/75">
           {project.description}
         </p>
 
-        {/* Tech Stack */}
-        {Array.isArray(project.stack) && project.stack.length > 0 && (
-          <div className="mt-5 flex flex-wrap gap-1.5">
-            {project.stack.map((tech) => (
-              <span
-                key={tech}
-                className="rounded-lg border border-white/[0.07] bg-[#070709] px-2.5 py-1 font-mono text-[10px] font-medium text-zinc-300">
-                {tech}
+        {/* BUSINESS VALUE HIGHLIGHTS */}
+        {project.businessHighlights &&
+          project.businessHighlights.length > 0 && (
+            <div className="mt-5 pt-4 border-t border-[#1A1A1A]/10">
+              <span className="font-mono text-[10px] font-bold uppercase tracking-wider text-[#1A1A1A]/55 block mb-2">
+                KEY CAPABILITIES
               </span>
-            ))}
-          </div>
+              <div className="flex flex-wrap gap-1.5">
+                {project.businessHighlights.map((item) => (
+                  <span
+                    key={item}
+                    className="rounded-md bg-[#E4E2DF] px-2.5 py-1 text-[11px] font-semibold text-[#1A1A1A]">
+                    {item}
+                  </span>
+                ))}
+              </div>
+            </div>
+          )}
+
+        {/* TECH STACK */}
+        <div className="mt-4 flex flex-wrap gap-1.5">
+          {project.stack.map((tech) => (
+            <span
+              key={tech}
+              className="rounded border border-[#1A1A1A]/10 bg-white/70 px-2 py-0.5 font-mono text-[10px] font-medium text-[#1A1A1A]/70">
+              {tech}
+            </span>
+          ))}
+        </div>
+      </div>
+
+      {/* BOTTOM ACTION BAR */}
+      <div className="mt-7 pt-5 border-t border-[#1A1A1A]/10 flex flex-wrap items-center gap-2.5">
+        {/* Live Demo / Live Site Link */}
+        {hasLiveUrl && (
+          <a
+            href={project.liveUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group inline-flex items-center gap-2 rounded-xl bg-[#1A1A1A] hover:bg-[#2E2E2E] text-white px-4 py-2.5 font-pixel text-[10px] uppercase tracking-wider transition-colors">
+            <span>{project.isDemo ? "OPEN LIVE DEMO" : "VISIT LIVE SITE"}</span>
+            <LuArrowUpRight className="w-3.5 h-3.5 text-[#F98B1D] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+          </a>
         )}
 
-        {/* Footer Actions */}
-        <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-white/[0.08] pt-4">
-          <div className="flex flex-wrap items-center gap-2.5">
-            {project.liveUrl && (
-              <a
-                href={project.liveUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group/btn inline-flex items-center gap-1.5 text-xs font-bold text-emerald-400 transition-colors hover:text-emerald-300">
-                <span>View Project</span>
-                <HiArrowUpRight className="h-4 w-4 transition-transform group-hover/btn:-translate-y-0.5 group-hover/btn:translate-x-0.5" />
-              </a>
-            )}
+        {/* Customize Demo CTA (For Option 02 Demos) */}
+        {project.isDemo && (
+          <Link
+            to={`/contact?option=live-demo&ref=${encodeURIComponent(
+              project.title,
+            )}`}
+            className="group inline-flex items-center gap-2 rounded-xl bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] pl-3.5 pr-1.5 py-1.5 font-pixel text-[10px] uppercase tracking-wider transition-colors">
+            <span>CUSTOMIZE THIS</span>
+            <span className="w-6 h-6 rounded-md bg-white flex items-center justify-center text-[#1A1A1A]">
+              <LuChevronsRight className="w-3.5 h-3.5" />
+            </span>
+          </Link>
+        )}
 
-            {project.status === "private" && !project.liveUrl && (
-              <span className="inline-flex items-center gap-1.5 font-mono text-xs text-zinc-500">
-                <HiOutlineLockClosed className="h-3.5 w-3.5" />
-                Client Confidential
-              </span>
-            )}
-          </div>
-
-          {hasCaseStudy && (
-            <Link
-              to={`/projects/${project.id}`}
-              className="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-[#070709] px-3.5 py-2 text-xs font-semibold text-zinc-200 transition-colors hover:border-emerald-500/40 hover:text-emerald-300">
-              <HiOutlineBookOpen className="h-3.5 w-3.5 text-emerald-400" />
-              Case Study
-            </Link>
-          )}
-        </div>
+        {/* Read Case Study Drawer Trigger */}
+        {project.caseStudy && (
+          <button
+            type="button"
+            onClick={() => onOpenCaseStudy(project)}
+            className="inline-flex items-center gap-1.5 rounded-xl border border-[#1A1A1A]/15 bg-[#E4E2DF] hover:bg-white text-[#1A1A1A] px-3.5 py-2.5 text-xs font-bold transition-colors cursor-pointer ml-auto">
+            <LuFileText className="w-3.5 h-3.5 text-[#F98B1D]" />
+            <span>Case Study</span>
+          </button>
+        )}
       </div>
     </motion.article>
   );
