@@ -1887,7 +1887,7 @@ import { motion } from "framer-motion";
 import { LuChevronsRight, LuMouse } from "react-icons/lu";
 import hero3dImg from "/hero-3d.png";
 import { getWhatsAppLink } from "../../../data/siteData";
-import GitHubStarButton from "../../common/GitHubStarButton";
+
 
 const Hero = () => {
   const quoteWhatsAppUrl = getWhatsAppLink(
@@ -1947,7 +1947,7 @@ const Hero = () => {
         <motion.div
           initial={{ opacity: 0, scale: 0.94, y: 18 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
-          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+          transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
           className="relative w-[96vw] sm:w-[82vw] md:w-[72vw] lg:w-[74vw] max-w-[1040px] flex items-center justify-center">
           {/* Floating subtle idle motion */}
           {/* <motion.img
@@ -1965,7 +1965,7 @@ const Hero = () => {
           <motion.img
             src={hero3dImg}
             alt="Syncxel Studio 3D Web Engineering & React UI Components"
-            animate={{ y: [0, -8, 0] }}
+            animate={{ y: [0, -18, 0] }}
             transition={{
               duration: 5.5,
               repeat: Infinity,
@@ -2057,7 +2057,7 @@ const Hero = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
           className="max-w-md space-y-4 pt-44 sm:pt-52 md:pt-0">
-          <GitHubStarButton className="h-11 shrink-0 self-start sm:self-auto" />
+          
           <p className="text-xs sm:text-sm leading-relaxed text-[#1A1A1A]/80 max-w-[340px]">
             We design high-converting websites for brands &amp; craft copy-paste
             React UI systems for developers.
