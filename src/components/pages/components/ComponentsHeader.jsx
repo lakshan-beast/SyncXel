@@ -307,7 +307,7 @@ export default function ComponentsHeader({
               <span className="font-mono text-xs tracking-[0.2em] text-[#1A1A1A]/70">
                 ( DEVHUB // FREE VAULT )
               </span>
-              <span className="font-pixel text-[10px] uppercase tracking-wider px-2.5 py-1 rounded bg-[#1A1A1A] text-[#F98B1D]">
+              <span className="font-mono text-[10px] uppercase tracking-wider px-3.5 py-1 rounded bg-[#1A1A1A] text-[#F98B1D]">
                 100+ REACT COMPONENTS
               </span>
             </div>

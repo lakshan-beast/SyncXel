@@ -202,7 +202,7 @@ export default function EngagementOptions() {
               <span className="font-mono text-xs tracking-[0.2em] text-[#1A1A1A]/65">
                 01 // HOW WE START
               </span>
-              <span className="font-pixel text-[9px] uppercase tracking-wider px-2 py-0.5 rounded bg-[#F98B1D] text-[#1A1A1A]">
+              <span className="font-mono text-[9px] uppercase tracking-wider px-2 py-0.5 rounded bg-[#F98B1D] text-[#1A1A1A]">
                 FLEXIBLE WORKFLOWS
               </span>
             </div>

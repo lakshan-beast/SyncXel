@@ -237,7 +237,7 @@ export default function ContactHeader() {
             <span className="font-mono text-xs tracking-[0.2em] text-[#1A1A1A]/70">
               ( STUDIO // INITIATE )
             </span>
-            <span className="inline-flex items-center gap-2 rounded bg-[#1A1A1A] px-2.5 py-1 font-pixel text-[10px] uppercase tracking-wider text-[#F98B1D]">
+            <span className="inline-flex items-center gap-4 rounded bg-[#1A1A1A] px-3.5 py-1 font-mono text-[10px] uppercase tracking-wider text-[#F98B1D]">
               <span className="h-1.5 w-1.5 rounded-full bg-[#F98B1D] animate-pulse" />
               ACCEPTING NEW SPRINTS
             </span>
