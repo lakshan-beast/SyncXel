@@ -18,7 +18,7 @@ export default function TemplateCard({ kit, index }) {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.12 }}
       transition={{ duration: 0.45, delay: (index % 2) * 0.08 }}
-      className="group rounded-2xl border border-[#1A1A1A]/14 bg-[#F3F1ED] hover:border-[#F98B1D] overflow-hidden flex flex-col justify-between transition-all duration-200 shadow-[0_2px_14px_rgba(26,26,26,0.04)]">
+      className="group rounded-2xl border-2 border-[#1A1A1A]/14 bg-[#F3F1ED] hover:border-[#F98B1D]/30 overflow-hidden flex flex-col justify-between transition-all duration-200 shadow-[0_2px_14px_rgba(26,26,26,0.04)]">
       <div>
         {/* BROWSER WINDOW PREVIEW FRAME */}
         <div className="border-b border-[#1A1A1A]/10 bg-[#1A1A1A]">
@@ -41,7 +41,7 @@ export default function TemplateCard({ kit, index }) {
                 href={kit.demoUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 font-pixel text-[9px] uppercase text-[#F98B1D] hover:underline">
+                className="inline-flex items-center gap-3 font-mono text-[9px] uppercase text-[#F98B1D] hover:underline">
                 <span>LIVE</span>
                 <LuArrowUpRight className="w-3 h-3" />
               </a>
@@ -67,11 +67,11 @@ export default function TemplateCard({ kit, index }) {
             )}
 
             {/* Price Pill Overlay */}
-            <div className="absolute top-3 right-3 rounded-xl bg-[#1A1A1A]/95 border border-white/15 px-3.5 py-1.5 shadow-md">
-              <span className="font-pixel text-sm font-bold text-[#F98B1D]">
+            <div className="absolute top-3 right-3 rounded-3xl bg-[#1A1A1A]/95 border border-white/15 px-4.5 py-1.5 shadow-md">
+              <span className="font-mono text-sm font-bold text-[#F98B1D]">
                 {kit.price}
               </span>
-              <span className="ml-1 font-mono text-[10px] text-white/70">
+              <span className="ml-2 font-mono text-[10px] text-white/70">
                 USD
               </span>
             </div>
@@ -82,7 +82,7 @@ export default function TemplateCard({ kit, index }) {
         <div className="p-6 sm:p-8">
           {/* Category & Social Proof Badges */}
           <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
-            <span className="rounded-lg bg-[#1A1A1A] px-2.5 py-1 font-pixel text-[9px] uppercase tracking-wider text-white">
+            <span className="rounded-lg bg-[#1A1A1A] px-2.5 py-1 font-mono text-[9px] uppercase tracking-wider text-white">
               {kit.category}
             </span>
 
@@ -129,7 +129,7 @@ export default function TemplateCard({ kit, index }) {
               {kit.stack.map((tech) => (
                 <span
                   key={tech}
-                  className="rounded border border-[#1A1A1A]/10 bg-[#E4E2DF] px-2.5 py-0.5 font-mono text-[10px] font-semibold text-[#1A1A1A]/80">
+                  className="rounded border border-[#1A1A1A]/10 bg-[#E4E2DF] px-3.5 py-0.5 text-[10px] font-semibold text-[#1A1A1A]/80">
                   {tech}
                 </span>
               ))}
@@ -146,9 +146,9 @@ export default function TemplateCard({ kit, index }) {
             href={kit.checkoutUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="group/buy flex-1 inline-flex items-center justify-between rounded-xl bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-pixel text-[11px] uppercase tracking-wider pl-4 pr-1.5 py-1.5 transition-colors shadow-xs">
+            className="group/buy flex-1 inline-flex items-center justify-between rounded-3xl bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-mono text-[11px] uppercase tracking-wider pl-6 pr-1.5 py-1.5 transition-colors shadow-xs">
             <span>BUY TEMPLATE ({kit.price})</span>
-            <span className="w-8 h-8 rounded-lg bg-white flex items-center justify-center text-[#1A1A1A] transition-transform group-hover/buy:translate-x-0.5">
+            <span className="w-8 h-8 rounded-full bg-white flex items-center justify-center text-[#1A1A1A] transition-transform group-hover/buy:translate-x-0.5">
               <LuChevronsRight className="w-4 h-4" />
             </span>
           </a>
@@ -159,7 +159,7 @@ export default function TemplateCard({ kit, index }) {
               href={kit.demoUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#1A1A1A] hover:bg-[#2E2E2E] text-white px-4 py-3 font-pixel text-[10px] uppercase tracking-wider transition-colors">
+              className="inline-flex items-center justify-center gap-4 rounded-3xl bg-[#1A1A1A] hover:bg-[#2E2E2E] text-white px-5 py-3 font-mono text-[10px] uppercase tracking-wider transition-colors">
               <span>LIVE DEMO</span>
               <LuArrowUpRight className="w-4 h-4 text-[#F98B1D]" />
             </a>

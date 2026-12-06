@@ -55,16 +55,16 @@ export default function TemplatesHeader({
           </p>
 
           {/* Trust Metadata Strip */}
-          <div className="mt-6 flex flex-wrap items-center gap-5 text-xs font-mono text-[#1A1A1A]/75">
-            <span className="inline-flex items-center gap-1.5">
+          <div className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-2 text-xs text-[#1A1A1A]/75">
+            <span className="inline-flex items-center gap-2.5 sm:border-r-2 sm:border-[#1A1A1A]/20 sm:pr-3">
               <LuCode className="w-4 h-4 text-[#F98B1D]" />
               React + Vite + Tailwind CSS
             </span>
-            <span className="inline-flex items-center gap-1.5">
+            <span className="inline-flex items-center gap-2.5 sm:border-r-2 sm:border-[#1A1A1A]/20 sm:pr-3">
               <LuSparkles className="w-4 h-4 text-[#F98B1D]" />
               Framer Motion Integrated
             </span>
-            <span className="inline-flex items-center gap-1.5">
+            <span className="inline-flex items-center gap-2.5">
               <LuShieldCheck className="w-4 h-4 text-emerald-700" />
               Commercial Client License Included
             </span>

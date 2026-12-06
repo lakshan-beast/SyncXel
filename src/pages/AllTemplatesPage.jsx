@@ -273,7 +273,7 @@ export default function AllTemplatesPage() {
           </div>
         ) : (
           <div className="rounded-2xl border border-[#1A1A1A]/12 bg-[#F3F1ED] p-12 text-center space-y-3">
-            <span className="inline-block rounded-lg bg-[#1A1A1A] px-3 py-1 font-pixel text-[10px] uppercase text-[#F98B1D]">
+            <span className="inline-block rounded-lg bg-[#1A1A1A] px-3 py-1 font-mono text-[10px] uppercase text-[#F98B1D]">
               IN DEVELOPMENT
             </span>
             <h3 className="text-xl font-bold text-[#1A1A1A]">
@@ -287,7 +287,7 @@ export default function AllTemplatesPage() {
             <button
               type="button"
               onClick={() => setActiveCategory("All Templates")}
-              className="mt-2 rounded-xl bg-[#F98B1D] px-4 py-2.5 font-pixel text-[10px] uppercase tracking-wider text-[#1A1A1A] cursor-pointer">
+              className="mt-2 rounded-xl bg-[#F98B1D] px-6 py-2.5 text-[10px] uppercase tracking-wider text-[#1A1A1A] cursor-pointer">
               VIEW ALL TEMPLATES
             </button>
           </div>
