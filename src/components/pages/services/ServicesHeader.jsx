@@ -230,7 +230,7 @@ export default function ServicesHeader() {
             <span className="font-mono text-xs tracking-[0.2em] text-[#1A1A1A]/70">
               ( STUDIO // CAPABILITIES )
             </span>
-            <span className="font-pixel text-[10px] uppercase tracking-wider px-2.5 py-1 rounded bg-[#1A1A1A] text-[#F98B1D]">
+            <span className="font-mono text-[10px] uppercase tracking-wider px-3.5 py-1 rounded bg-[#1A1A1A] text-[#F98B1D]">
               WEB ENGINEERING &amp; UI
             </span>
           </div>
@@ -255,33 +255,33 @@ export default function ServicesHeader() {
           </p>
 
           {/* Primary Actions */}
-          <div className="mt-8 flex flex-wrap items-center gap-3">
+          <div className="mt-6 flex flex-wrap items-center gap-2">
             <a
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex items-center gap-3.5 bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-pixel text-[11px] sm:text-xs tracking-wider uppercase rounded-xl pl-4 pr-1.5 py-1.5 transition-all duration-200 shadow-xs">
+              className="group inline-flex items-center gap-4.5 bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-mono text-[11px] sm:text-xs tracking-wider uppercase rounded-4xl pl-6 pr-1.5 py-1.5 transition-all duration-200 shadow-xs">
               <span>DISCUSS YOUR IDEA</span>
-              <span className="w-8 h-8 rounded-lg bg-white flex items-center justify-center text-[#1A1A1A] transition-transform duration-200 group-hover:translate-x-0.5">
+              <span className="w-8 h-8 rounded-full bg-white flex items-center justify-center text-[#1A1A1A] transition-transform duration-200 group-hover:translate-x-0.5">
                 <LuChevronsRight className="w-4 h-4" />
               </span>
             </a>
 
             <Link
               to="/projects"
-              className="inline-flex items-center justify-center rounded-xl border border-[#1A1A1A]/15 bg-[#F3F1ED] hover:bg-[#1A1A1A] hover:text-white px-5 py-3.5 font-pixel text-[11px] sm:text-xs tracking-wider uppercase text-[#1A1A1A] transition-colors">
+              className="inline-flex items-center justify-center rounded-4xl border border-[#1A1A1A]/15 bg-[#F3F1ED] hover:bg-[#1A1A1A] hover:text-white px-6 py-3.5 font-mono text-[11px] sm:text-xs tracking-wider uppercase text-[#1A1A1A] transition-colors">
               TEST LIVE DEMOS
             </Link>
           </div>
         </motion.div>
 
         {/* Bottom Section Jump Bar */}
-        <div className="mt-12 pt-6 border-t border-[#1A1A1A]/10 flex flex-wrap items-center gap-2.5">
+        <div className="mt-6 pt-6 border-t border-[#1A1A1A]/10 flex flex-wrap items-center gap-x-3 gap-y-2">
           {SECTION_JUMPS.map((item) => (
             <a
               key={item.href}
               href={item.href}
-              className="group inline-flex items-center gap-1.5 rounded-lg border border-[#1A1A1A]/12 bg-[#F3F1ED] hover:bg-[#1A1A1A] hover:text-white px-3 py-2 font-mono text-[11px] font-semibold text-[#1A1A1A]/80 transition-colors">
+              className="group inline-flex items-center gap-3.5 rounded-xl border border-[#1A1A1A]/12 bg-[#F3F1ED] hover:bg-[#1A1A1A] hover:text-white px-4 py-2 font-mono text-[11px] font-semibold text-[#1A1A1A]/80 transition-colors">
               <span>{item.label}</span>
               <LuArrowDownRight className="w-3.5 h-3.5 text-[#F98B1D]" />
             </a>
