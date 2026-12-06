@@ -69,7 +69,7 @@ export default function TargetNiches() {
               <span className="font-mono text-xs tracking-[0.2em] text-[#1A1A1A]/65">
                 02 // FOCUSED EXPERTISE
               </span>
-              <span className="font-pixel text-[9px] uppercase tracking-wider px-2 py-0.5 rounded bg-[#1A1A1A] text-white">
+              <span className="font-mono text-[9px] uppercase tracking-wider px-2 py-0.5 rounded bg-[#1A1A1A] text-white">
                 3 CORE VERTICALS
               </span>
             </div>
@@ -90,7 +90,7 @@ export default function TargetNiches() {
         </div>
 
         {/* Niche Horizontal Architectural Blocks */}
-        <div className="space-y-5">
+        <div className="space-y-3 max-w-6xl mx-auto">
           {FOCUSED_NICHES.map((niche, idx) => {
             const Icon = niche.icon;
             return (
@@ -100,7 +100,7 @@ export default function TargetNiches() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.15 }}
                 transition={{ duration: 0.45, delay: idx * 0.06 }}
-                className="rounded-2xl border border-[#1A1A1A]/12 bg-[#F3F1ED] p-6 sm:p-8 lg:p-9 shadow-[0_2px_10px_rgba(26,26,26,0.03)]">
+                className="rounded-3xl border border-[#1A1A1A]/12 bg-[#F3F1ED] p-6 sm:p-8 lg:p-9 shadow-[0_2px_10px_rgba(26,26,26,0.03)]">
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-start">
                   {/* Left Info (7 Cols) */}
                   <div className="lg:col-span-7 space-y-4">
@@ -111,7 +111,7 @@ export default function TargetNiches() {
                       <span className="font-mono text-xs font-bold text-[#1A1A1A]/60">
                         {niche.code}
                       </span>
-                      <span className="rounded-lg bg-[#F98B1D]/20 px-2.5 py-1 font-pixel text-[9px] uppercase tracking-wider text-[#1A1A1A]">
+                      <span className="rounded-lg bg-[#F98B1D]/20 px-3.5 py-1 font-mono text-[9px] uppercase tracking-wider text-[#1A1A1A]">
                         {niche.badge}
                       </span>
                     </div>
@@ -127,7 +127,7 @@ export default function TargetNiches() {
                     <div className="pt-2">
                       <Link
                         to={`/contact?niche=${niche.quoteParam}`}
-                        className="group inline-flex items-center gap-2 rounded-xl bg-[#1A1A1A] hover:bg-[#F98B1D] text-white hover:text-[#1A1A1A] px-4 py-2.5 font-pixel text-[10px] uppercase tracking-wider transition-colors">
+                        className="group inline-flex items-center gap-4 rounded-xl bg-[#1A1A1A] hover:bg-[#F98B1D] text-white hover:text-[#1A1A1A] px-6 py-2.5 font-mono text-[10px] uppercase tracking-wider transition-colors">
                         <span>REQUEST QUOTE FOR THIS NICHE</span>
                         <LuArrowUpRight className="w-4 h-4 text-[#F98B1D] group-hover:text-[#1A1A1A]" />
                       </Link>

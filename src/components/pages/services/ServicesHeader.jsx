@@ -276,12 +276,12 @@ export default function ServicesHeader() {
         </motion.div>
 
         {/* Bottom Section Jump Bar */}
-        <div className="mt-6 pt-6 border-t border-[#1A1A1A]/10 flex flex-wrap items-center gap-x-3 gap-y-2">
+        <div className="mt-6 pt-6 border-t border-[#1A1A1A]/10 flex flex-wrap items-center gap-x-2 gap-y-1">
           {SECTION_JUMPS.map((item) => (
             <a
               key={item.href}
               href={item.href}
-              className="group inline-flex items-center gap-3.5 rounded-xl border border-[#1A1A1A]/12 bg-[#F3F1ED] hover:bg-[#1A1A1A] hover:text-white px-4 py-2 font-mono text-[11px] font-semibold text-[#1A1A1A]/80 transition-colors">
+              className="group inline-flex items-center gap-3.5 rounded-xl border border-[#1A1A1A]/12 bg-[#F3F1ED] hover:bg-[#1A1A1A] hover:text-white px-6 py-2 font-mono text-[11px] font-semibold text-[#1A1A1A]/80 transition-colors">
               <span>{item.label}</span>
               <LuArrowDownRight className="w-3.5 h-3.5 text-[#F98B1D]" />
             </a>

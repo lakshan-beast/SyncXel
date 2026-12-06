@@ -234,23 +234,23 @@ export default function EngagementOptions() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.15 }}
                 transition={{ duration: 0.45, delay: idx * 0.08 }}
-                className={`rounded-2xl border p-6 sm:p-8 flex flex-col justify-between transition-all duration-200 ${
+                className={`rounded-3xl border-2 p-8 sm:px-10 flex flex-col justify-between transition-all duration-200 ${
                   isPrimary
                     ? "bg-[#1A1A1A] text-white border-[#1A1A1A] shadow-lg"
-                    : "bg-[#F3F1ED] text-[#1A1A1A] border-[#1A1A1A]/12 hover:border-[#F98B1D] shadow-[0_2px_10px_rgba(26,26,26,0.03)]"
+                    : "bg-[#F3F1ED] text-[#1A1A1A] border-[#1A1A1A]/12 hover:border-[#F98B1D]/30 shadow-[0_2px_10px_rgba(26,26,26,0.2)]"
                 }`}>
                 <div>
                   {/* Step & Delivery Timeline */}
                   <div className="flex items-center justify-between gap-2 mb-6">
                     <span
-                      className={`font-pixel text-[10px] tracking-wider uppercase ${
+                      className={`font-mono text-[10px] tracking-wider uppercase ${
                         isPrimary ? "text-[#F98B1D]" : "text-[#1A1A1A]/65"
                       }`}>
                       {option.step}
                     </span>
 
                     <span
-                      className={`inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1 font-mono text-[10px] font-bold uppercase ${
+                      className={`inline-flex items-center gap-2.5 rounded-lg px-2.5 py-1 font-mono text-[10px] font-bold uppercase ${
                         isPrimary
                           ? "bg-white/10 text-white"
                           : "bg-[#E4E2DF] text-[#1A1A1A]"
@@ -307,16 +307,16 @@ export default function EngagementOptions() {
                         href={whatsappHref}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="group w-full inline-flex items-center justify-between rounded-xl bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-pixel text-[11px] uppercase tracking-wider pl-4 pr-1.5 py-1.5 transition-colors">
+                        className="group w-full inline-flex items-center justify-between rounded-4xl bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-mono text-[11px] uppercase tracking-wider pl-6 pr-1.5 py-1.5 transition-colors">
                         <span>{option.ctaText}</span>
-                        <span className="w-8 h-8 rounded-lg bg-white flex items-center justify-center text-[#1A1A1A] transition-transform group-hover:translate-x-0.5">
+                        <span className="w-9 h-9 rounded-4xl bg-white flex items-center justify-center text-[#1A1A1A] transition-transform group-hover:translate-x-0.5">
                           <LuChevronsRight className="w-4 h-4" />
                         </span>
                       </a>
 
                       <Link
                         to="/contact?option=custom-vision"
-                        className="w-full inline-flex items-center justify-center gap-1.5 rounded-xl border border-white/15 bg-white/[0.06] hover:bg-white/[0.12] py-2.5 font-mono text-[11px] font-semibold text-white/85 transition-colors">
+                        className="w-full inline-flex items-center justify-center gap-5 rounded-4xl border border-white/15 bg-white/[0.06] hover:bg-white/[0.12] py-2.5 font-mono text-[11px] font-semibold text-white/85 transition-colors">
                         <span>Or Fill Project Brief Form</span>
                         <LuArrowUpRight className="w-3.5 h-3.5 text-[#F98B1D]" />
                       </Link>
@@ -324,7 +324,7 @@ export default function EngagementOptions() {
                   ) : (
                     <Link
                       to={option.route || "/projects"}
-                      className="group w-full inline-flex items-center justify-between rounded-xl border border-[#1A1A1A]/15 bg-[#E4E2DF] hover:bg-[#1A1A1A] hover:text-white text-[#1A1A1A] font-pixel text-[11px] uppercase tracking-wider px-4 py-3.5 transition-colors">
+                      className="group w-full inline-flex items-center justify-between rounded-4xl border border-[#1A1A1A]/15 bg-[#E4E2DF] hover:bg-[#1A1A1A] hover:text-white text-[#1A1A1A] font-mono text-[11px] uppercase tracking-wider px-6 py-3.5 transition-colors">
                       <span>{option.ctaText}</span>
                       <LuArrowUpRight className="w-4 h-4 text-[#F98B1D] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                     </Link>
