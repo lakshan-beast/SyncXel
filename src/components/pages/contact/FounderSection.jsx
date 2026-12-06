@@ -85,8 +85,8 @@ export default function FounderSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.45 }}
-          className="rounded-2xl border border-[#1A1A1A]/14 bg-[#F3F1ED] p-0 shadow-[0_2px_12px_rgba(26,26,26,0.04)]">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          className="rounded-2xl border border-[#1A1A1A]/14 bg-[#F3F1ED] p-0 shadow-[0_2px_12px_rgba(26,26,26,0.04)] ">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center ">
             {/* Founder Portrait / Architectural Monogram Block (4 Cols) */}
             <div className="lg:col-span-4">
               <div className="relative rounded-2xl border-none border-[#1A1A1A]/12 bg-[#1A1A1A] overflow-hidden aspect-[4/3] lg:aspect-square flex flex-col items-center justify-center p-6 text-white">
@@ -128,7 +128,7 @@ export default function FounderSection() {
             </div>
 
             {/* Founder Bio & Credentials (8 Cols) */}
-            <div className="lg:col-span-8 space-y-5">
+            <div className="lg:col-span-8 space-y-5 px-3">
               <div>
                 <div className="flex flex-wrap items-center gap-2.5 mb-2">
                   <span className="rounded bg-[#F98B1D] px-2.5 py-0.5 font-pixel text-[9px] uppercase tracking-wider text-[#1A1A1A]">
