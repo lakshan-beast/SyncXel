@@ -131,7 +131,7 @@ export default function FounderSection() {
             <div className="lg:col-span-8 space-y-5 py-3 px-5">
               <div>
                 <div className="flex flex-wrap items-center gap-2.5 mb-2">
-                  <span className="rounded bg-[#F98B1D] px-2.5 py-0.5 font-pixel text-[9px] uppercase tracking-wider text-[#1A1A1A]">
+                  <span className="rounded bg-[#F98B1D] px-2.5 py-0.5 font-mono text-[9px] uppercase tracking-wider text-[#1A1A1A]">
                     FOUNDER &amp; LEAD FRONTEND ENGINEER
                   </span>
                   <span className="font-mono text-xs text-[#1A1A1A]/60">
@@ -221,7 +221,7 @@ export default function FounderSection() {
               href={linkedinProfile}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-xs font-semibold text-[#1A1A1A]/75 hover:text-[#0A66C2] underline decoration-[#F98B1D] underline-offset-4">
+              className="text-xs font-semibold text-[#1A1A1A]/75 hover:text-[#0A66C2] underline decoration-[#F98B1D] underline-offset-4 text-center">
               Verify or add a recommendation on LinkedIn ↗
             </a>
           </div>
@@ -257,7 +257,7 @@ export default function FounderSection() {
                     <p className="text-xs font-bold text-[#1A1A1A]">
                       {rec.name}
                     </p>
-                    <p className="text-[11px] px-1 text-[#1A1A1A]/65">{rec.role}</p>
+                    <p className="text-[11px] text-[#1A1A1A]/65">{rec.role}</p>
                   </div>
                   <span className="font-mono text-[10px] text-[#1A1A1A]/55">
                     {rec.date}
