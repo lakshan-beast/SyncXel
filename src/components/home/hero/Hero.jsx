@@ -2045,7 +2045,7 @@ const Hero = () => {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.7, delay: 0.25 }}
-          className="hidden md:block self-end max-w-[230px] mr-4 lg:mr-10 my-auto">
+          className="hidden lg:block self-end max-w-[230px] mr-4 lg:mr-10 my-auto">
           <p className="text-xs lg:text-[13px] leading-relaxed text-[#1A1A1A]/80">
             From idea to scalable product — We build with precision.
           </p>
@@ -2058,7 +2058,7 @@ const Hero = () => {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="max-w-md space-y-4 pt-44 sm:pt-52 md:pt-0">
           
-          <p className="text-xs sm:text-sm leading-relaxed text-[#1A1A1A]/80 max-w-[340px]">
+          <p className="text-xs sm:text-sm leading-relaxed text-[#1A1A1A]/80 max-w-[360px]">
             We design high-converting websites for brands &amp; craft copy-paste
             React UI systems for developers.
           </p>

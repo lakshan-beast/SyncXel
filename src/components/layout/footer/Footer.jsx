@@ -1849,10 +1849,10 @@ export default function Footer() {
               </div>
 
               {/* Bottom CTA + Direct Channel Bar */}
-              <div className="mt-5 pt-4 border-t border-[#1A1A1A]/10 flex flex-wrap items-center justify-between gap-2 ">
+              <div className="mt-5 pt-4 border-t border-[#1A1A1A]/10 flex flex-wrap items-center justify-between sm:justify-normal gap-2 ">
                 <Link
                   to="/contact"
-                  className="group inline-flex items-center gap-5 justify-between bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-mono text-[11px] sm:text-xs tracking-wider uppercase rounded-4xl pl-6 pr-1.5 py-2 transition-all duration-200 shadow-xs w-full">
+                  className="group inline-flex items-center gap-5 justify-between bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-mono text-[11px] sm:text-xs tracking-wider uppercase rounded-4xl pl-6 pr-1.5 py-2 transition-all duration-200 shadow-xs w-full sm:w-fit">
                   <span>START PROJECT</span>
                   <span className="w-10 h-10 rounded-4xl bg-white flex items-center justify-center text-[#1A1A1A] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:text-[#E0760C]">
                     <LuChevronsRight className="w-4 h-4 " />
@@ -1863,7 +1863,7 @@ export default function Footer() {
                 <button
                   type="button"
                   onClick={handleCopyEmail}
-                  className="group inline-flex items-center justify-between gap-2.5 rounded-xl border border-[#1A1A1A]/14 bg-[#E4E2DF] hover:bg-[#1A1A1A] hover:text-white px-4 py-2.5 text-xs font-mono text-[#1A1A1A] transition-colors cursor-pointer w-full"
+                  className="group inline-flex items-center justify-between gap-3.5 rounded-xl border border-[#1A1A1A]/14 bg-[#E4E2DF] hover:bg-[#1A1A1A] hover:text-white px-4 py-3 sm:py-4 text-xs font-mono text-[#1A1A1A] transition-colors cursor-pointer w-full sm:w-fit"
                   title="Click to copy studio email">
                   <span>{STUDIO_CONFIG.email}</span>
                   {copiedEmail ? (
@@ -1942,7 +1942,7 @@ export default function Footer() {
                   href={whatsappUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group flex items-center justify-center gap-2 rounded-xl  bg-[#e9f3eb] hover:bg-[#d0f0d7] text-white py-3.5 px-3 text-xs font-semibold transition-colors shadow-2xs">
+                  className="group flex items-center justify-center gap-2 rounded-xl  bg-[#e9f3eb] hover:bg-[#d0f0d7] text-[#00ff33] py-3.5 px-3 text-xs font-semibold transition-colors shadow-2xs">
                   <FaWhatsapp className="w-5 h-5 text-[#25D366]" />
                   <span  className="hidden sm:flex">WhatsApp</span>
                 </a>

@@ -217,7 +217,7 @@ export default function WhySyncxel() {
 
           <Link
             to="/projects"
-            className="group inline-flex items-center justify-between gap-2 self-start lg:self-auto rounded-4xl border border-[#1A1A1A]/15 bg-[#F3F1ED] hover:bg-[#1A1A1A] hover:text-white px-6 py-4 font-mono text-[10px] uppercase tracking-wider transition-colors w-full">
+            className="group inline-flex items-center justify-between gap-4 self-start lg:self-auto rounded-4xl border border-[#1A1A1A]/15 bg-[#F3F1ED] hover:bg-[#1A1A1A] hover:text-white px-6 py-4 font-mono text-[10px] uppercase tracking-wider transition-colors w-full sm:w-fit">
             <span>VIEW ALL WORK &amp; DEMOS</span>
             <LuArrowUpRight className="w-4 h-4 text-[#F98B1D]" />
           </Link>
@@ -229,8 +229,8 @@ export default function WhySyncxel() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="rounded-2xl border border-[#1A1A1A]/14 bg-[#F3F1ED] p-6 sm:p-9 lg:p-10 shadow-[0_2px_12px_rgba(26,26,26,0.04)]">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          className="rounded-2xl border border-[#1A1A1A]/14 bg-[#F3F1ED] p-6 sm:p-9 lg:p-10 shadow-[0_2px_12px_rgba(26,26,26,0.04)] max-w-6xl mx-auto">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center ">
             <div className="lg:col-span-7 space-y-4">
               <div className="flex flex-wrap items-center gap-2.5">
                 <span className="inline-flex items-center gap-1.5 rounded-lg bg-[#1A1A1A] px-3 py-1 font-mono text-[9px] uppercase tracking-wider text-[#F98B1D]">
@@ -290,7 +290,7 @@ export default function WhySyncxel() {
         </motion.div>
 
         {/* 4 STUDIO COMMITMENT PILLARS */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-5 gap-y-2">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-3 gap-y-2">
           {STUDIO_PILLARS.map((pillar, idx) => {
             const Icon = pillar.icon;
             return (

@@ -124,7 +124,7 @@ const NavBar = () => {
                 className="group inline-flex items-center gap-3 select-none focus:outline-none"
                 aria-label="Syncxel Studio Home">
                 {/* Interlocking Dual-Block Diamond Mark */}
-                <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#ECEAE7] border border-[#1A1A1A]/10 flex items-center justify-center shadow-xs transition-transform duration-200 group-hover:scale-105">
+                <div className="w-12 h-12 sm:w-12 sm:h-12 rounded-xl bg-[#ECEAE7] border border-[#1A1A1A]/10 flex items-center justify-center shadow-xs transition-transform duration-200 group-hover:scale-105">
                   <svg
                     viewBox="0 0 44 30"
                     className="w-6 h-4.5"
@@ -282,7 +282,7 @@ const NavBar = () => {
                 {/* SECTION 01: Business Studio */}
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="font-pixel text-[10px] tracking-wider uppercase text-[#1A1A1A]/65">
+                    <span className="font-mono text-[10px] tracking-wider uppercase text-[#1A1A1A]/65">
                       01 // CUSTOM WEB STUDIO
                     </span>
                     <span className="w-2 h-2 rounded-full bg-[#F98B1D]" />
@@ -317,7 +317,7 @@ const NavBar = () => {
                 {/* SECTION 02: Developer Hub */}
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="font-pixel text-[10px] tracking-wider uppercase text-[#1A1A1A]/65">
+                    <span className="font-mono text-[10px] tracking-wider uppercase text-[#1A1A1A]/65">
                       02 // DEVELOPER HUB
                     </span>
                     <span className="font-mono text-[10px] text-[#1A1A1A]/60">
@@ -361,7 +361,7 @@ const NavBar = () => {
               </div>
 
               {/* Drawer Footer: Direct WhatsApp & Telegram Channels */}
-              <div className="p-6 sm:p-7 bg-[#DCD9D3] border-t border-[#1A1A1A]/10 space-y-3 rounded-t-2xl">
+              <div className="p-6 sm:p-7 bg-[#c4bdb1] border-t border-[#1A1A1A]/10 space-y-3 rounded-t-2xl">
                 <p className="text-xs text-[#1A1A1A]/75 font-medium">
                   Start a project or request a custom storefront demo:
                 </p>

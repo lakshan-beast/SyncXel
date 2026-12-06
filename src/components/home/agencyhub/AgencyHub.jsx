@@ -328,7 +328,7 @@ export default function AgencyHub() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.15 }}
                 transition={{ duration: 0.45, delay: idx * 0.08 }}
-                className={`rounded-3xl border p-8 flex flex-col justify-between transition-all duration-200 ${
+                className={`rounded-3xl border p-8 sm:px-10 flex flex-col justify-between transition-all duration-200 ${
                   isPrimary
                     ? "bg-[#1A1A1A] text-white border-[#1A1A1A] shadow-lg"
                     : "bg-[#F3F1ED] text-[#1A1A1A] border-[#1A1A1A]/12 hover:border-[#F98B1D]/50 shadow-[0_2px_10px_rgba(26,26,26,0.03)]"
