@@ -501,7 +501,7 @@ export default function DeveloperHub() {
 
                   <div className="mt-3 pt-2 border-t border-[#1A1A1A]/8 flex items-center justify-between text-xs font-bold uppercase tracking-wider text-[#1A1A1A]">
                     <span>{mod.cta}</span>
-                    <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#E4E2DF] group-hover:bg-[#1A1A1A] group-hover:text-[#F98B1D] transition-colors">
+                    <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#E4E2DF] group-hover:bg-[#1A1A1A] group-hover:text-[#F98B1D] transition-colors">
                       <LuArrowUpRight className="w-4 h-4" />
                     </span>
                   </div>

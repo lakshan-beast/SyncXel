@@ -217,7 +217,7 @@ export default function WhySyncxel() {
 
           <Link
             to="/projects"
-            className="group inline-flex items-center justify-between gap-2 self-start lg:self-auto rounded-3xl border border-[#1A1A1A]/15 bg-[#F3F1ED] hover:bg-[#1A1A1A] hover:text-white px-6 py-3 font-mono text-[10px] uppercase tracking-wider transition-colors w-full">
+            className="group inline-flex items-center justify-between gap-2 self-start lg:self-auto rounded-4xl border border-[#1A1A1A]/15 bg-[#F3F1ED] hover:bg-[#1A1A1A] hover:text-white px-6 py-4 font-mono text-[10px] uppercase tracking-wider transition-colors w-full">
             <span>VIEW ALL WORK &amp; DEMOS</span>
             <LuArrowUpRight className="w-4 h-4 text-[#F98B1D]" />
           </Link>
@@ -269,19 +269,19 @@ export default function WhySyncxel() {
               </div>
             </div>
 
-            <div className="lg:col-span-5 flex flex-col sm:flex-row lg:flex-col justify-end gap-3 lg:border-l lg:border-[#1A1A1A]/10 lg:pl-8">
+            <div className="lg:col-span-5 flex flex-col sm:flex-row lg:flex-col justify-end gap-x-3 gap-y-2 lg:border-l lg:border-[#1A1A1A]/10 lg:pl-8">
               <Link
                 to="/projects"
-                className="group inline-flex items-center justify-between rounded-3xl bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-mono text-[11px] uppercase tracking-wider pl-6 pr-1.5 py-1.5 transition-colors">
+                className="group inline-flex items-center justify-between rounded-4xl bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-mono text-[11px] uppercase tracking-wider pl-6 pr-1.5 py-2 transition-colors">
                 <span>EXPLORE DEMO DETAILS</span>
-                <span className="w-8 h-8 rounded-4xl bg-white flex items-center justify-center text-[#1A1A1A] transition-transform group-hover:translate-x-0.5">
+                <span className="w-10 h-10 rounded-4xl bg-white flex items-center justify-center text-[#1A1A1A] transition-transform group-hover:translate-x-0.5">
                   <LuChevronsRight className="w-4 h-4" />
                 </span>
               </Link>
 
               <Link
                 to="/services"
-                className="inline-flex items-center justify-center gap-3.5 rounded-xl border border-[#1A1A1A]/15 bg-[#E4E2DF] hover:bg-[#1A1A1A] hover:text-white px-4 py-3 text-xs font-bold transition-colors">
+                className="inline-flex items-center justify-center gap-3.5 rounded-xl border border-[#1A1A1A]/15 bg-[#dff7dc] hover:bg-[#1A1A1A] hover:text-white px-4 py-3 text-xs font-bold transition-colors">
                 <FaWhatsapp className="w-5 h-6 text-[#25D366] text-center" />
                 <span>Request This Storefront For Your Brand</span>
               </Link>
@@ -315,7 +315,7 @@ export default function WhySyncxel() {
                     {pillar.title}
                   </h3>
 
-                  <p className="mt-2 text-xs leading-relaxed text-[#1A1A1A]/75">
+                  <p className="mt-2 px-2 text-xs leading-relaxed text-[#1A1A1A]/75">
                     {pillar.description}
                   </p>
                 </div>

@@ -1765,7 +1765,7 @@ export default function Footer() {
     <>
       <footer
         id="footer"
-        className="relative w-full overflow-hidden bg-[#D5D1C9] text-[#1A1A1A] border-t border-[#1A1A1A]/15 pt-24 sm:pt-28 pb-10 select-none">
+        className="relative w-full overflow-hidden bg-[#D5D1C9] text-[#1A1A1A] border-t border-[#1A1A1A]/15 pt-24 sm:pt-28 pb-10 select-none rounded-t-3xl">
         {/* TOP-CENTER STEPPED ARCHITECTURAL DOCK */}
         <div className="absolute top-0 left-1/2 -translate-x-1/2 z-20">
           <button
@@ -1849,12 +1849,12 @@ export default function Footer() {
               </div>
 
               {/* Bottom CTA + Direct Channel Bar */}
-              <div className="mt-9 pt-6 border-t border-[#1A1A1A]/10 flex flex-wrap items-center justify-between gap-2 ">
+              <div className="mt-5 pt-4 border-t border-[#1A1A1A]/10 flex flex-wrap items-center justify-between gap-2 ">
                 <Link
                   to="/contact"
-                  className="group inline-flex items-center gap-5 justify-between bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-mono text-[11px] sm:text-xs tracking-wider uppercase rounded-3xl pl-6 pr-1.5 py-2 transition-all duration-200 shadow-xs w-full">
+                  className="group inline-flex items-center gap-5 justify-between bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-mono text-[11px] sm:text-xs tracking-wider uppercase rounded-4xl pl-6 pr-1.5 py-2 transition-all duration-200 shadow-xs w-full">
                   <span>START PROJECT</span>
-                  <span className="w-8 h-8 rounded-4xl bg-white flex items-center justify-center text-[#1A1A1A] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:text-[#E0760C]">
+                  <span className="w-10 h-10 rounded-4xl bg-white flex items-center justify-center text-[#1A1A1A] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:text-[#E0760C]">
                     <LuChevronsRight className="w-4 h-4 " />
                   </span>
                 </Link>
@@ -1863,7 +1863,7 @@ export default function Footer() {
                 <button
                   type="button"
                   onClick={handleCopyEmail}
-                  className="group inline-flex items-center gap-2.5 rounded-xl border border-[#1A1A1A]/14 bg-[#E4E2DF] hover:bg-[#1A1A1A] hover:text-white px-4 py-2.5 text-xs font-mono text-[#1A1A1A] transition-colors cursor-pointer"
+                  className="group inline-flex items-center gap-2.5 rounded-xl border border-[#1A1A1A]/14 bg-[#E4E2DF] hover:bg-[#1A1A1A] hover:text-white px-4 py-2.5 text-xs font-mono text-[#1A1A1A] transition-colors cursor-pointer w-full"
                   title="Click to copy studio email">
                   <span>{STUDIO_CONFIG.email}</span>
                   {copiedEmail ? (

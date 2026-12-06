@@ -401,16 +401,16 @@ export default function AgencyHub() {
                       href={actionHref}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="group w-full inline-flex items-center justify-between rounded-3xl bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] text-[11px] uppercase tracking-wider pl-6 pr-1.5 py-1.5 transition-colors duration-150">
+                      className="group w-full inline-flex items-center justify-between rounded-4xl bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] text-[11px] uppercase tracking-wider pl-6 pr-1.5 py-2 transition-colors duration-150">
                       <span>{option.ctaText}</span>
-                      <span className="w-8 h-8 rounded-3xl bg-white flex items-center justify-center text-[#1A1A1A] transition-transform group-hover:translate-x-0.5">
+                      <span className="w-10 h-10 rounded-3xl bg-white flex items-center justify-center text-[#1A1A1A] transition-transform group-hover:translate-x-0.5">
                         <LuChevronsRight className="w-4 h-4" />
                       </span>
                     </a>
                   ) : (
                     <Link
                       to={actionHref}
-                      className="group w-full inline-flex items-center justify-between rounded-3xl border border-[#1A1A1A]/15 bg-[#E4E2DF] hover:bg-[#1A1A1A] hover:text-white text-[#1A1A1A] text-[11px] uppercase tracking-wider px-6 py-3 transition-colors duration-150">
+                      className="group w-full inline-flex items-center justify-between rounded-4xl border border-[#1A1A1A]/15 bg-[#E4E2DF] hover:bg-[#1A1A1A] hover:text-white text-[#1A1A1A] text-[11px] uppercase tracking-wider px-6 py-4 transition-colors duration-150">
                       <span>{option.ctaText}</span>
                       <LuArrowUpRight className="w-4 h-4 text-[#F98B1D] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                     </Link>
