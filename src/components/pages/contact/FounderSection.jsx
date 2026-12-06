@@ -42,6 +42,9 @@ export default function FounderSection() {
 
   const linkedinProfile =
     STUDIO_CONFIG.linkedinUrl || "https://www.linkedin.com/in/lakshan-sandeepa";
+  const linkedinRecomendation =
+    STUDIO_CONFIG.linkedinUrl ||
+    "https://www.linkedin.com/in/lakshan-beast/details/recommendations/";
 
   return (
     <section
@@ -218,7 +221,7 @@ export default function FounderSection() {
             </div>
 
             <a
-              href={linkedinProfile}
+              href={linkedinRecomendation}
               target="_blank"
               rel="noopener noreferrer"
               className="text-xs font-semibold text-[#1A1A1A]/75 hover:text-[#0A66C2] underline decoration-[#F98B1D] underline-offset-4 text-center">
