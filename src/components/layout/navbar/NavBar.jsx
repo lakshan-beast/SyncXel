@@ -20,7 +20,7 @@ import { LuCode } from "react-icons/lu";
 import { FaWhatsapp, FaTelegram } from "react-icons/fa6";
 import { STUDIO_CONFIG, getWhatsAppLink } from "../../../data/siteData";
 
-import GitHubStarButton from "../../common/GitHubStarButton";
+// import GitHubStarButton from "../../common/GitHubStarButton";
 
 const STUDIO_LINKS = [
   { label: "Home", path: "/", icon: LuLayoutGrid },
@@ -117,8 +117,8 @@ const NavBar = () => {
         }`}>
         <div className="max-w-full mx-auto px-5 sm:px-10 lg:px-14 flex items-start justify-between">
           {/* TOP-LEFT: Syncxel Dual-Block Brand Lockup */}
-          <div className="flex gap-3 ">
-            <div className="flex gap-2">
+          {/* <div className="flex gap-3 "> */}
+            {/* <div className="flex gap-2"> */}
               <Link
                 to="/"
                 className="group inline-flex items-center gap-3 select-none focus:outline-none"
@@ -156,10 +156,10 @@ const NavBar = () => {
                   </span>
                 </div>
               </Link>
-            </div>
+            {/* </div> */}
 
-            <GitHubStarButton className="h-11 shrink-0 self-start sm:self-auto" />
-          </div>
+            {/* <GitHubStarButton className="h-11 shrink-0 self-start sm:self-auto" /> */}
+          {/* </div> */}
 
           {/* TOP-RIGHT: Reference-Exact Stacked Control Dock + Expandable Quick Pill */}
           <div className="flex items-start gap-2.5">
