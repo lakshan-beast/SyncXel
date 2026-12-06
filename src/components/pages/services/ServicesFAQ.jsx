@@ -381,8 +381,8 @@ export default function ServicesFAQ() {
                       animate={{ height: "auto", opacity: 1 }}
                       exit={{ height: 0, opacity: 0 }}
                       transition={{ duration: 0.22, ease: "easeOut" }}
-                      className="overflow-hidden">
-                      <div className="px-5 sm:px-6 pb-5 sm:pb-6 pt-1 border-t border-[#1A1A1A]/8 text-xs sm:text-sm leading-relaxed text-[#1A1A1A]/75">
+                      className="overflow-hidden px-2 text-center">
+                      <div className="px-6 sm:px-6 pb-5 sm:pb-6 pt-1 border-t border-[#1A1A1A]/8 text-xs sm:text-sm leading-relaxed text-[#1A1A1A]/75">
                         {item.a}
                       </div>
                     </motion.div>

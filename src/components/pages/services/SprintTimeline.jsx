@@ -54,7 +54,7 @@ export default function SprintTimeline() {
               <span className="font-mono text-xs tracking-[0.2em] text-[#1A1A1A]/65">
                 03 // EXECUTION WORKFLOW
               </span>
-              <span className="font-pixel text-[9px] uppercase tracking-wider px-2 py-0.5 rounded bg-[#F98B1D] text-[#1A1A1A]">
+              <span className="font-mono text-[9px] uppercase tracking-wider px-2 py-0.5 rounded bg-[#F98B1D] text-[#1A1A1A]">
                 10-DAY SOLO SPRINT
               </span>
             </div>
@@ -74,7 +74,7 @@ export default function SprintTimeline() {
         </div>
 
         {/* 6-Step Sprint Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-3 gap-y-2">
           {SPRINT_STEPS.map((item, idx) => (
             <motion.div
               key={item.day}
@@ -85,7 +85,7 @@ export default function SprintTimeline() {
               className="rounded-2xl border border-[#1A1A1A]/12 bg-[#F3F1ED] p-6 flex flex-col justify-between">
               <div>
                 <div className="flex items-center justify-between mb-4">
-                  <span className="rounded-lg bg-[#1A1A1A] px-2.5 py-1 font-pixel text-[10px] tracking-wider text-[#F98B1D]">
+                  <span className="rounded-lg bg-[#1A1A1A] px-3.5 py-1 font-mono text-[10px] tracking-wider text-[#F98B1D]">
                     {item.day}
                   </span>
                   <span className="font-mono text-xs font-bold text-[#1A1A1A]/40">
@@ -97,7 +97,7 @@ export default function SprintTimeline() {
                   {item.title}
                 </h3>
 
-                <p className="mt-2.5 text-xs sm:text-[13px] leading-relaxed text-[#1A1A1A]/75">
+                <p className="mt-2.5 px-2 text-xs sm:text-[13px] leading-relaxed text-[#1A1A1A]/75">
                   {item.description}
                 </p>
               </div>
@@ -109,7 +109,7 @@ export default function SprintTimeline() {
         <div className="mt-8 rounded-2xl border border-[#1A1A1A] bg-[#1A1A1A] p-6 sm:p-8 text-white">
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
             <div>
-              <span className="font-pixel text-[10px] uppercase tracking-wider text-[#F98B1D]">
+              <span className="font-mono text-[10px] uppercase tracking-wider text-[#F98B1D]">
                 INCLUDED IN EVERY HANDOVER KIT
               </span>
               <h3 className="mt-1 text-lg sm:text-xl font-bold tracking-tight">
