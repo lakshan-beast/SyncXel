@@ -594,7 +594,7 @@ function TechnologyCard({ technology }) {
   const Icon = technology.icon;
 
   return (
-    <div className="group flex min-w-[180px] sm:min-w-[196px] items-center gap-3.5 rounded-xl border border-[#1A1A1A]/10 bg-[#ECEAE7] px-4 py-3 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#F98B1D] hover:bg-white shadow-[0_1px_2px_rgba(26,26,26,0.03)]">
+    <div className="group flex min-w-[220px] sm:min-w-[196px] items-center gap-3.5 rounded-xl border border-[#1A1A1A]/10 bg-[#ECEAE7] px-4 py-3 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#F98B1D] hover:bg-white shadow-[0_1px_2px_rgba(26,26,26,0.03)]">
       <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-[#1A1A1A]/8 bg-[#E4E2DF] text-[#1A1A1A]/80 transition-all duration-200 group-hover:border-[#e27100] group-hover:text-[#1A1A1A] group-hover:bg-[#F98B1D]">
         <Icon aria-hidden="true" focusable="false" className="h-4 w-4" />
       </div>
@@ -623,12 +623,12 @@ export default function TechStack() {
         <div>
           <div className="inline-flex items-center gap-2">
             <span className="h-2 w-2 rounded-xs bg-[#F98B1D]" />
-            <span className="font-pixel text-[10px] uppercase tracking-wider text-[#1A1A1A]/75">
+            <span className="font-mono text-[10px] uppercase tracking-wider text-[#1A1A1A]/75">
               TECHNOLOGY ECOSYSTEM
             </span>
           </div>
           <h2 className="mt-1.5 text-lg sm:text-xl font-bold tracking-tight text-[#1A1A1A]">
-            Engineered with modern, production-grade web standards.
+            Engineered with modern, Production-grade web standards.
           </h2>
         </div>
 
