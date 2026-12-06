@@ -1918,7 +1918,7 @@ const Hero = () => {
       {/* LAYER 1: Giant White Pixel-Block Watermark Typography ("Syncxel" & "Studio") */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 z-0 flex flex-col justify-between max-w-[1440px] mx-auto px-4 sm:px-10 pt-24 pb-40 md:py-34">
+        className="pointer-events-none absolute inset-0 z-0 flex flex-col justify-between max-w-[1440px] mx-auto px-4 sm:px-10 pt-28 pb-60 md:py-34">
         {/* Left-Center "Syncxel" */}
         <motion.div
           initial={{ opacity: 0, x: -24 }}
@@ -2046,8 +2046,8 @@ const Hero = () => {
           animate={{ opacity: 1 }}
           transition={{ duration: 0.7, delay: 0.25 }}
           className="hidden md:block self-end max-w-[230px] mr-4 lg:mr-10 my-auto">
-          <p className="text-xs lg:text-[13px] leading-relaxed text-[#1A1A1A]/80 font-medium">
-            From idea to scalable product — we build with precision.
+          <p className="text-xs lg:text-[13px] leading-relaxed text-[#1A1A1A]/80">
+            From idea to scalable product — We build with precision.
           </p>
         </motion.div>
 
@@ -2063,7 +2063,7 @@ const Hero = () => {
             React UI systems for developers.
           </p>
 
-          <div className="flex flex-wrap items-center gap-3">
+          <div className="flex flex-wrap items-center justify-center sm:justify-normal gap-x-3 gap-y-2">
             {/* Primary Tangerine CTA with Inner White Arrow Square */}
             <a
               href={quoteWhatsAppUrl}
