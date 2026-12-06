@@ -263,7 +263,7 @@ export default function ContactHeader() {
           </p>
 
           {/* Status Metadata Strip */}
-          <div className="mt-8 pt-6 border-t border-[#1A1A1A]/10 flex flex-wrap items-center gap-5 text-xs font-mono text-[#1A1A1A]/75">
+          <div className="mt-8 pt-6 border-t border-[#1A1A1A]/10 flex flex-wrap items-center gap-x-3 gap-y-2 text-xs font-mono text-[#1A1A1A]/75">
             <span className="inline-flex items-center gap-2">
               <LuMapPin className="w-4 h-4 text-[#F98B1D]" />
               {STUDIO_CONFIG.location} (UTC+5:30)

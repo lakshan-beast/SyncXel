@@ -41,7 +41,7 @@ export default function FounderSection() {
   const [imgError, setImgError] = useState(false);
 
   const linkedinProfile =
-    STUDIO_CONFIG.linkedinUrl || "https://www.linkedin.com/";
+    STUDIO_CONFIG.linkedinUrl || "https://www.linkedin.com/in/lakshan-sandeepa";
 
   return (
     <section
@@ -55,7 +55,7 @@ export default function FounderSection() {
               <span className="font-mono text-xs tracking-[0.2em] text-[#1A1A1A]/65">
                 02 // STUDIO LEADERSHIP
               </span>
-              <span className="font-pixel text-[9px] uppercase tracking-wider px-2 py-0.5 rounded bg-[#1A1A1A] text-[#F98B1D]">
+              <span className="font-mono text-[9px] uppercase tracking-wider px-2 py-0.5 rounded bg-[#1A1A1A] text-[#F98B1D]">
                 FOUNDER LED
               </span>
             </div>
@@ -72,7 +72,7 @@ export default function FounderSection() {
             href={linkedinProfile}
             target="_blank"
             rel="noopener noreferrer"
-            className="group inline-flex items-center gap-2 self-start lg:self-auto rounded-xl bg-[#0A66C2] hover:bg-[#004182] text-white px-4 py-3 text-xs font-semibold transition-colors shadow-2xs">
+            className="group inline-flex items-center gap-6 self-start lg:self-auto rounded-xl bg-[#0A66C2] hover:bg-[#004182] text-white px-4 py-3 text-xs font-semibold transition-colors shadow-2xs">
             <FaLinkedin className="w-4 h-4" />
             <span>Write a Recommendation on LinkedIn</span>
             <LuArrowUpRight className="w-4 h-4" />
@@ -85,11 +85,11 @@ export default function FounderSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.45 }}
-          className="rounded-2xl border border-[#1A1A1A]/14 bg-[#F3F1ED] p-6 sm:p-9 lg:p-10 shadow-[0_2px_12px_rgba(26,26,26,0.04)]">
+          className="rounded-2xl border border-[#1A1A1A]/14 bg-[#F3F1ED] p-0 shadow-[0_2px_12px_rgba(26,26,26,0.04)]">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             {/* Founder Portrait / Architectural Monogram Block (4 Cols) */}
             <div className="lg:col-span-4">
-              <div className="relative rounded-2xl border border-[#1A1A1A]/12 bg-[#1A1A1A] overflow-hidden aspect-[4/3] lg:aspect-square flex flex-col items-center justify-center p-6 text-white">
+              <div className="relative rounded-2xl border-none border-[#1A1A1A]/12 bg-[#1A1A1A] overflow-hidden aspect-[4/3] lg:aspect-square flex flex-col items-center justify-center p-6 text-white">
                 {/* Save your photo as public/founder.jpg to display it automatically */}
                 {!imgError ? (
                   <img
@@ -115,12 +115,12 @@ export default function FounderSection() {
                 )}
 
                 {/* Bottom Verified Badge Overlay */}
-                <div className="absolute bottom-3 left-3 right-3 rounded-xl bg-[#1A1A1A]/90 backdrop-blur-xs border border-white/10 px-3.5 py-2 flex items-center justify-between text-xs">
+                <div className="absolute bottom-3 left-3 right-3 rounded-3xl bg-[#1A1A1A]/90 backdrop-blur-xs border border-white/10 px-6 py-2 flex items-center justify-between text-xs">
                   <span className="font-mono text-[10px] text-[#E4E2DF]">
                     KANDY, SRI LANKA
                   </span>
-                  <span className="inline-flex items-center gap-1 font-pixel text-[9px] text-[#F98B1D]">
-                    <LuBadgeCheck className="w-3.5 h-3.5" />
+                  <span className="inline-flex items-center gap-2 font-mono text-[9px] text-[#F98B1D]">
+                    <LuBadgeCheck className="w-3.5 h-3.5 animate-pulse" />
                     VERIFIED
                   </span>
                 </div>
@@ -165,7 +165,7 @@ export default function FounderSection() {
                 ].map((skill) => (
                   <span
                     key={skill}
-                    className="inline-flex items-center gap-1.5 rounded-lg border border-[#1A1A1A]/10 bg-[#E4E2DF] px-3 py-1.5 font-mono text-[11px] font-semibold text-[#1A1A1A]">
+                    className="inline-flex items-center gap-3.5 rounded-lg border border-[#1A1A1A]/10 bg-[#E4E2DF] px-3 py-1.5  text-[11px] font-semibold text-[#1A1A1A]">
                     <LuCode className="w-3.5 h-3.5 text-[#F98B1D]" />
                     {skill}
                   </span>
@@ -173,12 +173,12 @@ export default function FounderSection() {
               </div>
 
               {/* Founder Social & Portfolio Links */}
-              <div className="pt-3 border-t border-[#1A1A1A]/10 flex flex-wrap items-center gap-3">
+              <div className="pt-3 border-t border-[#1A1A1A]/10 flex flex-wrap items-center gap-2">
                 <a
                   href={linkedinProfile}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl bg-[#1A1A1A] hover:bg-[#0A66C2] text-white px-4 py-2.5 text-xs font-semibold transition-colors">
+                  className="inline-flex items-center gap-4 rounded-xl bg-[#1A1A1A] hover:bg-[#0A66C2] text-white px-6 py-2.5 text-xs font-semibold transition-colors">
                   <FaLinkedin className="w-4 h-4" />
                   <span>LinkedIn Profile</span>
                   <LuArrowUpRight className="w-3.5 h-3.5" />
@@ -188,7 +188,7 @@ export default function FounderSection() {
                   href="https://github.com/lakshan-beast"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl border border-[#1A1A1A]/15 bg-[#E4E2DF] hover:bg-white text-[#1A1A1A] px-4 py-2.5 text-xs font-semibold transition-colors">
+                  className="inline-flex items-center gap-4 rounded-xl border border-[#1A1A1A]/15 bg-[#E4E2DF] hover:bg-white text-[#1A1A1A] px-6 py-2.5 text-xs font-semibold transition-colors">
                   <FaGithub className="w-4 h-4" />
                   <span>GitHub</span>
                 </a>
@@ -197,7 +197,7 @@ export default function FounderSection() {
                   href="https://lakshan-sandeepa-dev.vercel.app"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl border border-[#1A1A1A]/15 bg-[#E4E2DF] hover:bg-white text-[#1A1A1A] px-4 py-2.5 text-xs font-semibold transition-colors">
+                  className="inline-flex items-center gap-4 rounded-xl border border-[#1A1A1A]/15 bg-[#E4E2DF] hover:bg-white text-[#1A1A1A] px-6 py-2.5 text-xs font-semibold transition-colors">
                   <LuSparkles className="w-4 h-4 text-[#F98B1D]" />
                   <span>Developer Portfolio</span>
                   <LuArrowUpRight className="w-3.5 h-3.5" />
@@ -208,7 +208,7 @@ export default function FounderSection() {
         </motion.div>
 
         {/* LINKEDIN RECOMMENDATIONS DISPLAY */}
-        <div className="space-y-5">
+        <div className="space-y-5 pt-4">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div className="flex items-center gap-2.5">
               <FaLinkedin className="w-4 h-4 text-[#0A66C2]" />
@@ -226,38 +226,38 @@ export default function FounderSection() {
             </a>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 max-w-6xl mx-auto pt-4">
             {LINKEDIN_RECOMMENDATIONS.map((rec) => (
               <div
                 key={rec.id}
                 className="rounded-2xl border border-[#1A1A1A]/12 bg-[#F3F1ED] p-6 flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-4">
-                    <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#E4E2DF] text-[#F98B1D]">
-                      <LuQuote className="w-4 h-4" />
+                    <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#E4E2DF] text-[#F98B1D] p-1">
+                      <LuQuote className="w-8 h-8" />
                     </span>
 
                     <a
                       href={linkedinProfile}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 rounded-lg bg-[#0A66C2]/10 hover:bg-[#0A66C2] text-[#0A66C2] hover:text-white px-2.5 py-1 font-mono text-[10px] font-bold transition-colors">
+                      className="inline-flex items-center gap-3 rounded-lg bg-[#0A66C2]/10 hover:bg-[#0A66C2] text-[#0A66C2] hover:text-white px-2.5 py-1 font-mono text-[10px] font-bold transition-colors">
                       <FaLinkedin className="w-3 h-3" />
-                      <span>LINKEDIN</span>
+                      <span>Linkedin</span>
                     </a>
                   </div>
 
-                  <p className="text-xs sm:text-sm leading-relaxed text-[#1A1A1A]/85 italic">
+                  <p className="px-3 text-center text-xs sm:text-sm leading-relaxed text-[#1A1A1A]/85 italic">
                     &ldquo;{rec.quote}&rdquo;
                   </p>
                 </div>
 
-                <div className="mt-5 pt-4 border-t border-[#1A1A1A]/10 flex items-center justify-between gap-2">
+                <div className="mt-5 px-2 pt-4 border-t border-[#1A1A1A]/10 flex items-center justify-between gap-2">
                   <div>
                     <p className="text-xs font-bold text-[#1A1A1A]">
                       {rec.name}
                     </p>
-                    <p className="text-[11px] text-[#1A1A1A]/65">{rec.role}</p>
+                    <p className="text-[11px] px-1 text-[#1A1A1A]/65">{rec.role}</p>
                   </div>
                   <span className="font-mono text-[10px] text-[#1A1A1A]/55">
                     {rec.date}

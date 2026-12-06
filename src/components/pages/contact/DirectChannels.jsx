@@ -52,14 +52,14 @@ export default function DirectChannels() {
       {/* 1-TAP ZERO-TYPING SCENARIO LAUNCHER */}
       <div className="rounded-2xl border border-[#1A1A1A] bg-[#1A1A1A] p-6 sm:p-7 text-white shadow-md">
         <div className="flex items-center justify-between gap-2 mb-3">
-          <span className="inline-flex items-center gap-1.5 font-pixel text-[10px] uppercase tracking-wider text-[#F98B1D]">
+          <span className="inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-wider text-[#F98B1D]">
             <LuZap className="w-3.5 h-3.5" />
             1-TAP INSTANT CHAT (NO TYPING)
           </span>
           <span className="font-mono text-[10px] text-white/55">WHATSAPP</span>
         </div>
 
-        <p className="text-xs text-[#E4E2DF]/80 leading-relaxed mb-4">
+        <p className="text-xs text-[#E4E2DF]/80 leading-relaxed mb-8">
           In a hurry? Tap the option that matches you—your message is already
           written and ready to send:
         </p>
@@ -80,12 +80,12 @@ export default function DirectChannels() {
       </div>
 
       {/* DIRECT CHANNELS & 1-CLICK COPY */}
-      <div className="rounded-2xl border border-[#1A1A1A]/12 bg-[#F3F1ED] p-6 sm:p-7 space-y-4">
+      <div className="rounded-2xl border border-[#1A1A1A]/12 bg-[#F3F1ED] p-6 sm:p-7 space-y-2 sm:space-y-3">
         <span className="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-[#1A1A1A]/65 block">
           DIRECT CHANNELS &amp; QUICK COPY
         </span>
 
-        <div className="grid grid-cols-2 gap-2.5">
+        <div className="grid grid-cols-2 gap-1">
           <a
             href={getWhatsAppLink("Hi Syncxel Studio!")}
             target="_blank"

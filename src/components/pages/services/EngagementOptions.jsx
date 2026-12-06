@@ -316,7 +316,7 @@ export default function EngagementOptions() {
 
                       <Link
                         to="/contact?option=custom-vision"
-                        className="w-full inline-flex items-center justify-center gap-5 rounded-4xl border border-white/15 bg-white/[0.06] hover:bg-white/[0.12] py-2.5 font-mono text-[11px] font-semibold text-white/85 transition-colors">
+                        className="w-full inline-flex items-center justify-center gap-5 rounded-4xl border border-white/15 bg-white/[0.06] hover:bg-white/[0.12] py-3 font-mono text-[11px] font-semibold text-white/85 transition-colors">
                         <span>Or Fill Project Brief Form</span>
                         <LuArrowUpRight className="w-3.5 h-3.5 text-[#F98B1D]" />
                       </Link>

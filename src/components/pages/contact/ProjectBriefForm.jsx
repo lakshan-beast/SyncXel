@@ -201,26 +201,26 @@ export default function ProjectBriefForm() {
         </div>
 
         {/* Action Dispatch Buttons */}
-        <div className="pt-2 space-y-3">
+        <div className="pt-2 space-y-2">
           <a
             href={whatsappBriefUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="group w-full inline-flex items-center justify-between rounded-xl bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-pixel text-[11px] sm:text-xs uppercase tracking-wider pl-4 pr-1.5 py-2 transition-colors shadow-xs">
+            className="group w-full inline-flex items-center justify-between rounded-4xl bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] text-[11px] sm:text-xs uppercase tracking-wider pl-6 pr-1.5 py-2 transition-colors shadow-xs">
             <span className="flex items-center gap-2">
               <FaWhatsapp className="w-4 h-4" />
               <span>SEND BRIEF VIA WHATSAPP</span>
             </span>
-            <span className="w-8 h-8 rounded-lg bg-white flex items-center justify-center text-[#1A1A1A] transition-transform group-hover:translate-x-0.5">
+            <span className="w-8 h-8 rounded-4xl bg-white flex items-center justify-center text-[#1A1A1A] transition-transform group-hover:translate-x-0.5">
               <LuChevronsRight className="w-4 h-4" />
             </span>
           </a>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-3 gap-y-2">
             <button
               type="button"
               onClick={handleTelegramSend}
-              className="inline-flex items-center justify-center gap-2 rounded-xl border border-[#1A1A1A]/14 bg-[#E4E2DF] hover:bg-[#1A1A1A] hover:text-white py-3 px-4 text-xs font-semibold text-[#1A1A1A] transition-colors cursor-pointer">
+              className="inline-flex items-center justify-between gap-2 rounded-xl border border-[#1A1A1A]/14 bg-[#E4E2DF] hover:bg-[#1A1A1A] hover:text-white py-3 px-4 text-xs font-semibold text-[#1A1A1A] transition-colors cursor-pointer">
               {copiedTg ? (
                 <>
                   <LuCheck className="w-4 h-4 text-[#F98B1D]" />
@@ -236,7 +236,7 @@ export default function ProjectBriefForm() {
 
             <a
               href={mailtoUrl}
-              className="inline-flex items-center justify-center gap-2 rounded-xl border border-[#1A1A1A]/14 bg-[#E4E2DF] hover:bg-[#1A1A1A] hover:text-white py-3 px-4 text-xs font-semibold text-[#1A1A1A] transition-colors">
+              className="inline-flex items-center justify-between gap-2 rounded-xl border border-[#1A1A1A]/14 bg-[#E4E2DF] hover:bg-[#1A1A1A] hover:text-white py-3 px-4 text-xs font-semibold text-[#1A1A1A] transition-colors">
               <LuMail className="w-4 h-4 text-[#F98B1D]" />
               <span>Send via Email</span>
             </a>
