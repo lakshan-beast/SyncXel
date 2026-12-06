@@ -229,7 +229,7 @@ export default function WhySyncxel() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="rounded-2xl border border-[#1A1A1A]/14 bg-[#F3F1ED] p-6 sm:p-9 lg:p-10 shadow-[0_2px_12px_rgba(26,26,26,0.04)] max-w-6xl mx-auto">
+          className="rounded-2xl border border-[#1A1A1A]/14 bg-[#F3F1ED] p-6 sm:p-9 lg:p-10 shadow-[0_2px_12px_rgba(26,26,26,0.04)] max-w-5xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center ">
             <div className="lg:col-span-7 space-y-4">
               <div className="flex flex-wrap items-center gap-2.5">

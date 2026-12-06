@@ -1838,7 +1838,7 @@ export default function Footer() {
                   </p>
                 </div>
 
-                <p className="mt-6 max-w-md text-xs sm:text-sm leading-relaxed text-[#1A1A1A]/75">
+                <p className="mt-6 max-w-lg text-xs sm:text-sm leading-relaxed text-[#1A1A1A]/75">
                   Custom fashion &amp; brand storefronts, live customizable
                   demos, and modular React + Tailwind UI kits engineered by{" "}
                   <span className="font-semibold text-[#1A1A1A]">
@@ -1849,12 +1849,12 @@ export default function Footer() {
               </div>
 
               {/* Bottom CTA + Direct Channel Bar */}
-              <div className="mt-5 pt-4 border-t border-[#1A1A1A]/10 flex flex-wrap items-center justify-between sm:justify-normal gap-2 ">
+              <div className="mt-3 pt-4 border-t border-[#1A1A1A]/10 flex flex-wrap items-center justify-between sm:justify-normal gap-2 ">
                 <Link
                   to="/contact"
-                  className="group inline-flex items-center gap-5 justify-between bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-mono text-[11px] sm:text-xs tracking-wider uppercase rounded-4xl pl-6 pr-1.5 py-2 transition-all duration-200 shadow-xs w-full sm:w-fit">
+                  className="group inline-flex items-center gap-5 justify-between bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-mono text-[11px] sm:text-xs tracking-wider uppercase rounded-4xl pl-6 pr-1.5 py-2 sm:py-1 sm:pr-1 transition-all duration-200 shadow-xs w-full sm:w-fit">
                   <span>START PROJECT</span>
-                  <span className="w-10 h-10 rounded-4xl bg-white flex items-center justify-center text-[#1A1A1A] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:text-[#E0760C]">
+                  <span className="w-10 h-10 sm:w-9 sm:h-9 rounded-4xl bg-white flex items-center justify-center text-[#1A1A1A] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:text-[#E0760C]">
                     <LuChevronsRight className="w-4 h-4 " />
                   </span>
                 </Link>
@@ -1863,7 +1863,7 @@ export default function Footer() {
                 <button
                   type="button"
                   onClick={handleCopyEmail}
-                  className="group inline-flex items-center justify-between gap-3.5 rounded-xl border border-[#1A1A1A]/14 bg-[#E4E2DF] hover:bg-[#1A1A1A] hover:text-white px-4 py-3 sm:py-4 text-xs font-mono text-[#1A1A1A] transition-colors cursor-pointer w-full sm:w-fit"
+                  className="group inline-flex items-center justify-between gap-3.5 rounded-xl border border-[#1A1A1A]/14 bg-[#E4E2DF] hover:bg-[#1A1A1A] hover:text-white px-4 py-3 sm:py-2.5 text-xs font-mono text-[#1A1A1A] transition-colors cursor-pointer w-full sm:w-fit"
                   title="Click to copy studio email">
                   <span>{STUDIO_CONFIG.email}</span>
                   {copiedEmail ? (
