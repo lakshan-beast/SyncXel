@@ -44,7 +44,7 @@ export default function FounderSection() {
     STUDIO_CONFIG.linkedinUrl || "https://www.linkedin.com/in/lakshan-sandeepa";
   const linkedinRecomendation =
     STUDIO_CONFIG.linkedinUrl ||
-    "https://www.linkedin.com/in/lakshan-beast/details/recommendations/";
+    "https://www.linkedin.com/in/lakshan-sandeepa/details/recommendations/";
 
   return (
     <section
