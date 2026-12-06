@@ -1897,28 +1897,28 @@ const Hero = () => {
   return (
     <section
       id="hero"
-      className="relative min-h-screen w-full overflow-hidden bg-[#E4E2DF] text-[#1A1A1A] flex flex-col justify-between pt-24 pb-20 md:pt-28 md:pb-16 px-5 sm:px-10 lg:px-14 select-none">
+      className="relative min-h-screen w-full overflow-hidden bg-[#E4E2DF] text-[#1A1A1A] flex flex-col justify-between pt-28 pb-20 md:pt-32 md:pb-16 px-5 sm:px-10 lg:px-14 select-none">
       {/* Subtle Architectural Corner Pixel Blocks (Background Texture) */}
       <div className="pointer-events-none absolute inset-0 overflow-hidden opacity-45">
         <div className="absolute top-16 left-8 grid grid-cols-3 gap-1">
-          <span className="w-6 h-6 bg-[#D6D3CD]" />
+          <span className="w-6 h-6 bg-[#d6d1c8]" />
           <span className="w-6 h-6 bg-transparent" />
           <span className="w-6 h-6 bg-[#DCD9D3]" />
           <span className="w-6 h-6 bg-transparent" />
-          <span className="w-6 h-6 bg-[#D6D3CD]" />
+          <span className="w-6 h-6 bg-[#dad3c6]" />
         </div>
         <div className="absolute bottom-24 right-8 grid grid-cols-3 gap-1">
           <span className="w-6 h-6 bg-transparent" />
-          <span className="w-6 h-6 bg-[#D6D3CD]" />
-          <span className="w-6 h-6 bg-[#DCD9D3]" />
-          <span className="w-6 h-6 bg-[#D6D3CD]" />
+          <span className="w-6 h-6 bg-[#cec6b7]" />
+          <span className="w-6 h-6 bg-[#e4ddcf]" />
+          <span className="w-6 h-6 bg-[#c0bcb3]" />
         </div>
       </div>
 
       {/* LAYER 1: Giant White Pixel-Block Watermark Typography ("Syncxel" & "Studio") */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 z-0 flex flex-col justify-between max-w-[1540px] mx-auto px-4 sm:px-10 pt-24 pb-60 md:py-34">
+        className="pointer-events-none absolute inset-0 z-0 flex flex-col justify-between max-w-[1440px] mx-auto px-4 sm:px-10 pt-24 pb-40 md:py-34">
         {/* Left-Center "Syncxel" */}
         <motion.div
           initial={{ opacity: 0, x: -24 }}
@@ -1948,7 +1948,7 @@ const Hero = () => {
           initial={{ opacity: 0, scale: 0.94, y: 18 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
           transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
-          className="relative w-[120vw] sm:w-[82vw] md:w-[72vw] lg:w-[74vw] max-w-[1040px] flex items-center justify-center">
+          className="relative w-[140vw] sm:w-[82vw] md:w-[72vw] lg:w-[74vw] max-w-[1040px] flex items-center justify-center">
           {/* Floating subtle idle motion */}
           {/* <motion.img
             src={hero3dImg}
@@ -2019,7 +2019,7 @@ const Hero = () => {
               aria-hidden="true"
               className="grid grid-cols-3 gap-0.5 mb-2 self-center">
               <span className="w-2.5 h-2.5 bg-transparent" />
-              <span className="w-2.5 h-2.5 bg-[#C5C2BC]" />
+              <span className="w-2.5 h-2.5 bg-[#cac4b7]" />
               <span className="w-2.5 h-2.5 bg-transparent" />
               <span className="w-2.5 h-2.5 bg-[#C5C2BC]" />
               <span className="w-2.5 h-2.5 bg-[#C5C2BC]" />
@@ -2033,7 +2033,7 @@ const Hero = () => {
               <span className="text-4xl lg:text-5xl font-normal tracking-tight text-[#1A1A1A]">
                 100+
               </span>
-              <span className="font-pixel text-[10px] sm:text-xs tracking-wider uppercase text-[#1A1A1A]/80">
+              <span className="text-[10px] sm:text-xs tracking-wider uppercase text-[#1A1A1A]/80">
                 UI COMPONENTS
               </span>
             </div>
@@ -2069,9 +2069,9 @@ const Hero = () => {
               href={quoteWhatsAppUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex items-center gap-5 bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-pixe text-[11px] sm:text-xs tracking-wider uppercase rounded-3xl pl-4 pr-1.5 py-2 transition-all duration-200 shadow-sm cursor-pointer">
+              className="group inline-flex items-center gap-5 justify-between bg-[#F98B1D] hover:bg-[#ff8000] text-[#1A1A1A] font-pixe text-[11px] sm:text-xs tracking-wider uppercase rounded-3xl pl-6 pr-1.5 py-2 transition-all duration-200 shadow-sm cursor-pointer max-w-50 w-full">
               <span>GET A QUOTE</span>
-              <span className="w-7 h-7 rounded-3xl bg-white flex items-center justify-center text-[#1A1A1A] transition-transform duration-200 group-hover:translate-x-0.5">
+              <span className="w-8 h-8 rounded-3xl bg-white flex items-center justify-center text-[#1A1A1A] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:text-[#ff8000]">
                 <LuChevronsRight className="w-4 h-4" />
               </span>
             </a>
@@ -2079,7 +2079,7 @@ const Hero = () => {
             {/* Secondary Stone Button */}
             <Link
               to="/components"
-              className="inline-flex items-center justify-center bg-[#CBC8C2] hover:bg-[#BEB9B2] text-[#1A1A1A] font-pixel text-[11px] sm:text-xs tracking-wider uppercase rounded-3xl px-6 py-3 transition-colors duration-200">
+              className="inline-flex items-center justify-center bg-[#CBC8C2] hover:bg-[#BEB9B2] text-[#1A1A1A] text-[11px] sm:text-xs tracking-wider uppercase rounded-3xl px-4 py-3.5 transition-colors duration-200 max-w-50 w-full hover:shadow-md hover:scale-105">
               EXPLORE DEVHUB
             </Link>
           </div>
