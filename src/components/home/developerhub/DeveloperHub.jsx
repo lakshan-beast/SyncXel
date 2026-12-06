@@ -456,7 +456,7 @@ export default function DeveloperHub() {
         </div>
 
         {/* 4 Modular Bento Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-x-5 gap-y-2 sm:gap-6 max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-3 gap-y-2 sm:gap4 max-w-7xl mx-auto">
           {DEVHUB_MODULES.map((mod, idx) => {
             const Icon = mod.icon;
             return (
@@ -468,7 +468,7 @@ export default function DeveloperHub() {
                 transition={{ duration: 0.4, delay: idx * 0.06 }}>
                 <Link
                   to={mod.path}
-                  className="group h-full rounded-2xl border border-[#1A1A1A]/12 bg-[#F3F1ED] hover:bg-white hover:border-[#F98B1D]/50 p-8 flex flex-col justify-between transition-all duration-200 shadow-[0_2px_10px_rgba(26,26,26,0.03)]">
+                  className="group h-full rounded-2xl border-2 border-[#1A1A1A]/12 bg-[#F3F1ED] hover:bg-white hover:border-[#F98B1D]/30 p-8 flex flex-col justify-between transition-all duration-200 shadow-[0_2px_10px_rgba(26,26,26,0.1)]">
                   <div>
                     <div className="flex items-center justify-between gap-3 mb-5">
                       <div className="flex items-center gap-3">

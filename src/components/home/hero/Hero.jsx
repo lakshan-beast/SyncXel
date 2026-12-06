@@ -2063,15 +2063,15 @@ const Hero = () => {
             React UI systems for developers.
           </p>
 
-          <div className="flex flex-wrap items-center  gap-x-3 gap-y-2">
+          <div className="flex flex-wrap items-center  gap-x-2.5 gap-y-2">
             {/* Primary Tangerine CTA with Inner White Arrow Square */}
             <a
               href={quoteWhatsAppUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex items-center gap-5 justify-between bg-[#F98B1D] hover:bg-[#ff8000] text-[#1A1A1A] font-pixe text-[11px] sm:text-xs tracking-wider uppercase rounded-3xl pl-6 pr-1.5 py-2 transition-all duration-200 shadow-sm cursor-pointer max-w-50 w-full">
+              className="group inline-flex items-center gap-5 justify-between bg-[#F98B1D] hover:bg-[#ff8000] text-[#1A1A1A] font-pixe text-[11px] sm:text-xs tracking-wider uppercase rounded-3xl pl-6 pr-1.5 py-1.5 transition-all duration-200 shadow-sm cursor-pointer max-w-50 w-full">
               <span>GET A QUOTE</span>
-              <span className="w-8 h-8 rounded-3xl bg-white flex items-center justify-center text-[#1A1A1A] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:text-[#ff8000]">
+              <span className="w-9 h-9 rounded-3xl bg-white flex items-center justify-center text-[#1A1A1A] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:text-[#ff8000]">
                 <LuChevronsRight className="w-4 h-4" />
               </span>
             </a>
