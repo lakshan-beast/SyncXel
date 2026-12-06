@@ -128,7 +128,7 @@ export default function FounderSection() {
             </div>
 
             {/* Founder Bio & Credentials (8 Cols) */}
-            <div className="lg:col-span-8 space-y-5 px-3">
+            <div className="lg:col-span-8 space-y-5 py-3 px-5">
               <div>
                 <div className="flex flex-wrap items-center gap-2.5 mb-2">
                   <span className="rounded bg-[#F98B1D] px-2.5 py-0.5 font-pixel text-[9px] uppercase tracking-wider text-[#1A1A1A]">
