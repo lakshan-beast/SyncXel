@@ -148,7 +148,7 @@ const NavBar = () => {
                 </div>
 
                 <div className="flex items-baseline gap-2">
-                  <span className="text-lg sm:text-xl font-bold tracking-tight text-[#1A1A1A] uppercase">
+                  <span className="text-lg font-mono sm:text-xl font-bold tracking-tight text-[#1A1A1A] ">
                     Syncxel
                   </span>
                   <span className="font-pixel text-[10px] tracking-wider uppercase px-1.5 py-0.5 rounded bg-[#1A1A1A] text-[#E4E2DF]">
