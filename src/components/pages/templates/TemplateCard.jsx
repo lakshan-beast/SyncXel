@@ -140,7 +140,7 @@ export default function TemplateCard({ kit, index }) {
 
       {/* BOTTOM CHECKOUT & LIVE DEMO ACTIONS */}
       <div className="px-6 sm:px-8 pb-6 sm:pb-8 pt-2 space-y-3">
-        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5">
+        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-1.5">
           {/* Primary Buy Button (Lemon Squeezy) */}
           <a
             href={kit.checkoutUrl}
@@ -148,7 +148,7 @@ export default function TemplateCard({ kit, index }) {
             rel="noopener noreferrer"
             className="group/buy flex-1 inline-flex items-center justify-between rounded-3xl bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-mono text-[11px] uppercase tracking-wider pl-6 pr-1.5 py-1.5 transition-colors shadow-xs">
             <span>BUY TEMPLATE ({kit.price})</span>
-            <span className="w-8 h-8 rounded-full bg-white flex items-center justify-center text-[#1A1A1A] transition-transform group-hover/buy:translate-x-0.5">
+            <span className="w-9 h-9 rounded-full bg-white flex items-center justify-center text-[#1A1A1A] transition-transform group-hover/buy:translate-x-0.5">
               <LuChevronsRight className="w-4 h-4" />
             </span>
           </a>
@@ -159,7 +159,7 @@ export default function TemplateCard({ kit, index }) {
               href={kit.demoUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-4 rounded-3xl bg-[#1A1A1A] hover:bg-[#2E2E2E] text-white px-5 py-3 font-mono text-[10px] uppercase tracking-wider transition-colors">
+              className="inline-flex items-center justify-center gap-4 rounded-3xl bg-[#1A1A1A] hover:bg-[#2E2E2E] text-white px-5 py-4 sm:py-3 font-mono text-[10px] uppercase tracking-wider transition-colors">
               <span>LIVE DEMO</span>
               <LuArrowUpRight className="w-4 h-4 text-[#F98B1D]" />
             </a>
