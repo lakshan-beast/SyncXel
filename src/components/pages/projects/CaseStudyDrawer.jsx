@@ -821,7 +821,7 @@ export default function CaseStudyDrawer({ project, onClose }) {
             <div className="sticky top-0 z-20 flex items-start justify-between gap-4 border-b border-[#1A1A1A]/10 bg-[#F3F1ED]/95 backdrop-blur-xs px-6 py-5">
               <div>
                 <div className="flex flex-wrap items-center gap-2 mb-1.5">
-                  <span className="font-pixel text-[9px] uppercase tracking-wider px-2 py-0.5 rounded bg-[#1A1A1A] text-[#F98B1D]">
+                  <span className="font-mono text-[9px] uppercase tracking-wider px-2 py-0.5 rounded bg-[#1A1A1A] text-[#F98B1D]">
                     CASE STUDY // ARCHITECTURE
                   </span>
                   {project.clientApproved && (
@@ -947,9 +947,9 @@ export default function CaseStudyDrawer({ project, onClose }) {
                   project.isDemo ? "live-demo" : "custom-vision"
                 }&ref=${encodeURIComponent(project.title)}`}
                 onClick={onClose}
-                className="group inline-flex items-center gap-3 rounded-xl bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-pixel text-[10px] uppercase tracking-wider pl-4 pr-1.5 py-1.5 transition-colors">
+                className="group inline-flex items-center gap-5 rounded-3xl bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-mono text-[10px] uppercase tracking-wider pl-6 pr-1.5 py-1.5 transition-colors">
                 <span>BUILD SIMILAR PROJECT</span>
-                <span className="w-7 h-7 rounded-lg bg-white flex items-center justify-center text-[#1A1A1A]">
+                <span className="w-7 h-7 rounded-full bg-white flex items-center justify-center text-[#1A1A1A]">
                   <LuChevronsRight className="w-4 h-4" />
                 </span>
               </Link>

@@ -162,7 +162,7 @@ export default function ProjectsPage() {
 
       {/* Main Projects & Live Demos Grid */}
       <section className="max-w-[1440px] mx-auto py-14 sm:py-20 px-5 sm:px-10 lg:px-14">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-x-4 gap-y-3 sm:gap-y-6">
           {filteredProjects.map((project, idx) => (
             <ProjectCard
               key={project.id}

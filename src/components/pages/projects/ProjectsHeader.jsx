@@ -179,20 +179,20 @@ export default function ProjectsHeader({
           </p>
 
           {/* Quick Trust Legend */}
-          <div className="mt-6 flex flex-wrap items-center gap-4 text-xs font-mono text-[#1A1A1A]/75">
-            <span className="inline-flex items-center gap-1.5">
+          <div className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-2 text-xs text-[#1A1A1A]/75">
+            <span className="inline-flex items-center gap-2.5 sm:border-r-2 sm:border-[#1A1A1A]/20 sm:pr-3">
               <LuPlay className="w-3.5 h-3.5 text-[#F98B1D]" />
-              Option 02: Customizable Live Demos
+              Option 02 : Customizable Live Demos
             </span>
-            <span className="inline-flex items-center gap-1.5">
+            <span className="inline-flex items-center gap-2.5 sm:border-r-2 sm:border-[#1A1A1A]/20 sm:pr-3">
               <LuBadgeCheck className="w-3.5 h-3.5 text-emerald-700" />
               Client Approved Showcase
             </span>
             <a
               href="#visual-concepts"
-              className="inline-flex items-center gap-1.5 underline decoration-[#F98B1D] underline-offset-4 hover:text-[#1A1A1A]">
+              className="inline-flex items-center gap-2.5 underline decoration-[#F98B1D] underline-offset-4 hover:text-[#1A1A1A]">
               <LuLayoutGrid className="w-3.5 h-3.5 text-[#F98B1D]" />
-              Jump to Option 03 Visual Concepts ↓
+              Jump to Option 03 Visual Concepts  ↓
             </a>
           </div>
         </motion.div>

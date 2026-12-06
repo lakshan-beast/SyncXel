@@ -31,7 +31,7 @@ function ConceptPreviewFrame({ concept, failedImg, onImgError }) {
       </div>
 
       <div className="my-auto py-4 space-y-2.5">
-        <span className="inline-block rounded bg-[#F98B1D]/20 px-2 py-0.5 font-pixel text-[8px] uppercase text-[#F98B1D]">
+        <span className="inline-block rounded bg-[#F98B1D]/20 px-2 py-0.5 font-mono text-[8px] uppercase text-[#F98B1D]">
           {concept.niche}
         </span>
         <p className="text-base font-bold leading-snug text-white">
@@ -72,7 +72,7 @@ export default function VisualConceptsSection() {
               <span className="font-mono text-xs tracking-[0.2em] text-[#1A1A1A]/65">
                 OPTION 03 // DESIGN GALLERY
               </span>
-              <span className="font-pixel text-[9px] uppercase tracking-wider px-2 py-0.5 rounded bg-[#F98B1D] text-[#1A1A1A]">
+              <span className="font-mono text-[9px] uppercase tracking-wider px-2 py-0.5 rounded bg-[#F98B1D] text-[#1A1A1A]">
                 VISUAL CONCEPTS
               </span>
             </div>
@@ -147,7 +147,7 @@ export default function VisualConceptsSection() {
                   to={`/contact?option=visual-concept&ref=${encodeURIComponent(
                     concept.title,
                   )}`}
-                  className="group/btn w-full inline-flex items-center justify-between rounded-xl border border-[#1A1A1A]/15 bg-[#E4E2DF] hover:bg-[#1A1A1A] hover:text-white text-[#1A1A1A] font-pixel text-[10px] uppercase tracking-wider px-4 py-3 transition-colors">
+                  className="group/btn w-full inline-flex items-center justify-between rounded-3xl border border-[#1A1A1A]/15 bg-[#E4E2DF] hover:bg-[#1A1A1A] hover:text-white text-[#1A1A1A] font-mono text-[10px] uppercase tracking-wider px-6 py-3 transition-colors">
                   <span>BUILD THIS CONCEPT</span>
                   <LuChevronsRight className="w-4 h-4 text-[#F98B1D]" />
                 </Link>
@@ -195,7 +195,7 @@ export default function VisualConceptsSection() {
                 </button>
               </div>
 
-              <div className="aspect-square w-full bg-[#1A1A1A]">
+              <div className="aspect-square sm:aspect-video w-full bg-[#1A1A1A]">
                 <ConceptPreviewFrame
                   concept={selectedConcept}
                   failedImg={Boolean(failedImages[selectedConcept.id])}
@@ -213,9 +213,9 @@ export default function VisualConceptsSection() {
                     selectedConcept.title,
                   )}`}
                   onClick={() => setSelectedConcept(null)}
-                  className="group shrink-0 inline-flex items-center justify-between gap-3 rounded-xl bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-pixel text-[10px] uppercase tracking-wider pl-4 pr-1.5 py-1.5 transition-colors">
+                  className="group shrink-0 inline-flex items-center justify-between gap-5 rounded-3xl bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-mono text-[10px] uppercase tracking-wider pl-6 pr-1.5 py-1.5 transition-colors">
                   <span>BUILD THIS STYLE</span>
-                  <span className="w-7 h-7 rounded-lg bg-white flex items-center justify-center text-[#1A1A1A]">
+                  <span className="w-7 h-7 rounded-full bg-white flex items-center justify-center text-[#1A1A1A]">
                     <LuChevronsRight className="w-4 h-4" />
                   </span>
                 </Link>
