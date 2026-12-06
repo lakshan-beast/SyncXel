@@ -76,7 +76,7 @@ export default function ConnectionLostGuard() {
                   </span>
                 </div>
 
-                <span className="inline-flex items-center gap-2 rounded-lg bg-[#1A1A1A] px-3 py-1 font-pixel text-[9px] uppercase tracking-wider text-[#F98B1D]">
+                <span className="inline-flex items-center gap-4 rounded-lg bg-[#1A1A1A] px-4 py-1 font-mono text-[9px] uppercase tracking-wider text-[#F98B1D]">
                   <span className="h-1.5 w-1.5 rounded-full bg-[#F98B1D] animate-ping" />
                   NO INTERNET
                 </span>
@@ -94,7 +94,7 @@ export default function ConnectionLostGuard() {
                 </p>
               </div>
 
-              <p className="mt-5 text-xs sm:text-sm leading-relaxed text-[#1A1A1A]/75">
+              <p className="mt-5 text-xs sm:text-sm leading-relaxed text-[#1A1A1A]/75 text-justify">
                 It looks like your Wi-Fi or mobile data disconnected. Check your
                 network connection—this screen will automatically close as soon
                 as you are back online.
@@ -106,7 +106,7 @@ export default function ConnectionLostGuard() {
                   type="button"
                   onClick={handleManualRetry}
                   disabled={checking}
-                  className="group inline-flex items-center gap-3 rounded-xl bg-[#F98B1D] hover:bg-[#E0760C] disabled:opacity-70 text-[#1A1A1A] font-pixel text-[11px] uppercase tracking-wider px-5 py-3.5 transition-colors cursor-pointer">
+                  className="group inline-flex items-center gap-3 rounded-xl bg-[#F98B1D] hover:bg-[#E0760C] disabled:opacity-70 text-[#1A1A1A] font-mono text-[11px] uppercase tracking-wider px-5 py-3.5 transition-colors cursor-pointer">
                   <LuRefreshCw
                     className={`w-4 h-4 ${checking ? "animate-spin" : ""}`}
                   />

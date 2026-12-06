@@ -281,8 +281,8 @@ export default function WhySyncxel() {
 
               <Link
                 to="/services"
-                className="inline-flex items-center justify-center gap-3.5 rounded-xl border border-[#1A1A1A]/15 bg-[#dff7dc] hover:bg-[#1A1A1A] hover:text-white px-4 py-3 text-xs font-bold transition-colors">
-                <FaWhatsapp className="w-5 h-6 text-[#25D366] text-center" />
+                className="inline-flex items-center justify-center gap-3.5 rounded-xl border border-[#1A1A1A]/15 bg-[#dff7dc] hover:bg-[#8dfc93] text-[#00ff40] hover:text-white px-4 py-3 text-xs font-bold transition-colors">
+                <FaWhatsapp className="w-6 h-6 text-[#25D366] text-center" />
                 <span>Request This Storefront For Your Brand</span>
               </Link>
             </div>

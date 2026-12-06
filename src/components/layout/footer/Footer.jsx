@@ -1863,7 +1863,7 @@ export default function Footer() {
                 <button
                   type="button"
                   onClick={handleCopyEmail}
-                  className="group inline-flex items-center gap-2.5 rounded-xl border border-[#1A1A1A]/14 bg-[#E4E2DF] hover:bg-[#1A1A1A] hover:text-white px-4 py-2.5 text-xs font-mono text-[#1A1A1A] transition-colors cursor-pointer w-full"
+                  className="group inline-flex items-center justify-between gap-2.5 rounded-xl border border-[#1A1A1A]/14 bg-[#E4E2DF] hover:bg-[#1A1A1A] hover:text-white px-4 py-2.5 text-xs font-mono text-[#1A1A1A] transition-colors cursor-pointer w-full"
                   title="Click to copy studio email">
                   <span>{STUDIO_CONFIG.email}</span>
                   {copiedEmail ? (

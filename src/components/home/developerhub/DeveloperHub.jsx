@@ -456,7 +456,7 @@ export default function DeveloperHub() {
         </div>
 
         {/* 4 Modular Bento Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6 max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-x-5 gap-y-2 sm:gap-6 max-w-6xl mx-auto">
           {DEVHUB_MODULES.map((mod, idx) => {
             const Icon = mod.icon;
             return (
