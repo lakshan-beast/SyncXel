@@ -1918,7 +1918,7 @@ const Hero = () => {
       {/* LAYER 1: Giant White Pixel-Block Watermark Typography ("Syncxel" & "Studio") */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 z-0 flex flex-col justify-between max-w-[1440px] mx-auto px-4 sm:px-10 pt-28 pb-60 md:py-34">
+        className="pointer-events-none absolute inset-0 z-0 flex flex-col justify-between max-w-[1440px] mx-auto px-4 sm:px-10 pt-28 pb-55 md:py-34">
         {/* Left-Center "Syncxel" */}
         <motion.div
           initial={{ opacity: 0, x: -24 }}
@@ -1948,7 +1948,7 @@ const Hero = () => {
           initial={{ opacity: 0, scale: 0.94, y: 18 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
           transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
-          className="relative w-[140vw] sm:w-[82vw] md:w-[72vw] lg:w-[74vw] max-w-[1040px] flex items-center justify-center">
+          className="relative w-[150vw] sm:w-[82vw] md:w-[72vw] lg:w-[74vw] max-w-[1040px] flex items-center justify-center">
           {/* Floating subtle idle motion */}
           {/* <motion.img
             src={hero3dImg}
@@ -1971,7 +1971,7 @@ const Hero = () => {
               repeat: Infinity,
               ease: "easeInOut",
             }}
-            className="w-[98%] sm:w-[88%] md:w-[92%] max-w-[1260px] h-auto object-contain mix-blend-multiply [mask-image:radial-gradient(ellipse_68%_68%_at_50%_50%,black_62%,transparent_98%)]"
+            className="w-[100%] sm:w-[90%] md:w-[94%] max-w-[1260px] h-auto object-contain mix-blend-multiply [mask-image:radial-gradient(ellipse_68%_68%_at_50%_50%,black_62%,transparent_98%)]"
           />
         </motion.div>
       </div>
@@ -2063,7 +2063,7 @@ const Hero = () => {
             React UI systems for developers.
           </p>
 
-          <div className="flex flex-wrap items-center justify-center sm:justify-normal gap-x-3 gap-y-2">
+          <div className="flex flex-wrap items-center  gap-x-3 gap-y-2">
             {/* Primary Tangerine CTA with Inner White Arrow Square */}
             <a
               href={quoteWhatsAppUrl}
@@ -2079,7 +2079,7 @@ const Hero = () => {
             {/* Secondary Stone Button */}
             <Link
               to="/components"
-              className="inline-flex items-center justify-center bg-[#CBC8C2] hover:bg-[#BEB9B2] text-[#1A1A1A] text-[11px] sm:text-xs tracking-wider uppercase rounded-3xl px-4 py-3.5 transition-colors duration-200 max-w-50 w-full hover:shadow-md hover:scale-105">
+              className="inline-flex items-center justify-center bg-[#CBC8C2] hover:bg-[#BEB9B2] text-[#1A1A1A] text-[11px] sm:text-xs tracking-wider uppercase rounded-3xl px-4 py-3.5 sm:py-3.5 transition-colors duration-200 max-w-50 w-full hover:shadow-md hover:scale-105">
               EXPLORE DEVHUB
             </Link>
           </div>
