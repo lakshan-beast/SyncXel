@@ -72,7 +72,7 @@ export default function TemplatesHeader({
         </motion.div>
 
         {/* Category Filter Tabs */}
-        <div className="mt-10 pt-6 border-t border-[#1A1A1A]/10 flex flex-wrap items-center gap-2.5">
+        <div className="mt-10 pt-6 border-t border-[#1A1A1A]/10 flex flex-wrap items-center gap-2">
           {categories.map((cat) => {
             const isActive = activeCategory === cat;
             return (

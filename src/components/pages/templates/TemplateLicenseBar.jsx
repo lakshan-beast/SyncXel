@@ -70,7 +70,7 @@ export default function TemplateLicenseBar() {
             to="/services"
             className="group shrink-0 inline-flex items-center justify-between gap-5 rounded-3xl bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-mono text-[10px] uppercase tracking-wider pl-6 pr-1.5 py-2 transition-colors">
             <span>VIEW STUDIO SERVICES</span>
-            <span className="w-7 h-7 rounded-full bg-white flex items-center justify-center text-[#1A1A1A]">
+            <span className="w-8 h-8 rounded-full bg-white flex items-center justify-center text-[#1A1A1A]">
               <LuChevronsRight className="w-4 h-4" />
             </span>
           </Link>

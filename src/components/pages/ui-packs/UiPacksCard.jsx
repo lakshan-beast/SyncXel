@@ -50,10 +50,10 @@ export default function UiPackCard({ pack, index }) {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.12 }}
       transition={{ duration: 0.4, delay: (index % 3) * 0.06 }}
-      className="group rounded-2xl border border-[#1A1A1A]/14 bg-[#F3F1ED] hover:border-[#F98B1D] overflow-hidden flex flex-col justify-between transition-all duration-200 shadow-[0_2px_12px_rgba(26,26,26,0.04)]">
+      className="group rounded-3xl border-2 border-[#1A1A1A]/14 bg-[#F3F1ED] hover:border-[#F98B1D]/30 overflow-hidden flex flex-col justify-between transition-all duration-200 shadow-[0_2px_12px_rgba(26,26,26,0.04)]">
       <div>
         {/* TOP VISUAL PREVIEW CANVAS */}
-        <div className="relative aspect-square w-full bg-[#1A1A1A] border-b border-[#1A1A1A]/10 overflow-hidden">
+        <div className="relative aspect-square w-full bg-[#1A1A1A] border-none border-[#1A1A1A]/10 overflow-hidden">
           {pack.previewImg && !imgFailed ? (
             <img
               src={pack.previewImg}
@@ -103,14 +103,14 @@ export default function UiPackCard({ pack, index }) {
 
           {/* Top-Left Sales / Highlight Tag */}
           {pack.sales && (
-            <span className="absolute top-3 left-3 rounded-lg bg-[#1A1A1A]/90 border border-white/15 px-2.5 py-1 font-pixel text-[9px] uppercase tracking-wider text-[#F98B1D]">
+            <span className="absolute top-3 left-3 rounded-3xl bg-[#1A1A1A]/90 border border-white/15 px-3.5 py-1 font-mono text-[9px] uppercase tracking-wider text-[#F98B1D]">
               {pack.sales}
             </span>
           )}
 
           {/* Top-Right Price Pill */}
           <div className="absolute top-3 right-3 rounded-xl bg-[#1A1A1A]/95 border border-white/15 px-3 py-1.5 shadow-md">
-            <span className="font-pixel text-xs sm:text-sm font-bold text-white">
+            <span className="font-mono text-xs sm:text-sm font-bold text-white">
               {pack.price}
             </span>
           </div>
@@ -120,12 +120,12 @@ export default function UiPackCard({ pack, index }) {
         <div className="p-6">
           {/* Category & Build Status Row */}
           <div className="flex flex-wrap items-center justify-between gap-2 mb-3.5">
-            <span className="rounded-lg bg-[#1A1A1A] px-2.5 py-1 font-pixel text-[9px] uppercase tracking-wider text-white">
+            <span className="rounded-lg bg-[#1A1A1A] px-2.5 py-1  text-[9px] uppercase tracking-wider text-white">
               {pack.category}
             </span>
 
             <span
-              className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1 font-mono text-[10px] font-bold ${statusMeta.className}`}>
+              className={`inline-flex items-center gap-2.5 rounded-lg border px-2.5 py-1 font-mono text-[10px] font-bold ${statusMeta.className}`}>
               <LuClock className="w-3 h-3" />
               {statusMeta.label}
             </span>
@@ -135,7 +135,7 @@ export default function UiPackCard({ pack, index }) {
             {pack.title}
           </h2>
 
-          <p className="mt-2.5 text-xs sm:text-[13px] leading-relaxed text-[#1A1A1A]/75">
+          <p className="mt-2.5 px-2 text-xs sm:text-[13px] leading-relaxed text-[#1A1A1A]/75">
             {pack.description}
           </p>
         </div>
@@ -159,9 +159,9 @@ export default function UiPackCard({ pack, index }) {
             href={earlyAccessUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex-1 inline-flex items-center justify-center gap-2 rounded-xl border border-[#1A1A1A]/15 bg-[#E4E2DF] hover:bg-[#F98B1D] hover:border-[#F98B1D] text-[#1A1A1A] py-3 px-3.5 font-pixel text-[10px] uppercase tracking-wider transition-colors">
-            <LuBell className="w-3.5 h-3.5 text-[#E0760C]" />
-            <span>EARLY ACCESS ({pack.price})</span>
+            className="flex-1 inline-flex items-center justify-center gap-3 rounded-3xl border border-[#1A1A1A]/15 bg-[#E4E2DF] hover:bg-[#F98B1D] hover:border-[#F98B1D] text-[#1A1A1A] py-3 px-2.5 text-[10px] uppercase tracking-wider transition-colors">
+            <LuBell className="w-4 h-4 text-[#E0760C] animate-pulse" />
+            <span>Early Access ({pack.price})</span>
           </a>
         )}
 
@@ -170,7 +170,7 @@ export default function UiPackCard({ pack, index }) {
             href={pack.demoUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#1A1A1A] hover:bg-[#2E2E2E] text-white px-3.5 py-3 font-pixel text-[10px] uppercase tracking-wider transition-colors shrink-0">
+            className="inline-flex items-center justify-center gap-2 rounded-3xl bg-[#1A1A1A] hover:bg-[#2E2E2E] text-white px-5 py-3 font-mono text-[10px] uppercase tracking-wider transition-colors shrink-0">
             <span>PREVIEW</span>
             <LuArrowUpRight className="w-3.5 h-3.5 text-[#F98B1D]" />
           </a>
