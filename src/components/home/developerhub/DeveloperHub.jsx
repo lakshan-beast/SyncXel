@@ -433,7 +433,7 @@ export default function DeveloperHub() {
               <span className="font-mono text-xs tracking-[0.2em] text-[#1A1A1A]/70">
                 ( 3 / 5 )
               </span>
-              <span className="font-pixel text-[10px] uppercase tracking-wider px-2.5 py-1 rounded bg-[#F98B1D] text-[#1A1A1A]">
+              <span className="font-mono text-[10px] uppercase tracking-wider px-2.5 py-1 rounded bg-[#F98B1D] text-[#1A1A1A]">
                 FOR DEVELOPERS
               </span>
             </div>
@@ -481,7 +481,7 @@ export default function DeveloperHub() {
                       </div>
 
                       <span
-                        className={`rounded-lg px-3.5 py-1 font-pixel text-[9px] uppercase tracking-wider ${
+                        className={`rounded-lg px-3.5 py-1 font-mono text-[9px] uppercase tracking-wider ${
                           mod.badge === "COMING SOON"
                             ? "bg-[#E4E2DF] text-[#1A1A1A]/70"
                             : "bg-[#F98B1D]/20 text-[#1A1A1A]"
@@ -499,7 +499,7 @@ export default function DeveloperHub() {
                     </p>
                   </div>
 
-                  <div className="mt-6 pt-4 border-t border-[#1A1A1A]/8 flex items-center justify-between text-xs font-bold uppercase tracking-wider text-[#1A1A1A]">
+                  <div className="mt-3 pt-2 border-t border-[#1A1A1A]/8 flex items-center justify-between text-xs font-bold uppercase tracking-wider text-[#1A1A1A]">
                     <span>{mod.cta}</span>
                     <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#E4E2DF] group-hover:bg-[#1A1A1A] group-hover:text-[#F98B1D] transition-colors">
                       <LuArrowUpRight className="w-4 h-4" />

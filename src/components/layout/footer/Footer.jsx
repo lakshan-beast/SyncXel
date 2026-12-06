@@ -1852,10 +1852,10 @@ export default function Footer() {
               <div className="mt-9 pt-6 border-t border-[#1A1A1A]/10 flex flex-wrap items-center justify-between gap-2 ">
                 <Link
                   to="/contact"
-                  className="group inline-flex items-center gap-5 justify-between bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-pixel text-[11px] sm:text-xs tracking-wider uppercase rounded-xl pl-4 pr-1.5 py-1.5 transition-all duration-200 shadow-xs">
+                  className="group inline-flex items-center gap-5 justify-between bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-mono text-[11px] sm:text-xs tracking-wider uppercase rounded-3xl pl-6 pr-1.5 py-2 transition-all duration-200 shadow-xs w-full">
                   <span>START PROJECT</span>
-                  <span className="w-8 h-8 rounded-lg bg-white flex items-center justify-center text-[#1A1A1A] transition-transform duration-200 group-hover:translate-x-0.5">
-                    <LuChevronsRight className="w-4 h-4" />
+                  <span className="w-8 h-8 rounded-4xl bg-white flex items-center justify-center text-[#1A1A1A] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:text-[#E0760C]">
+                    <LuChevronsRight className="w-4 h-4 " />
                   </span>
                 </Link>
 
@@ -1937,23 +1937,23 @@ export default function Footer() {
               </div>
 
               {/* Box 03: Direct Social & Chat Docks */}
-              <div className="grid grid-cols-3 gap-3">
+              <div className="grid grid-cols-3 gap-2">
                 <a
                   href={whatsappUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group flex items-center justify-center gap-2 rounded-xl border border-[#1A1A1A] bg-[#1A1A1A] hover:bg-[#2E2E2E] text-white py-3.5 px-3 text-xs font-semibold transition-colors shadow-2xs">
-                  <FaWhatsapp className="w-4 h-4 text-[#25D366]" />
-                  <span>WhatsApp</span>
+                  className="group flex items-center justify-center gap-2 rounded-xl  bg-[#e9f3eb] hover:bg-[#d0f0d7] text-white py-3.5 px-3 text-xs font-semibold transition-colors shadow-2xs">
+                  <FaWhatsapp className="w-5 h-5 text-[#25D366]" />
+                  <span  className="hidden sm:flex">WhatsApp</span>
                 </a>
 
                 <a
                   href={telegramUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group flex items-center justify-center gap-2 rounded-xl border border-[#1A1A1A]/14 bg-[#F3F1ED] hover:bg-white text-[#1A1A1A] py-3.5 px-3 text-xs font-semibold transition-colors shadow-2xs">
-                  <FaTelegram className="w-4 h-4 text-[#229ED9]" />
-                  <span>Telegram</span>
+                  className="group flex items-center justify-center gap-2 rounded-xl border border-[#1A1A1A]/14 bg-[#eaeff3] hover:bg-[#d7e5f0] text-[#1A1A1A] py-3.5 px-3 text-xs font-semibold transition-colors shadow-2xs">
+                  <FaTelegram className="w-5 h-5 text-[#229ED9]" />
+                  <span className="hidden sm:flex">Telegram</span>
                 </a>
 
                 <a
@@ -1961,8 +1961,8 @@ export default function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="group flex items-center justify-center gap-2 rounded-xl border border-[#1A1A1A]/14 bg-[#F3F1ED] hover:bg-white text-[#1A1A1A] py-3.5 px-3 text-xs font-semibold transition-colors shadow-2xs">
-                  <FaGithub className="w-4 h-4 text-[#1A1A1A]" />
-                  <span>GitHub</span>
+                  <FaGithub className="w-5 h-5 text-[#1A1A1A]" />
+                  <span  className="hidden sm:flex">GitHub</span>
                 </a>
               </div>
             </motion.div>
@@ -1988,7 +1988,7 @@ export default function Footer() {
                 <span className="w-2.5 h-2.5 rounded-3xl bg-[#F98B1D] animate-ping" />
                 <span>SYNCXEL STUDIO</span>
               </div>
-              <span className="text-[#1A1A1A]/30">|</span>
+              <span className="hidden sm:block text-[#1A1A1A]/20">|</span>
               <span className="font-mono text-[11px] font-medium text-[#1A1A1A]/75">
                 KANDY, LK • {lkTime}
               </span>

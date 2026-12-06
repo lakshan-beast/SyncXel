@@ -202,7 +202,7 @@ export default function WhySyncxel() {
               <span className="font-mono text-xs tracking-[0.2em] text-[#1A1A1A]/70">
                 ( 4 / 5 )
               </span>
-              <span className="font-pixel text-[10px] uppercase tracking-wider px-2.5 py-1 rounded bg-[#1A1A1A] text-white">
+              <span className="font-mono text-[10px] uppercase tracking-wider px-2.5 py-1 rounded bg-[#1A1A1A] text-white">
                 SHOWCASE &amp; STANDARDS
               </span>
             </div>
@@ -217,7 +217,7 @@ export default function WhySyncxel() {
 
           <Link
             to="/projects"
-            className="group inline-flex items-center gap-2 self-start lg:self-auto rounded-xl border border-[#1A1A1A]/15 bg-[#F3F1ED] hover:bg-[#1A1A1A] hover:text-white px-4 py-3 font-pixel text-[10px] uppercase tracking-wider transition-colors">
+            className="group inline-flex items-center justify-between gap-2 self-start lg:self-auto rounded-3xl border border-[#1A1A1A]/15 bg-[#F3F1ED] hover:bg-[#1A1A1A] hover:text-white px-6 py-3 font-mono text-[10px] uppercase tracking-wider transition-colors w-full">
             <span>VIEW ALL WORK &amp; DEMOS</span>
             <LuArrowUpRight className="w-4 h-4 text-[#F98B1D]" />
           </Link>
@@ -233,7 +233,7 @@ export default function WhySyncxel() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-7 space-y-4">
               <div className="flex flex-wrap items-center gap-2.5">
-                <span className="inline-flex items-center gap-1.5 rounded-lg bg-[#1A1A1A] px-3 py-1 font-pixel text-[9px] uppercase tracking-wider text-[#F98B1D]">
+                <span className="inline-flex items-center gap-1.5 rounded-lg bg-[#1A1A1A] px-3 py-1 font-mono text-[9px] uppercase tracking-wider text-[#F98B1D]">
                   FEATURED LIVE DEMO
                 </span>
                 <span className="rounded-lg bg-[#E4E2DF] px-2.5 py-1 font-mono text-[10px] font-bold text-[#1A1A1A]">
@@ -272,17 +272,17 @@ export default function WhySyncxel() {
             <div className="lg:col-span-5 flex flex-col sm:flex-row lg:flex-col justify-end gap-3 lg:border-l lg:border-[#1A1A1A]/10 lg:pl-8">
               <Link
                 to="/projects"
-                className="group inline-flex items-center justify-between rounded-xl bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-pixel text-[11px] uppercase tracking-wider pl-4 pr-1.5 py-1.5 transition-colors">
+                className="group inline-flex items-center justify-between rounded-3xl bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-mono text-[11px] uppercase tracking-wider pl-6 pr-1.5 py-1.5 transition-colors">
                 <span>EXPLORE DEMO DETAILS</span>
-                <span className="w-8 h-8 rounded-lg bg-white flex items-center justify-center text-[#1A1A1A] transition-transform group-hover:translate-x-0.5">
+                <span className="w-8 h-8 rounded-4xl bg-white flex items-center justify-center text-[#1A1A1A] transition-transform group-hover:translate-x-0.5">
                   <LuChevronsRight className="w-4 h-4" />
                 </span>
               </Link>
 
               <Link
                 to="/services"
-                className="inline-flex items-center justify-center gap-2 rounded-xl border border-[#1A1A1A]/15 bg-[#E4E2DF] hover:bg-[#1A1A1A] hover:text-white px-4 py-3 text-xs font-bold transition-colors">
-                <FaWhatsapp className="w-4 h-4 text-[#25D366]" />
+                className="inline-flex items-center justify-center gap-3.5 rounded-xl border border-[#1A1A1A]/15 bg-[#E4E2DF] hover:bg-[#1A1A1A] hover:text-white px-4 py-3 text-xs font-bold transition-colors">
+                <FaWhatsapp className="w-5 h-6 text-[#25D366] text-center" />
                 <span>Request This Storefront For Your Brand</span>
               </Link>
             </div>
@@ -290,7 +290,7 @@ export default function WhySyncxel() {
         </motion.div>
 
         {/* 4 STUDIO COMMITMENT PILLARS */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-5 gap-y-2">
           {STUDIO_PILLARS.map((pillar, idx) => {
             const Icon = pillar.icon;
             return (

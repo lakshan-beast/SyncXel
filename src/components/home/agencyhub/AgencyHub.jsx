@@ -293,7 +293,7 @@ export default function AgencyHub() {
               <span className="font-mono text-xs tracking-[0.2em] text-[#1A1A1A]/70">
                 ( 2 / 5 )
               </span>
-              <span className="font-pixel text-[10px] uppercase tracking-wider px-2.5 py-1 rounded bg-[#1A1A1A] text-[#F98B1D]">
+              <span className="font-mono text-[10px] uppercase tracking-wider px-2.5 py-1 rounded bg-[#1A1A1A] text-[#F98B1D]">
                 CLIENT ENGAGEMENT
               </span>
             </div>
@@ -335,9 +335,9 @@ export default function AgencyHub() {
                 }`}>
                 <div>
                   {/* Top Step & Badge Row */}
-                  <div className="flex items-center justify-between gap-2 mb-8">
+                  <div className="flex items-center justify-between gap-y-3 mb-8">
                     <span
-                      className={`font-pixel text-[10px] tracking-wider uppercase ${
+                      className={`font-mono text-[10px] tracking-wider uppercase ${
                         isPrimary ? "text-[#F98B1D]" : "text-[#1A1A1A]/65"
                       }`}>
                       {option.step}
@@ -401,7 +401,7 @@ export default function AgencyHub() {
                       href={actionHref}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="group w-full inline-flex items-center justify-between rounded-3xl bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-pixel text-[11px] uppercase tracking-wider pl-6 pr-1.5 py-1.5 transition-colors duration-150">
+                      className="group w-full inline-flex items-center justify-between rounded-3xl bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] text-[11px] uppercase tracking-wider pl-6 pr-1.5 py-1.5 transition-colors duration-150">
                       <span>{option.ctaText}</span>
                       <span className="w-8 h-8 rounded-3xl bg-white flex items-center justify-center text-[#1A1A1A] transition-transform group-hover:translate-x-0.5">
                         <LuChevronsRight className="w-4 h-4" />
