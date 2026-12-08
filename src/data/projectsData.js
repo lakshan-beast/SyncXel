@@ -433,6 +433,43 @@ export const PROJECTS_DATA = [
   // 02. CLIENT BUILDS (With CLIENT APPROVED Permission Support)
   // =========================================================================
   {
+    id: "tourism-hospitality-portfolio",
+    title: "Tourism & Guest Relations Portfolio",
+    subtitle: "Commissioned Personal Brand & Digital CV Platform",
+    category: "Client Builds",
+    isDemo: false,
+    clientApproved: true,
+    description:
+      "A bespoke editorial portfolio website designed and developed for a Sri Lankan tourism and front-office hospitality specialist, featuring multilingual positioning, structured career milestones, and an integrated printable A4 resume.",
+    businessHighlights: [
+      "Editorial Bento UI",
+      "Built-In Printable CV",
+      "Direct WhatsApp & SEO Ready",
+    ],
+    stack: ["React", "Tailwind CSS", "Framer Motion", "Vercel"],
+    liveUrl: "https://jayamini-de-zoysa.vercel.app/",
+    caseStudy: {
+      overview:
+        "Commissioned by a tourism and boutique hospitality professional in Sri Lanka to establish a distinguished digital presence for international hospitality and travel operations roles.",
+      problem:
+        "Standard PDF resumes and social profiles lacked visual distinction and failed to highlight front-office operations experience, multilingual study progress, and service philosophy in one accessible place.",
+      solution:
+        "Engineered a modular, editorial-grade personal portfolio combining structured career timelines, an interactive Japanese Omotenashi service card, instant WhatsApp inquiry composition, and a print-ready A4 CV modal.",
+      features: [
+        "Editorial split-bento hero with live Sri Lanka timezone status",
+        "Interactive English & Japanese (Omotenashi) philosophy toggle",
+        "Built-in A4 print-optimized Curriculum Vitae modal",
+        "Custom WhatsApp message composer & one-click contact copy",
+        "Custom Open Graph social preview card & Schema.org SEO markup",
+      ],
+      process:
+        "Executed from content architecture and bento UI prototyping to modular React component development, custom OG asset creation, and production deployment on Vercel.",
+      outcome:
+        "Delivered on schedule with full client sign-off, SEO indexing readiness, and live deployment for international recruiter and hospitality outreach.",
+    },
+  },
+
+  {
     id: "hospitality-portfolio",
     title: "Hospitality & Mixology Portfolio",
     subtitle: "Commissioned Personal Brand Website",
@@ -467,6 +504,7 @@ export const PROJECTS_DATA = [
         "Delivered on schedule with full handover and client approval to showcase in the Syncxel Studio portfolio.",
     },
   },
+
   {
     id: "exam-quiz-website",
     title: "JFT-Basic CBT Exam Simulator",

@@ -151,7 +151,7 @@ export default function ProjectsCTA() {
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex items-center gap-4.5 rounded-4xl bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-mono text-[11px] uppercase tracking-wider pl-6 pr-1.5 py-1.5 transition-colors w-full sm:w-fit">
+              className="group inline-flex items-center justify-between gap-4.5 rounded-4xl bg-[#F98B1D] hover:bg-[#E0760C] text-[#1A1A1A] font-mono text-[11px] uppercase tracking-wider pl-6 pr-1.5 py-1.5 transition-colors w-full sm:w-fit">
               <span>PITCH YOUR IDEA</span>
               <span className="w-10 h-10 rounded-r-4xl rounded-l-sm bg-white flex items-center justify-center text-[#1A1A1A] transition-transform group-hover:translate-x-0.5">
                 <LuChevronsRight className="w-4 h-4" />
