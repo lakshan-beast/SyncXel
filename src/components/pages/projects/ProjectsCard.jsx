@@ -404,7 +404,7 @@ export default function ProjectCard({ project, index, onOpenCaseStudy }) {
             href={project.liveUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="group inline-flex items-center gap-3 rounded-3xl bg-[#1A1A1A] hover:bg-[#2E2E2E] text-white px-5 py-2.5 font-mono text-[10px] uppercase tracking-wider transition-colors">
+            className="group inline-flex items-center gap-2 rounded-3xl bg-[#1A1A1A] hover:bg-[#2E2E2E] text-white px-4.5 py-2.5 font-mono text-[10px] uppercase tracking-wider transition-colors">
             <span>{project.isDemo ? "OPEN LIVE DEMO" : "VISIT LIVE SITE"}</span>
             <LuArrowUpRight className="w-3.5 h-3.5 text-[#F98B1D] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
           </a>

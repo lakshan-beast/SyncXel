@@ -447,7 +447,7 @@ export const PROJECTS_DATA = [
       "Direct WhatsApp & SEO Ready",
     ],
     stack: ["React", "Tailwind CSS", "Framer Motion", "Vercel"],
-    liveUrl: "https://jayamini-de-zoysa.vercel.app/",
+    liveUrl: "",
     caseStudy: {
       overview:
         "Commissioned by a tourism and boutique hospitality professional in Sri Lanka to establish a distinguished digital presence for international hospitality and travel operations roles.",
