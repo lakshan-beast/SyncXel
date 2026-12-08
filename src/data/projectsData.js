@@ -470,7 +470,7 @@ export const PROJECTS_DATA = [
   },
 
   {
-    id: "hospitality-portfolio",
+    id: "mixology-portfolio",
     title: "Hospitality & Mixology Portfolio",
     subtitle: "Commissioned Personal Brand Website",
     category: "Client Builds",
@@ -506,7 +506,7 @@ export const PROJECTS_DATA = [
   },
 
   {
-    id: "exam-quiz-website",
+    id: "jft-cbt-simulator",
     title: "JFT-Basic CBT Exam Simulator",
     subtitle: "Commissioned EdTech Assessment Platform",
     category: "Client Builds",
