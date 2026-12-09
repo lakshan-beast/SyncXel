@@ -605,3 +605,22 @@ export const uiPacksData = [
     status: "Testing Mode",
   },
 ];
+
+
+
+
+// 00. All-Access Bundle (All 8 Packs)
+  // {
+  //   id: "all-packs-bundle-01",
+  //   title: "SyncXel All-Access UI Bundle (8 Packs)",
+  //   category: "All Access",
+  //   price: "$49",
+  //   originalPrice: "$116",
+  //   sales: "Best Value",
+  //   description:
+  //     "Unlock all 8 production-ready React & Tailwind UI packs (40+ interactive components) in one bundle—including Navbars, Heroes, Auth Flows, Bento Features, Pricing Tables, Testimonials, FAQs, and Footers.",
+  //   previewImg: "/previews/all-packs-bundle.png",
+  //   demoUrl: "https://syncxel-ui-preview.vercel.app/navbars",
+  //   checkoutUrl: "https://syncxel.lemonsqueezy.com/buy/all-packs-bundle-id",
+  //   status: "Testing Mode",
+  // },
