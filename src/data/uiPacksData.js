@@ -253,128 +253,128 @@
 // },
 // ];
 
-export const uiPacksData = [
-  // 01. Navbar Pack
-  {
-    id: "navbar-pack-01",
-    title: "Modern Navbar Component Pack",
-    category: "Navbars",
-    price: "$14",
-    sales: "Best Seller",
-    description:
-      "5 Production-ready React & Tailwind navbars featuring a live-preview SaaS Mega-Menu, ⌘K Command Search, E-Commerce Slide-Over Bag, Web3 Wallet Modal, and Luxury Editorial Drawer.",
-    previewImg: "/previews/navbar-preview.png",
-    demoUrl: "https://syncxel-ui-preview.vercel.app/navbars",
-    checkoutUrl: "https://syncxel.lemonsqueezy.com/buy/navbar-pack-id",
-    status: "ACTIVE",
-  },
+// export const uiPacksData = [
+//   // 01. Navbar Pack
+//   {
+//     id: "navbar-pack-01",
+//     title: "Modern Navbar Component Pack",
+//     category: "Navbars",
+//     price: "$14",
+//     sales: "Best Seller",
+//     description:
+//       "5 Production-ready React & Tailwind navbars featuring a live-preview SaaS Mega-Menu, ⌘K Command Search, E-Commerce Slide-Over Bag, Web3 Wallet Modal, and Luxury Editorial Drawer.",
+//     previewImg: "/previews/navbar-preview.png",
+//     demoUrl: "https://syncxel-ui-preview.vercel.app/navbars",
+//     checkoutUrl: "https://syncxel.lemonsqueezy.com/buy/navbar-pack-id",
+//     status: "ACTIVE",
+//   },
 
-  // 02. Hero Sections Pack
-  {
-    id: "hero-pack-01",
-    title: "High-Converting Hero Sections Pack",
-    category: "Hero Sections",
-    price: "$15",
-    sales: "Best Seller",
-    description:
-      "Eye-catching hero sections featuring badge pills, compelling CTA buttons, product mockup wrappers, and subtle Framer Motion micro-interactions.",
-    previewImg: "/previews/hero-preview.png",
-    demoUrl: "https://syncxel-ui-preview.vercel.app/hero",
-    checkoutUrl: "https://syncxel.lemonsqueezy.com/buy/hero-pack-id",
-    status: "Updating Mode",
-  },
+//   // 02. Hero Sections Pack
+//   {
+//     id: "hero-pack-01",
+//     title: "High-Converting Hero Sections Pack",
+//     category: "Hero Sections",
+//     price: "$15",
+//     sales: "Best Seller",
+//     description:
+//       "Eye-catching hero sections featuring badge pills, compelling CTA buttons, product mockup wrappers, and subtle Framer Motion micro-interactions.",
+//     previewImg: "/previews/hero-preview.png",
+//     demoUrl: "https://syncxel-ui-preview.vercel.app/hero",
+//     checkoutUrl: "https://syncxel.lemonsqueezy.com/buy/hero-pack-id",
+//     status: "Updating Mode",
+//   },
 
-  // 03. Authentication Flows Pack
-  {
-    id: "auth-pack-01",
-    title: "Complete Auth Flows Pack",
-    category: "Authentication",
-    price: "$19",
-    sales: "Trending",
-    description:
-      "Secure and modern React login, signup, forgot password, and OTP verification flows crafted with clean Tailwind CSS and smooth animations.",
-    previewImg: "/previews/auth-preview.png",
-    demoUrl: "https://syncxel-ui-preview.vercel.app/auth",
-    checkoutUrl: "https://syncxel.lemonsqueezy.com/buy/auth-pack-id",
-    status: "Updating Mode",
-  },
+//   // 03. Authentication Flows Pack
+//   {
+//     id: "auth-pack-01",
+//     title: "Complete Auth Flows Pack",
+//     category: "Authentication",
+//     price: "$19",
+//     sales: "Trending",
+//     description:
+//       "Secure and modern React login, signup, forgot password, and OTP verification flows crafted with clean Tailwind CSS and smooth animations.",
+//     previewImg: "/previews/auth-preview.png",
+//     demoUrl: "https://syncxel-ui-preview.vercel.app/auth",
+//     checkoutUrl: "https://syncxel.lemonsqueezy.com/buy/auth-pack-id",
+//     status: "Updating Mode",
+//   },
 
-  // 04. Feature Sections Pack
-  {
-    id: "feature-pack-01",
-    title: "Bento Grid & Feature Sections Pack",
-    category: "Features",
-    price: "$15",
-    sales: "New",
-    description:
-      "Modern Bento grid layouts and feature highlight cards designed to showcase your SaaS product's core strengths and technical capabilities.",
-    previewImg: "/previews/feature-preview.png",
-    demoUrl: "https://syncxel-ui-preview.vercel.app/features",
-    checkoutUrl: "https://syncxel.lemonsqueezy.com/buy/feature-pack-id",
-    status: "Creating Mode",
-  },
+//   // 04. Feature Sections Pack
+//   {
+//     id: "feature-pack-01",
+//     title: "Bento Grid & Feature Sections Pack",
+//     category: "Features",
+//     price: "$15",
+//     sales: "New",
+//     description:
+//       "Modern Bento grid layouts and feature highlight cards designed to showcase your SaaS product's core strengths and technical capabilities.",
+//     previewImg: "/previews/feature-preview.png",
+//     demoUrl: "https://syncxel-ui-preview.vercel.app/features",
+//     checkoutUrl: "https://syncxel.lemonsqueezy.com/buy/feature-pack-id",
+//     status: "Creating Mode",
+//   },
 
-  // 05. Pricing Tables Pack
-  {
-    id: "pricing-pack-01",
-    title: "Dynamic Pricing Tables Pack",
-    category: "Pricing & Tables",
-    price: "$14",
-    sales: "Popular",
-    description:
-      "High-converting monthly and annual toggle pricing grids, comparison tables, and feature-highlight cards built for SaaS landing pages.",
-    previewImg: "/previews/pricing-preview.png",
-    demoUrl: "https://syncxel-ui-preview.vercel.app/pricing",
-    checkoutUrl: "https://syncxel.lemonsqueezy.com/buy/pricing-pack-id",
-    status: "Creating Mode",
-  },
+//   // 05. Pricing Tables Pack
+//   {
+//     id: "pricing-pack-01",
+//     title: "Dynamic Pricing Tables Pack",
+//     category: "Pricing & Tables",
+//     price: "$14",
+//     sales: "Popular",
+//     description:
+//       "High-converting monthly and annual toggle pricing grids, comparison tables, and feature-highlight cards built for SaaS landing pages.",
+//     previewImg: "/previews/pricing-preview.png",
+//     demoUrl: "https://syncxel-ui-preview.vercel.app/pricing",
+//     checkoutUrl: "https://syncxel.lemonsqueezy.com/buy/pricing-pack-id",
+//     status: "Creating Mode",
+//   },
 
-  // 06. Testimonials Pack
-  {
-    id: "testimonials-pack-01",
-    title: "Social Proof & Testimonials Pack",
-    category: "Testimonials",
-    price: "$12",
-    sales: "New",
-    description:
-      "Engaging review cards, grid layouts, and animated testimonial carousels to build instant trust and credibility with your website visitors.",
-    previewImg: "/previews/testimonials-preview.png",
-    demoUrl: "https://syncxel-ui-preview.vercel.app/testimonials",
-    checkoutUrl: "https://syncxel.lemonsqueezy.com/buy/testimonials-pack-id",
-    status: "Creating Mode",
-  },
+//   // 06. Testimonials Pack
+//   {
+//     id: "testimonials-pack-01",
+//     title: "Social Proof & Testimonials Pack",
+//     category: "Testimonials",
+//     price: "$12",
+//     sales: "New",
+//     description:
+//       "Engaging review cards, grid layouts, and animated testimonial carousels to build instant trust and credibility with your website visitors.",
+//     previewImg: "/previews/testimonials-preview.png",
+//     demoUrl: "https://syncxel-ui-preview.vercel.app/testimonials",
+//     checkoutUrl: "https://syncxel.lemonsqueezy.com/buy/testimonials-pack-id",
+//     status: "Creating Mode",
+//   },
 
-  // 07. FAQ Accordions Pack
-  {
-    id: "faq-pack-01",
-    title: "Interactive FAQ Accordions Pack",
-    category: "FAQ",
-    price: "$12",
-    sales: "Essential",
-    description:
-      "Smooth collapsible accordion components designed to address common customer queries cleanly without cluttering your page layout.",
-    previewImg: "/previews/faq-preview.png",
-    demoUrl: "https://syncxel-ui-preview.vercel.app/faq",
-    checkoutUrl: "https://syncxel.lemonsqueezy.com/buy/faq-pack-id",
-    status: "Creating Mode",
-  },
+//   // 07. FAQ Accordions Pack
+//   {
+//     id: "faq-pack-01",
+//     title: "Interactive FAQ Accordions Pack",
+//     category: "FAQ",
+//     price: "$12",
+//     sales: "Essential",
+//     description:
+//       "Smooth collapsible accordion components designed to address common customer queries cleanly without cluttering your page layout.",
+//     previewImg: "/previews/faq-preview.png",
+//     demoUrl: "https://syncxel-ui-preview.vercel.app/faq",
+//     checkoutUrl: "https://syncxel.lemonsqueezy.com/buy/faq-pack-id",
+//     status: "Creating Mode",
+//   },
 
-  // 08. Footer Component Pack
-  {
-    id: "footer-pack-01",
-    title: "Supreme Footer Component Pack",
-    category: "Footers",
-    price: "$12",
-    sales: "Popular",
-    description:
-      "5 Production-ready responsive footers built with React, Tailwind CSS & Framer Motion. Features newsletter integration and multi-column navigation.",
-    previewImg: "/previews/footer-preview.png",
-    demoUrl: "https://syncxel-ui-preview.vercel.app/footers",
-    checkoutUrl: "https://syncxel.lemonsqueezy.com/buy/footer-pack-id",
-    status: "Developing Mode",
-  },
+//   // 08. Footer Component Pack
+//   {
+//     id: "footer-pack-01",
+//     title: "Supreme Footer Component Pack",
+//     category: "Footers",
+//     price: "$12",
+//     sales: "Popular",
+//     description:
+//       "5 Production-ready responsive footers built with React, Tailwind CSS & Framer Motion. Features newsletter integration and multi-column navigation.",
+//     previewImg: "/previews/footer-preview.png",
+//     demoUrl: "https://syncxel-ui-preview.vercel.app/footers",
+//     checkoutUrl: "https://syncxel.lemonsqueezy.com/buy/footer-pack-id",
+//     status: "Developing Mode",
+//   },
 
-  /* =========================================================================
+/* =========================================================================
      V2 UPCOMING PACKS (Uncomment each pack once built & live on Lemon Squeezy)
      =========================================================================
   {
@@ -482,4 +482,126 @@ export const uiPacksData = [
     status: "Creating Mode",
   },
   ========================================================================= */
+// ];
+
+export const uiPacksData = [
+  // 01. Navbar Pack
+  {
+    id: "navbar-pack-01",
+    title: "Modern Navbar Component Pack",
+    category: "Navbars",
+    price: "$14",
+    sales: "Best Seller",
+    description:
+      "5 Production-ready React & Tailwind navbars featuring a live-preview SaaS Mega-Menu, ⌘K Command Search, E-Commerce Slide-Over Bag, Web3 Wallet Modal, and Luxury Editorial Drawer.",
+    previewImg: "/previews/navbar-preview.png",
+    demoUrl: "https://syncxel-ui-preview.vercel.app/navbars",
+    checkoutUrl: "https://syncxel.lemonsqueezy.com/buy/navbar-pack-id",
+    status: "Testing Mode",
+  },
+
+  // 02. Hero Sections Pack
+  {
+    id: "hero-pack-01",
+    title: "High-Converting Hero Sections Pack",
+    category: "Hero Sections",
+    price: "$15",
+    sales: "Best Seller",
+    description:
+      "5 Production-ready React & Tailwind hero sections featuring an Obsidian SaaS Command Stage, Light-Mode Fintech Split Hero, Live AI Prompt-to-UI Workbench, Hypercar Wind-Tunnel Configurator, and Luxury Esports Championship Stage.",
+    previewImg: "/previews/hero-preview.png",
+    demoUrl: "https://syncxel-ui-preview.vercel.app/hero",
+    checkoutUrl: "https://syncxel.lemonsqueezy.com/buy/hero-pack-id",
+    status: "Testing Mode",
+  },
+
+  // 03. Authentication Flows Pack
+  {
+    id: "auth-pack-01",
+    title: "Complete Auth Flows Pack",
+    category: "Authentication",
+    price: "$19",
+    sales: "Trending",
+    description:
+      "5 Production-ready React & Tailwind authentication systems featuring Password/Magic-Link/Passkey login, Light Glass multi-step onboarding, 6-digit 2FA OTP & FaceID gate, Telemetry HUD rings, and Enterprise workspace provisioning.",
+    previewImg: "/previews/auth-preview.png",
+    demoUrl: "https://syncxel-ui-preview.vercel.app/auth",
+    checkoutUrl: "https://syncxel.lemonsqueezy.com/buy/auth-pack-id",
+    status: "Testing Mode",
+  },
+
+  // 04. Feature Sections Pack
+  {
+    id: "feature-pack-01",
+    title: "Bento Grid & Feature Sections Pack",
+    category: "Features",
+    price: "$16",
+    sales: "New",
+    description:
+      "5 Production-ready React & Tailwind feature sections including a Cursor-Tracking Spotlight Bento, Light Scroll-Story with live UI stages, Edge-Faded Marquee Stream, Interactive Token/RBAC Tabs, and Glass Telemetry Metrics.",
+    previewImg: "/previews/feature-preview.png",
+    demoUrl: "https://syncxel-ui-preview.vercel.app/features",
+    checkoutUrl: "https://syncxel.lemonsqueezy.com/buy/feature-pack-id",
+    status: "Testing Mode",
+  },
+
+  // 05. Pricing Tables Pack
+  {
+    id: "pricing-pack-01",
+    title: "Dynamic Pricing Tables Pack",
+    category: "Pricing & Tables",
+    price: "$16",
+    sales: "Popular",
+    description:
+      "5 Production-ready React & Tailwind pricing systems featuring a Fanned Studio Deck, Monthly/Yearly SaaS Toggle, Enterprise Comparison Matrix, Interactive Seat/Add-On Bento Builder, and Lifetime Pass Vault.",
+    previewImg: "/previews/pricing-preview.png",
+    demoUrl: "https://syncxel-ui-preview.vercel.app/pricing",
+    checkoutUrl: "https://syncxel.lemonsqueezy.com/buy/pricing-pack-id",
+    status: "Testing Mode",
+  },
+
+  // 06. Testimonials Pack
+  {
+    id: "testimonials-pack-01",
+    title: "Social Proof & Testimonials Pack",
+    category: "Testimonials",
+    price: "$12",
+    sales: "New",
+    description:
+      "Production-ready React & Tailwind social proof systems featuring a Split-Stage Impact Carousel, Light-Mode Masonry Wall of Love with persona filters, Interactive Cinema Video Stories, and an Executive Logo-Switcher Spotlight.",
+    previewImg: "/previews/testimonials-preview.png",
+    demoUrl: "https://syncxel-ui-preview.vercel.app/testimonials",
+    checkoutUrl: "https://syncxel.lemonsqueezy.com/buy/testimonials-pack-id",
+    status: "Testing Mode",
+  },
+
+  // 07. FAQ Accordions Pack
+  {
+    id: "faq-pack-01",
+    title: "Interactive FAQ Accordions Pack",
+    category: "FAQ",
+    price: "$12",
+    sales: "Essential",
+    description:
+      "5 Production-ready React & Tailwind FAQ accordion systems featuring live keyword search, category filter tabs, smooth spring height transitions, split support layouts, and full WAI-ARIA keyboard navigation.",
+    previewImg: "/previews/faq-preview.png",
+    demoUrl: "https://syncxel-ui-preview.vercel.app/faq",
+    checkoutUrl: "https://syncxel.lemonsqueezy.com/buy/faq-pack-id",
+    status: "Testing Mode",
+  },
+
+  // 08. Footer Component Pack
+  {
+    id: "footer-pack-01",
+    title: "Supreme Footer Component Pack",
+    category: "Footers",
+    price: "$12",
+    sales: "Popular",
+    description:
+      "5 Production-ready React & Tailwind responsive footers featuring interactive newsletter signups, live system status indicators, multi-column sitemaps, monumental brand typography, and smooth Framer Motion reveals.",
+    previewImg: "/previews/footer-preview.png",
+    demoUrl: "https://syncxel-ui-preview.vercel.app/footers",
+    checkoutUrl: "https://syncxel.lemonsqueezy.com/buy/footer-pack-id",
+    status: "Testing Mode",
+  },
 ];
